@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Antihipertansif İlaçlar - Özet ve Test</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+<style>*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#f7f5f0;--card-bg:#fff;--text:#2c2c2c;--text-muted:#6b6b6b;--accent:#1a6b4e;--accent-light:#e8f5ee;--border:#e2ddd5;--answer-bg:#fdf8f0;--answer-border:#e8c87a;--ok:#1f7a4d;--ok-bg:#d3eedd;--ok-bd:#2f9a63;--bad:#b5442d;--bad-bg:#f8d8cf;--bad-bd:#cf5a40}
+body{font-family:'Source Sans 3',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6}
+.hero{width:100%;padding:3rem 1.5rem 2rem;text-align:center;background:linear-gradient(135deg,#1a6b4e 0%,#0d3d2d 100%);color:#fff;position:relative}
+.hero h1{font-family:'Playfair Display',serif;font-size:2rem;font-weight:700}
+.hero p{font-size:1rem;opacity:.85;margin-top:.4rem}
+.back-link{display:inline-flex;align-items:center;gap:.4rem;color:rgba(255,255,255,.75);text-decoration:none;font-size:.9rem;margin-bottom:1rem}
+.back-link:hover{color:#fff}
+.tabbar{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:1px solid var(--border);box-shadow:0 2px 8px rgba(0,0,0,.04)}
+.tabbar-in{max-width:900px;margin:0 auto;display:flex;gap:.5rem;padding:.7rem 1rem}
+.tab{flex:1;padding:.7rem 1rem;border:2px solid var(--accent);border-radius:9px;background:#fff;color:var(--accent);font:600 .95rem 'Source Sans 3',sans-serif;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:.45rem}
+.tab:hover{background:var(--accent-light)}
+.tab.on{background:var(--accent);color:#fff}
+.container{max-width:900px;margin:0 auto;padding:2rem 1.5rem 4rem}
+.pane{display:none}.pane.on{display:block}
+.blk{background:var(--card-bg);border:1px solid var(--border);border-radius:14px;padding:1.5rem 1.6rem;margin-bottom:1.5rem}
+.blk h2{font-family:'Playfair Display',serif;font-size:1.4rem;color:var(--accent);border-bottom:2px solid var(--accent-light);padding-bottom:.5rem;margin-bottom:1rem}
+.blk h3{font-size:1.06rem;color:#14543d;margin:1.3rem 0 .55rem;font-weight:600}
+.blk h4{font-size:.96rem;color:#14543d;margin-bottom:.35rem;font-weight:600}
+.blk p{margin-bottom:.7rem}
+.blk ul,.blk ol{margin:0 0 .8rem 1.25rem}
+.blk li{margin-bottom:.35rem}
+.blk ul.check{list-style:none;margin-left:0}
+.blk ul.check li{padding-left:1.45rem;position:relative}
+.blk ul.check li::before{content:'\2713';position:absolute;left:0;color:var(--accent);font-weight:700}
+ol.cols{columns:2;column-gap:2rem}
+ol.bigol li{margin-bottom:.5rem}
+ul.cols{columns:2;column-gap:2rem;list-style:none;margin-left:0}
+ul.cols li{padding-left:1rem;position:relative;break-inside:avoid}
+ul.cols li::before{content:'\2022';position:absolute;left:0;color:var(--accent)}
+.tw{overflow-x:auto;margin-bottom:1rem;-webkit-overflow-scrolling:touch}
+table{width:100%;min-width:460px;border-collapse:collapse;font-size:.92rem}
+th{background:var(--accent);color:#fff;padding:.55rem .7rem;text-align:left;font-weight:600}
+td{padding:.55rem .7rem;border-bottom:1px solid var(--border);vertical-align:top}
+tbody tr:nth-child(even){background:#faf9f6}
+.key{background:var(--answer-bg);border-left:4px solid var(--answer-border);border-radius:0 8px 8px 0;padding:.85rem 1rem;margin:1rem 0;font-size:.95rem}
+.key h4{margin-bottom:.4rem}
+.warn{background:#fdeeea;border-left:4px solid var(--bad-bd);border-radius:0 8px 8px 0;padding:.85rem 1rem;margin:1rem 0;font-size:.95rem}
+.case{background:var(--accent-light);border:1px solid #bfe0cf;border-radius:10px;padding:1rem 1.1rem;margin:1rem 0}
+.case h4{color:var(--accent)}
+.formula{text-align:center;font-weight:700;font-size:1.05rem;letter-spacing:.02em;background:var(--accent-light);color:#0f4a33;border-radius:10px;padding:.9rem;margin:.9rem 0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin:.8rem 0}
+.mini{background:#faf9f6;border:1px solid var(--border);border-radius:10px;padding:.8rem .9rem;font-size:.93rem}
+.chain{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center;margin:.8rem 0}
+.chain span{background:var(--accent-light);color:#0f4a33;border-radius:20px;padding:.3rem .75rem;font-size:.85rem;font-weight:600}
+.chain span+span::before{content:'\2192 ';margin-right:.25rem;color:var(--accent);font-weight:400}
+.tag{display:inline-block;background:var(--accent);color:#fff;border-radius:5px;padding:.08rem .45rem;font-size:.78rem;font-weight:600;margin-right:.3rem}
+.note{font-size:.9rem;color:var(--text-muted);font-style:italic}
+.toc{background:var(--card-bg);border:1px solid var(--border);border-radius:14px;padding:1.2rem 1.4rem;margin-bottom:1.5rem}
+.toc h3{font-family:'Playfair Display',serif;color:var(--accent);margin-bottom:.6rem}
+.toc ol{columns:2;column-gap:2rem;margin-left:1.1rem;font-size:.93rem}
+.toc a{color:var(--text);text-decoration:none}
+.toc a:hover{color:var(--accent);text-decoration:underline}
+.controls{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin-bottom:1.5rem;position:sticky;top:3.9rem;z-index:20;background:var(--bg);padding:.8rem 0}
+.btn{padding:.55rem 1.1rem;border:2px solid var(--accent);border-radius:8px;font-weight:600;font-size:.88rem;cursor:pointer;font-family:inherit;background:#fff;color:var(--accent)}
+.btn:hover{background:var(--accent-light)}
+.pill{padding:.4rem .8rem;border-radius:20px;font-size:.85rem;font-weight:600;background:#fff;border:1px solid var(--border)}
+.pill.ok{color:var(--ok);border-color:var(--ok-bd)}
+.pill.bad{color:var(--bad);border-color:var(--bad-bd)}
+.mq{background:var(--card-bg);border:1px solid var(--border);border-radius:12px;padding:1.2rem 1.25rem 1.05rem;margin-bottom:1rem}
+.mq-head{display:flex;gap:.7rem;margin-bottom:.85rem}
+.mq-num{color:var(--accent);font-weight:700;min-width:2rem}
+.mq-q{font-weight:500}
+.opts{display:flex;flex-direction:column;gap:.45rem}
+.opt{display:flex;gap:.7rem;align-items:flex-start;text-align:left;width:100%;padding:.6rem .8rem;border:1.5px solid var(--border);border-radius:9px;background:#fff;font:400 .94rem 'Source Sans 3',sans-serif;color:var(--text);cursor:pointer;line-height:1.45}
+.opt:hover:not(:disabled){border-color:var(--accent);background:var(--accent-light)}
+.opt:disabled{cursor:default}
+.letter{flex-shrink:0;width:1.6rem;height:1.6rem;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.8rem;background:var(--accent-light);color:var(--accent)}
+.opt.correct{border-color:var(--ok-bd);background:var(--ok-bg);color:#14472e;font-weight:600}
+.opt.correct .letter{background:var(--ok);color:#fff}
+.opt.wrong{border-color:var(--bad-bd);background:var(--bad-bg);color:#6e2414}
+.opt.wrong .letter{background:var(--bad);color:#fff}
+.opt.dim{opacity:.5}
+.mexp{display:none;margin-top:.85rem;padding:.7rem .9rem;background:var(--answer-bg);border-left:3px solid var(--answer-border);border-radius:0 6px 6px 0;font-size:.91rem;color:#3d2f0a}
+.mq.done .mexp{display:block}
+.result{display:none;background:var(--card-bg);border:2px solid var(--accent);border-radius:14px;padding:1.5rem;text-align:center;margin-bottom:1.5rem}
+.result.show{display:block}
+.result h3{font-family:'Playfair Display',serif;color:var(--accent);font-size:1.4rem;margin-bottom:.4rem}
+.score{font-size:2rem;font-weight:700;color:var(--accent)}
+footer{text-align:center;padding:2rem 1.5rem;color:var(--text-muted);font-size:.85rem;border-top:1px solid var(--border)}
+@media(max-width:700px){
+.two{grid-template-columns:1fr}
+ol.cols,ul.cols,.toc ol{columns:1}
+.hero h1{font-size:1.55rem}
+.container{padding:1.25rem 1rem 3rem}
+.blk{padding:1.1rem 1rem}
+.tabbar-in{padding:.6rem .7rem;gap:.4rem}
+.tab{font-size:.88rem;padding:.6rem .5rem}
+.controls{top:3.6rem;gap:.35rem;padding:.6rem 0}
+.btn,.pill{font-size:.8rem;padding:.4rem .7rem}
+.opt{font-size:.9rem;padding:.55rem .65rem}
+table{font-size:.85rem}
+th,td{padding:.45rem .5rem}
+}
+td,th{overflow-wrap:break-word}
+</style>
+</head>
+<body>
+<div class="hero">
+  <a class="back-link" href="./">&larr; Farmakoloji II</a>
+  <h1>Antihipertansif İlaçlar</h1>
+  <p>Dr. Öğr. Üye. Çağlar Macit &middot; Detaylı özet ve 40 soruluk test</p>
+</div>
+<div class="tabbar"><div class="tabbar-in">
+  <button class="tab on" data-p="pane-ozet">&#128214; Detaylı Özet</button>
+  <button class="tab" data-p="pane-test">&#9999;&#65039; Test (40 soru)</button>
+</div></div>
+<div class="container">
+  <div class="pane on" id="pane-ozet"><div class="toc"><h3>İçindekiler</h3><ol><li><a href="#b1">Hipertansiyon Nedir?</a></li><li><a href="#b2">Kan Basıncını Belirleyen Faktörler</a></li><li><a href="#b3">Esansiyel Hipertansiyon Patogenezi</a></li><li><a href="#b4">Kan Basıncını Düzenleyen Kontrol Mekanizmaları</a></li><li><a href="#b5">İdeal Antihipertansif İlaç ve Tedavinin Başlangıcı</a></li><li><a href="#b6">İlaçların Sınıflandırılması</a></li><li><a href="#b7">Diüretikler</a></li><li><a href="#b8">β-Adrenerjik Reseptör Blokörleri</a></li><li><a href="#b9">α-Adrenerjik Reseptör Blokörleri</a></li><li><a href="#b10">Adrenerjik Nöron Blokörleri</a></li><li><a href="#b11">Santral Etkili Sempatolitik İlaçlar</a></li><li><a href="#b12">Kalsiyum Kanal Blokörleri</a></li><li><a href="#b13">ADE İnhibitörleri ve ARB'ler</a></li><li><a href="#b14">Direkt Etkili Vazodilatörler ve K Kanal Açıcılar</a></li><li><a href="#b15">Hipertansif Kriz Tedavisi</a></li><li><a href="#b16">Basamak Tedavi ve Özel Durumlar</a></li><li><a href="#b17">Hipertansiyon Riskini Artıran İlaçlar</a></li></ol></div>
+<section class="blk" id="b1">
+<h2>1 · Hipertansiyon Nedir?</h2>
+<p>Sistemik arteriyel kan basıncının devamlı yükselmesi ile kendini gösteren bir <b>kalp-damar hastalığıdır</b>. Kalbin atımı sırasında damar içinde iki çeşit kan basıncı oluşur.</p>
+<div class="key"><b>Tanı eşiği:</b> Sistolik kan basıncı &gt; 140 mmHg <b>ve/veya</b> diyastolik kan basıncı &gt; 90 mmHg.<br>
+<b>Risk:</b> Kan basıncındaki her <b>10 mmHg artış</b>, koroner kalp hastalığı riskini <b>%30</b> artırır.</div>
+<h3>Kan basıncı sınıflaması</h3>
+<div class="tw"><table><thead><tr><th>Sınıf</th><th>Sistolik (mmHg)</th><th>Diyastolik (mmHg)</th></tr></thead><tbody>
+<tr><td>Optimal</td><td>&lt;120</td><td>&lt;80</td></tr>
+<tr><td>Normal</td><td>120–129</td><td>80–84</td></tr>
+<tr><td>Yüksek-normal</td><td>130–139</td><td>85–89</td></tr>
+<tr><td>Evre 1 hipertansiyon</td><td>140–159</td><td>90–99</td></tr>
+<tr><td>Evre 2 hipertansiyon</td><td>160–179</td><td>100–109</td></tr>
+<tr><td>Evre 3 hipertansiyon</td><td>≥180</td><td>≥110</td></tr>
+</tbody></table></div>
+<h3>Etiyolojiye göre</h3>
+<div class="tw"><table><thead><tr><th>Tip</th><th>Oran</th><th>Açıklama</th></tr></thead><tbody>
+<tr><td><b>Esansiyel (primer)</b></td><td>%90–95</td><td>Nedeni belli değil</td></tr>
+<tr><td><b>Sekonder</b></td><td>%5–10</td><td>Altta yatan hastalık: böbrek hastalıkları, renovasküler hastalık, tiroid, adrenal, paratiroid ve ön hipofiz hastalıkları</td></tr>
+</tbody></table></div>
+<h3>Primer hipertansiyonda risk unsurları</h3>
+<ol class="cols"><li>Yaşlanma</li><li>Sigara tüketimi</li><li>Alkol tüketimi</li><li>Obezite</li><li>Fiziksel hareketsizlik (sedanter yaşam)</li><li>Yetersiz/dengesiz beslenme (tuz alımı)</li><li>Genetik</li></ol>
+</section>
+
+<section class="blk" id="b2">
+<h2>2 · Kan Basıncını Belirleyen Faktörler</h2>
+<div class="formula">KAN BASINCI = KALP DEBİSİ × TPDR</div>
+<div class="tw"><table><thead><tr><th>Faktör</th><th>Yapı</th><th>Etkilediği değişken</th></tr></thead><tbody>
+<tr><td>1) Rezistans damarlar</td><td>Periferik arteriyoller</td><td><b>TPDR</b>'yi değiştirir</td></tr>
+<tr><td>2) Kapasitans damarlar</td><td>Venüller</td><td><b>Kalp debisini</b> değiştirir</td></tr>
+<tr><td>3) Kalbin pompalama gücü</td><td>Miyokard (β₁ reseptörler)</td><td>Kalp debisi</td></tr>
+<tr><td>4) Dolaşan kan hacmi</td><td>Böbrekler (RAAS)</td><td>Ön yük / kalp debisi</td></tr>
+</tbody></table></div>
+<h3>Sempatik sistem aktive olunca</h3>
+<div class="two">
+<div class="mini"><h4>Vazokonstriksiyon (katekolamin ↑)</h4><p>Venöz dönüş artar → ön yük ↑ → <b>kalp debisi artar</b></p></div>
+<div class="mini"><h4>Vazodilatasyon</h4><p>Venöz dönüş azalır → ön yük ↓ → <b>kalp debisi azalır</b></p></div>
+</div>
+<h3>Dolaşan kan hacmi azalırsa (RAAS)</h3>
+<div class="chain"><span>Kan basıncı ↓</span><span>Böbrek kan akım hızı ↓</span><span>Renin salınır</span><span>Anjiyotensinojen</span><span>Anjiyotensin</span><span>Aldosteron</span><span>Su ve tuz tutulumu</span><span>Kan basıncı normale döner</span></div>
+<div class="key"><b>Anjiyotensin II'nin etkisi iki yönlüdür:</b> damarda <b>direkt vazokonstriksiyon</b>, aldosteron üzerinden <b>indirekt</b> (sodyum-su tutulumu → kan hacmi ↑).</div>
+</section>
+
+<section class="blk" id="b3">
+<h2>3 · Esansiyel Hipertansiyon Patogenezi</h2>
+<p><b>Tedavinin hedefi:</b> kan basıncını düşürmek ve böbrek, koroner damarlar, kalp, beyin gibi fazla kanlanan organları korumak.</p>
+<h3>1. Sempatoadrenerjik sistem etkinliği</h3>
+<p>Çoğunlukla artar (TPDR ↑). Az sayıda kişide artmasa bile <b>uyaranlara karşı aşırı duyarlılık</b> vardır — örneğin parmaklar soğuk suya konduğunda katekolamin deşarjı olabilir.</p>
+<h3>2. Renin-anjiyotensin sistemi etkinliği (PRE)</h3>
+<div class="tw"><table><thead><tr><th>Plazma renin etkinliği</th><th>Hasta oranı</th><th>Özellik</th></tr></thead><tbody>
+<tr><td>Artar</td><td>%20</td><td>Vazokonstriksiyon ve TPDR ↑, <b>prognoz daha zor</b></td></tr>
+<tr><td>Azalır</td><td>%30</td><td>Düşük reninli olgular</td></tr>
+<tr><td>Değişmez</td><td>%50</td><td>—</td></tr>
+</tbody></table></div>
+<p class="note">Yaşla birlikte plazma renin etkinliği <b>azalır</b>.</p>
+<h3>3. Sodyum hipotezi</h3>
+<p>Arteriyollerde normalden fazla sodyum birikir, <b>hücre içi Ca²⁺ artar</b>. Tuza duyarlı kişilerde beraberinde su alımı da artar; kan basıncındaki artış hızlanır, hipervolemi gelişir ve sonuçta <b>renin azalır</b>.</p>
+<h3>4. Baroreseptör duyarlılığının azalması</h3>
+<p>Baroreseptörler boyunda <b>sinus karotikus</b> çeperinde ve göğüste <b>aorta yayı</b> çeperinde bulunur; damar içi basınç değişikliklerine göre sempatik ve parasempatik sistemi uyarırlar.</p>
+<div class="tw"><table><thead><tr><th>Durum</th><th>Baroreseptör</th><th>Vazomotor merkez</th><th>Sonuç</th></tr></thead><tbody>
+<tr><td>Kan basıncı <b>yükselir</b></td><td>Aktive olur</td><td><b>İnhibe</b> olur</td><td>Kalp atım hızı ↓, damarlarda vazodilatasyon</td></tr>
+<tr><td>Kan basıncı <b>düşer</b></td><td>Uyarı hafifler</td><td>İnhibisyon kalkar (sempatik aktive)</td><td>Kalp atım hızı ↑, damarlarda vazokonstriksiyon</td></tr>
+</tbody></table></div>
+<h3>5. Damar çeperindeki lokal (parakrin) düzenleyici sistemler</h3>
+<div class="two">
+<div class="mini"><h4>Vazodilatör</h4><p>Prostasiklin ve prostaglandinler: <b>PGE₂, PGI₂</b><br>Endotel kaynaklı: <b>EDRF (NO), EDHF</b></p></div>
+<div class="mini"><h4>Vazokonstriktör</h4><p><b>Endotelinler (ET)</b></p></div>
+</div>
+</section>
+
+<section class="blk" id="b4">
+<h2>4 · Kan Basıncını Düzenleyen Kontrol Mekanizmaları</h2>
+<div class="tw"><table><thead><tr><th>Süre</th><th>Mekanizma</th><th>Özellik</th></tr></thead><tbody>
+<tr><td><b>Kısa süreli</b><br>(hemen etkinlik)</td><td>Baroreseptör, kemoreseptör</td><td>Değişmeyi hemen düzeltmeye çalışır, <b>tam düzelme olmaz</b>. Kemoreseptörler kanda oksijen azalıp karbondioksit aşırı yükselince uyarılır; kan basıncını özellikle <b>egzersizde</b> artırmaya çalışır.</td></tr>
+<tr><td><b>Orta süreli</b><br>(daha geç başlar)</td><td>RAAS</td><td><b>Birkaç günde</b> maksimuma ulaşır</td></tr>
+<tr><td><b>Uzun süreli</b><br>(geç başlayan)</td><td>Böbrek-sıvı hacmi, basınç diürezi</td><td><b>Yavaş</b> çalışır</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="blk" id="b5">
+<h2>5 · İdeal Antihipertansif İlaç ve Tedavinin Başlangıcı</h2>
+<h3>İdeal bir antihipertansif nasıl olmalı?</h3>
+<ul class="check">
+<li>TPDR'yi düşürmeli</li>
+<li>Refleks olarak su ve tuz tutulmasına yol açmamalı</li>
+<li>Böbrek, beyin, koroner damarlar gibi bölgelerde kan akımını azaltmamalı</li>
+<li>Karbonhidrat, lipid ve ürik asit metabolizmasını olumsuz etkilememeli</li>
+<li>Hastanın yaşam biçimini etkilememeli</li>
+<li>Hasta uyuncunu (compliance) bozmamalı — <b>günde bir kez</b></li>
+<li>24 saat kan basıncını kontrol altında tutmalı</li>
+</ul>
+<div class="warn"><b>Dikkat:</b> Kan basıncı 220/150 mmHg'den 140/90 mmHg'ye düşerse <b>beyin kan akımı azalır</b>. 100/70 mmHg'ye düşerse <b>serebral iskemi</b> belirtileri ortaya çıkar.</div>
+<h3>Hastalığın başlangıcında (ilaçsız yaklaşım)</h3>
+<ul>
+<li>Hafif olgularda <b>tuz alımı azaltılır</b> (düşük sodyum diyeti), kilo takibi yapılır</li>
+<li>Doymuş yağ asidi ve kolesterol alımı azaltılır</li>
+<li><b>Magnezyum</b> alımının az olmamasına dikkat edilir</li>
+<li>Sigara ve alkol kesilmeli</li>
+<li>Egzersiz kan basıncının düşürülmesine yardımcı olur; ilaçla tedavide <b>ağır olmayan</b> egzersizler önerilir</li>
+</ul>
+<h3>İlaçların temel etkileri</h3>
+<p>İlaçlar kan basıncını <b>TPDR</b> ve <b>kalp debisi</b> üzerinden düşürür:</p>
+<ul>
+<li>Kalp debisini, miyokard kasılmasını inhibe ederek veya <b>ventriküler dolum basıncını</b> azaltarak düşürürler</li>
+<li>Ventriküler dolum basıncının azaltılması, böbrekte kan hacmi veya venöz tonus üzerindeki etkilerle sağlanır</li>
+<li>TPDR'yi düşürürken rezistans damarların düz kasında gevşeme yaparlar veya bu damarlarda kasılma yapan sistemlerin aktivitesini engellerler</li>
+</ul>
+</section>
+
+<section class="blk" id="b6">
+<h2>6 · İlaçların Sınıflandırılması</h2>
+<ol class="bigol">
+<li><b>Diüretikler</b></li>
+<li><b>Adrenerjik reseptör blokörleri</b> — A) β-blokörler, B) α-blokörler, C) Adrenerjik nöron blokörleri</li>
+<li><b>Santral etkili sempatolitikler</b></li>
+<li><b>Kalsiyum kanal blokörleri</b></li>
+<li><b>ADE inhibitörleri ve anjiyotensin reseptör blokörleri (ARB)</b></li>
+<li><b>Direkt etkili vazodilatörler ve potasyum kanal açıcı ilaçlar</b></li>
+<li><b>Sadece hipertansif kriz tedavisinde kullanılan ilaçlar</b></li>
+</ol>
+</section>
+
+<section class="blk" id="b7">
+<h2>7 · Diüretikler</h2>
+<p>İdrar itrah hızını ve hacmini artırır; böbrek tübüluslarında su ve tuz kaybını çoğaltır (<b>natriüretik etki</b>). Sistolik ve diyastolik kan basıncını düşürürler.</p>
+<div class="tw"><table><thead><tr><th>Dönem</th><th>Mekanizma</th><th>Sonuç</th></tr></thead><tbody>
+<tr><td><b>Kısa süreli</b></td><td>Hacim deplesyonu (ekstraselüler sıvı hacmi ↓), su ve tuz kaybı ↑, hipovolemi</td><td>Venöz dönüş ↓ → <b>kalp debisi düşer</b></td></tr>
+<tr><td><b>Uzun süreli<br>(6–8 hafta)</b></td><td>Ekstraselüler Na⁺ ↓ → intraselüler Na⁺ ↓ → damar düz kasında <b>Na⁺/Ca²⁺ değiş-tokuşu</b> ile intraselüler Ca²⁺ ↓ → vazodilatasyon</td><td>TPDR ↓, kan basıncı ↓ devam ederken <b>kalp debisi normale döner</b></td></tr>
+</tbody></table></div>
+<div class="key"><b>PRE düşük</b> olduğunda diüretiklerin etkinliği <b>artar</b>.<br>
+GF hızı sabitken tübüllerden reabsorpsiyon oranı %99'dan %98'e düştüğünde atılan idrar hacmi <b>2 katına</b> çıkar.</div>
+
+<h3>A) Tiazid grubu diüretikler</h3>
+<ul>
+<li><b>Primer etki yeri:</b> distal tübül — hipertansiyon tedavisinde <b>en sık</b> kullanılanlar</li>
+<li><b>Mekanizma:</b> Na⁺/Cl⁻ taşıyıcısının etkinliğini bozarak Na⁺–Cl⁻ geri emilimini inhibe eder</li>
+<li><b>Ca²⁺ reabsorpsiyonunu artırır</b> → hiperkalsemi</li>
+</ul>
+<p><b>Kullanılışı:</b> hipertansiyon; osteoporoz (yaşlılarda) veya hiperkalsiüri.</p>
+<div class="warn"><b>GF hızı 30 mL/dak altında</b> olanlarda tiazid grubundan sadece <b>METOLAZON</b> tercih edilir.<br>
+Gebelere ve yenidoğana verildiğinde <b>neonatal sarılığa</b> neden olabilir.</div>
+
+<h3>B) Kıvrım diüretikleri — Furosemid</h3>
+<ul>
+<li><b>Mekanizma:</b> Henle kulbunun çıkan segmentinde <b>Na⁺–K⁺–2Cl⁻</b> taşıyıcısının aktivitesini engeller → Na, Cl, K, Mg ve <b>Ca</b> atılımı</li>
+<li>Böbrek damarlarında vazodilatasyon yaparak <b>aferent arteriyolleri genişletir</b>; böbrek kan akımı ve GF hızını artırır. Bu etki <b>PGE₂ sentezini artırmasına</b> bağlıdır → <b>böbrek fonksiyonu bozuk hipertansiflerde tercih sebebi</b></li>
+<li>Ağızdan günde bir kez <b>sabahları</b>; bazı olgularda gün aşırı. Dozun yeterliliğini anlamak için <b>en az üç hafta</b> kullanılmalıdır</li>
+</ul>
+<p><b>Kullanılışı:</b> hipertansiyon, karaciğer sirozu, konjestif kalp yetmezliği, HT + böbrek yetmezliği, azotemili veya <b>minoksidil</b> gibi vazodilatör kullanımına bağlı ciddi ödemli hastalar.</p>
+
+<h3>C) Potasyum tutucu diüretikler — Amilorid, Triamteren</h3>
+<ul>
+<li>Toplayıcı tübüllerin <b>kortikal</b> bölümünde <b>sodyum kanallarını bloke ederek</b> Na⁺ geri emilimini azaltır (zayıf natriürez)</li>
+<li>Sonuçta K⁺ ve H⁺'nin lümene salgılanması azalır → <b>K atılımı azalır</b></li>
+<li><b>Hiperkalemi</b> ve asidoz gelişebilir</li>
+<li><b>K tutucu + tiazid = güçlü etki</b>; tiazidlerin yaptığı hipokalemiyi önler</li>
+</ul>
+
+<h3>Aldosteron antagonisti — Spironolakton</h3>
+<ul>
+<li>Aldosteron reseptörlerine karşı <b>kompetitif antagonizma</b></li>
+<li>Karaciğerde aktif metaboliti <b>kanrenona</b> dönüşür</li>
+<li>Oluşturduğu hiperkalemi nedeniyle adrenal korteksten aldosteron salgılanarak K artışı kompanse edilir</li>
+<li>Kan basıncını düşürür; ancak <b>erektil fonksiyon bozukluğu</b> ve <b>prostat hiperplazisi</b> yapar</li>
+</ul>
+<div class="tw"><table><thead><tr><th></th><th>Spironolakton</th><th>Amilorid</th><th>Triamteren</th></tr></thead><tbody>
+<tr><td>Aldosteron antagonisti</td><td><b>Evet</b></td><td>Hayır</td><td>Hayır</td></tr>
+<tr><td>Mekanizma</td><td>Reseptör antagonizması</td><td>Na kanal blokajı</td><td>Na kanal blokajı</td></tr>
+<tr><td>Kan basıncını düşürme</td><td>Düşürür</td><td><b>Bir miktar etkili</b></td><td><b>Düşürmez</b></td></tr>
+</tbody></table></div>
+
+<h3>D) Karbonik anhidraz inhibitörleri — Asetazolamid</h3>
+<p>Zayıf natriüretik ve diüretik. Etkileri:</p>
+<ol>
+<li>Su ve Na reabsorpsiyonu ↓</li>
+<li>HCO₃⁻ ↓, idrarın <b>kaleviliği ↑</b></li>
+<li>K kaybı → <b>hipokalemi</b></li>
+<li>Amonyağın amonyuma dönüşümü ↓ → amonyak retansiyonu; <b>sirozlu hastalarda hepatik komayı tetikler</b></li>
+</ol>
+<div class="key">Diüretik etkilerine <b>kısa sürede tolerans</b> geliştiği için fazla kullanılmazlar. Aköz hümör salgısını azalttıkları için <b>glokomda</b> tercih edilirler (göze lokal: <b>dorzolamid</b>).</div>
+
+<h3>E) Osmotik diüretikler — Mannitol</h3>
+<ul>
+<li>Az miktarda Na ve K ile beraber <b>su kaybı</b> yaparlar</li>
+<li>Zehirlenmede <b>zorlu diürez</b> amacıyla furosemid ile (akut ilaç intoksikasyonu)</li>
+<li>Böbrek itrah fonksiyonu azaldığında GF hızını düzenler</li>
+</ul>
+
+<h3>Diüretiklerin yan etkileri</h3>
+<div class="two">
+<div class="mini"><h4>Genel</h4><p>Hipokalemi (hipopotasemi), hiponatremi, hiperglisemi, hiperürisemi, hiperlipidemi, hipomagnezemi, hipovolemi, azotemi, <b>reversibl/irreversibl sağırlık</b></p></div>
+<div class="mini"><h4>Gruba özgü kalsiyum/potasyum</h4><p><b>Hipokalsemi</b> → kıvrım<br><b>Hiperkalsemi</b> → tiazid<br><b>Hiperkalemi</b> → K tutucular<br><span class="tag">K tutucu + kıvrım = K kaybını önlemek için</span></p></div>
+</div>
+
+<h3>Diüretiklerin neden olduğu ilaç etkileşimleri</h3>
+<div class="tw"><table><thead><tr><th>Etkileşim</th><th>Sonuç / önlem</th></tr></thead><tbody>
+<tr><td>Kalp glikozidi + tiazid</td><td>Dijital dozu <b>yarıya indirilmeli</b> + K tutucu diüretik (spironolakton, amilorid, triamteren) eklenmeli — diüretiklerin yaptığı K ve Mg tükenmesi <b>aritmiyi artırır</b></td></tr>
+<tr><td>Lityum</td><td>Lityum itrahı <b>azalır</b></td></tr>
+<tr><td>NSAİİ (indometazin, piroksikam) ve COX-2 inhibitörleri</td><td>PG sentezini inhibe ederek diüretiklerin <b>antihipertansif etkisini azaltır</b></td></tr>
+<tr><td>NSAİİ, β-blokör ve ADE inhibitörleri</td><td>Aldosteron plazma konsantrasyonunu düşürür → K tutucuların <b>hiperkalemik etkisi artar</b></td></tr>
+</tbody></table></div>
+</section>
+
+<section class="blk" id="b8">
+<h2>8 · β-Adrenerjik Reseptör Blokörleri</h2>
+<h3>Beta reseptörlerinin yerleşimi ve etkileri</h3>
+<div class="tw"><table><thead><tr><th>β₁ (kalp)</th><th>β₂ (düz kas)</th><th>β₃ (yağ dokusu)</th></tr></thead><tbody>
+<tr><td>Taşikardi, lipolizi artırır, miyokard kontraktilitesini artırır, <b>renin salgısını artırır</b></td><td>Vazodilatasyon, periferik direnci kısmen azaltır, bronkodilatasyon, kasta ve karaciğerde glikojenolizi artırır, glukagon salgısını artırır, uterus düz kasını gevşetir</td><td>Lipoliz</td></tr>
+</tbody></table></div>
+
+<h3>Temel farmakolojik özellikler</h3>
+<ol>
+<li><b>Selektiflik:</b> β₁ ve β₂ reseptörlerine afinite ve bloke etme derecesine göre. Selektif β₁ blokörlerine (kalpte yoğun bulunduğu için) <b>kardiyoselektif ilaçlar</b> denir.</li>
+<li><b>İntrinsik sempatomimetik etkinlik (İSE):</b> Parsiyel agonist; reseptörü duruma göre aktive veya bloke eder. Kalpte sempatik tonus <b>yüksekse blokör</b>, <b>düşükse sempatomimetik</b> etki görülür. İSE'si en yüksek olan <b>PİNDOLOL</b>'dür. Diğerleri: oksprenolol, asebutolol, karteolol, seliprolol.</li>
+<li><b>Ters (invers) agonizma:</b> Reseptöre bağlanıp etki oluşturmayıp agonist bağlanmasını engelleyenler (nötral antagonistler) veya agonistin tam tersi yönünde etki yapanlar (negatif antagonistler): <b>metoprolol, bisoprolol</b>.</li>
+<li><b>Lipofilikliğin derecesi:</b><br>
+<span class="tag">Hidrofilik</span> atenolol, betaksolol, sotalol, nadolol, seliprolol, tertatolol, karteolol, pindolol<br>
+<span class="tag">Lipofilik</span> propranolol, alprenolol, oksprenolol, labetolol, metoprolol, asebutolol</li>
+<li><b>Membran stabilizasyonu:</b> lidokain benzeri lokal anestezik etki, Na kanal blokajı — <b>propranolol, asebutolol, karvedilol</b>.</li>
+<li><b>Hibrid (melez) etkinlik:</b> <b>Seliprolol</b> (β₂ agonist, α₂ blokör), <b>Karvedilol</b> (α₁ blokör, zayıf Ca kanal blokörü), <b>Labetolol</b> (α₁ blokör ve β blokör).</li>
+</ol>
+
+<h3>Selektiflik ve İSE'ye göre sınıflama</h3>
+<div class="tw"><table><thead><tr><th></th><th>İSE (−)</th><th>İSE (+)</th></tr></thead><tbody>
+<tr><td><b>Kardiyoselektif</b></td><td>Metoprolol, atenolol</td><td>Asebutolol, seliprolol</td></tr>
+<tr><td><b>Kardiyoselektif olmayan</b></td><td>Propranolol, nadolol, sotalol, timolol</td><td>Pindolol, oksprenolol, karteolol</td></tr>
+</tbody></table></div>
+<div class="two">
+<div class="mini"><h4>Kardiyoselektif (β₁)</h4><p>Atenolol, asebutolol, metoprolol, bisoprolol, seliprolol</p></div>
+<div class="mini"><h4>Nonselektif (β₁+β₂)</h4><p>Propranolol, timolol, oksprenolol, pindolol, sotalol, nadolol</p></div>
+</div>
+<p class="note"><b>α + β blokörler:</b> labetolol, karvedilol ve seliprolol.</p>
+
+<h3>Antihipertansif etki mekanizması</h3>
+<ol>
+<li>Renin salgısının inhibisyonu</li>
+<li>Sempatik adrenerjik sinir uçlarından noradrenalin salınımının azaltılması</li>
+<li>Baroreseptör duyarlılığının artırılması</li>
+<li>Beyin sapındaki sempatik merkezlerin inhibisyonu (santral hipotansif etki)</li>
+</ol>
+
+<h3>Propranolol (Dideral®) — nonselektif</h3>
+<p>Hem kalpteki β₁ hem de damar ve bronş düz kaslarındaki β₂ reseptörleri bloke eder. Dört negatif etkisi:</p>
+<div class="tw"><table><thead><tr><th>Etki</th><th>Anlamı</th></tr></thead><tbody>
+<tr><td>Negatif <b>inotrop</b></td><td>Kontraktiliteyi azaltma</td></tr>
+<tr><td>Negatif <b>batmotrop</b></td><td>Kalbin uyarılabilirliğini azaltma</td></tr>
+<tr><td>Negatif <b>kronotrop</b></td><td>Kalp hızını azaltma</td></tr>
+<tr><td>Negatif <b>dromotrop</b></td><td>Kalbin ileti hızını azaltma</td></tr>
+</tbody></table></div>
+<p><b>Endikasyonlar:</b> esansiyel hipertansiyon (PRE yüksek olanlarda da), anjina, miyokard enfarktüsü, hipertiroidizm, kardiyomiyopati, konjestif kalp yetmezliği, glokom, migren, supraventriküler aritmilerin durdurulması.</p>
+
+<h3>Metabolik etkileri</h3>
+<ul>
+<li>Yağ dokusundaki <b>lipolizi β₁ blokajı</b> ile inhibe eder</li>
+<li>Uzun süre kullanıldığında total kolesterol, VLDL ve TG <b>artar</b>; HDL <b>azalır</b> (olumsuz etki)</li>
+<li>Karaciğer ve çizgili kaslardaki <b>glikojenolizi (β₂) azaltır</b></li>
+<li>Pankreastan <b>insülin salıverilmesini azaltır</b></li>
+</ul>
+
+<h3>Kardiyoselektiflerin üstünlükleri</h3>
+<ul class="check">
+<li>Daha az bronkokonstriksiyon → <b>astım + HT</b></li>
+<li>Periferik damar hastalığı olanlarda daha az periferik vazokonstriksiyon</li>
+<li>Antidiyabetiklerin hipoglisemi belirtilerini daha az maskeler → <b>diyabet + HT: asebutolol</b></li>
+</ul>
+
+<div class="warn"><b>İki önemli uyarı:</b><br>
+• Kan basıncının azalması böbrek kan akımını azaltır; bu Na ve su tutulmasına ve plazma hacminin artışına yol açar. Bu kompansatuvar mekanizma nedeniyle bazı hastalarda kan basıncı <b>artabilir</b> → bu nedenle β-blokörler <b>diüretiklerle kombine edilir</b>.<br>
+• İlaçların <b>birden kesilmesi</b> tehlikeli <b>taşiaritmilere</b> neden olur.</div>
+
+<div class="case"><h4>Vaka örneği</h4>
+<p>Hipertansiyon tanısı konmuş 50 yaşında erkek hasta; düşük sodyum diyeti ve düzenli egzersiz uyguluyor, yüksek dozda <b>metoprolol</b> kullanıyor. Kan basıncı <b>150/100 mmHg</b>. Tedaviye tiazid grubu ilaç eklenir mi?</p>
+<p><b>Yaklaşım:</b> Hafif ve orta dereceli hipertansiyonda tiazid grubu <b>veya</b> β-blokör tek başına tercih edilebilir; yeterli gelmezse ikincisi eklenir. Bu hastaya <b>tiazid eklenmesi önerilir</b>: Na, Cl ve K atılımını artırırken Ca atılımını azaltır, böylece antihipertansif etki güçlenir. Tiazidler <b>hipokalemi</b> yaptığı için yüksek potasyumlu diyet ve ilave potasyum gerekebilir.</p></div>
+</section>
+
+<section class="blk" id="b9">
+<h2>9 · α-Adrenerjik Reseptör Blokörleri</h2>
+<h3>Fenoksibenzamin (nonselektif)</h3>
+<p>Damarlarda α reseptör blokajı sonucu sempatoadrenal tonusu azaltarak <b>yaygın vazodilatasyon</b> ve <b>ortostatik hipotansiyon</b> yapar. Kan basıncı düşer; baroreseptörlerin aktivasyonu ve sempatik stimülasyona bağlı <b>refleks taşikardi</b> ile (renin salgılanmasına bağlı) <b>su ve tuz tutulması</b> görülür. <b>Rutin tedavide kullanılmazlar.</b></p>
+<h3>Prazosin (Minipress®) — selektif α₁</h3>
+<ul>
+<li>TPDR'yi azaltır; düz kasları gevşeterek kan basıncını düşürür</li>
+<li>Venüllerde α blokajı → venodilatasyon → venöz göllenme → sağ kalbe dönen kan ↓ → periferik göllenme → <b>ortostatik hipotansiyon</b></li>
+</ul>
+<div class="warn"><b>İlk doz senkopu:</b> Şiddetli hipotansif etki. İlk doz yüksekse kan basıncı ileri derecede düşebilir, kısa süren bilinç kaybı ardından bayılma olabilir; hastanın hemen oturması veya yere uzanması önerilir.<br>
+<b>Önlem:</b> İlk doz, normal dozun <b>1/3'ü veya 1/4'ü</b> kadar ve özellikle <b>yatmadan önce</b> alınırsa bu yan etki hafifler.</div>
+</section>
+
+<section class="blk" id="b10">
+<h2>10 · Adrenerjik Nöron Blokörleri</h2>
+<p>Sempatik sinir stimülasyonu sonucu <b>noradrenalin salıverilmesini engelleyen</b> ilaçlardır. NA depolayan veziküllerin membranını etkileyerek sitoplazmadan veziküllerin içine NA pompalayan <b>veziküler amin pompasını irreversibl olarak bloke eder</b>; böylece adrenerjik sinir ucunda tutulan NA miktarını azaltır.</p>
+<h3>Rezerpin</h3>
+<p>(Regreton® tab: 0,25 mg rezerpin + 50 mg klortalidon)</p>
+<ul>
+<li><b>Rauwolfia serpentina</b> kökünden elde edilen bitkisel bir <b>alkaloiddir</b></li>
+<li>Biyojenik aminler olan <b>NE, dopamin ve 5-HT</b>'nin aktif transportlarını bloke ederek sitoplazmadan depo veziküllere taşınmalarını engeller → <b>NE depoları tamamen boşalır</b></li>
+<li>Kan basıncının düşüşüne <b>kalp atım hızındaki düşüş</b> de eşlik eder</li>
+<li>Etkisi <b>yavaş</b> ortaya çıkar, etki süresi <b>uzundur</b>; bırakıldıktan günler sonra bile etkileri devam eder</li>
+</ul>
+<h3>Guanetidin</h3>
+<p>Hipertansiyonda <b>nadir</b> kullanılır; sık <b>postüral hipotansiyona</b> neden olabilir.</p>
+</section>
+
+<section class="blk" id="b11">
+<h2>11 · Santral Etkili Sempatolitik İlaçlar</h2>
+<p><b>Klonidin, guanfasin, guanabenz ve metildopa.</b></p>
+<ul>
+<li>Ufak dozlarda verildiklerinde periferde α-mimetik etki yapmaksızın sadece <b>santral agonist</b> etki gösterirler</li>
+<li>Beyin sapında <b>nucleus tractus solitarii</b> ve vazomotor merkezdeki (veya çevresindeki) nöronların <b>postsinaptik α₂</b> reseptörlerini uyararak vazomotor merkezi inhibe ederler → santral kaynaklı sempatolitik etki</li>
+<li><b>Kronik renal yetmezliği olanlarda güvenle kullanılır</b>, çünkü böbrek kan akımını düşürmezler</li>
+</ul>
+<h3>Klonidinin yan etkileri</h3>
+<ul>
+<li>En belirgin yan etki <b>sedasyon</b></li>
+<li>Ağız kuruluğu ve konstipasyon — parasempatik sinir uçlarından <b>asetilkolin salgısının azaltılmasına</b> bağlı</li>
+<li><b>Rebound hipertansiyon / hipertansif kriz:</b> ilaç kesildiğinde veya birkaç gün atlandığında — tremor, terleme, bulantı, baş ağrısı, atriyum kaynaklı aritmiler, huzursuzluk, uykusuzluk, burun ve salya salgısında artma. Bu nedenle ilacın kesilmesi <b>doz azaltılarak</b> yapılmalıdır</li>
+<li>Diğer sempatolitikler gibi burun tıkanıklığı ve seksüel fonksiyon bozukluğu</li>
+</ul>
+<h3>Klonidinin etkileşimleri</h3>
+<div class="tw"><table><thead><tr><th>İlaç</th><th>Etki</th></tr></thead><tbody>
+<tr><td><b>α-adrenerjik reseptör blokörleri</b></td><td>Klonidinin hipotansif etkisini <b>antagonize</b> ederler</td></tr>
+<tr><td><b>β-adrenerjik reseptör blokörleri</b></td><td>Klonidin kesilmesine bağlı <b>hipertansif krizi potansiyalize</b> ederler</td></tr>
+</tbody></table></div>
+<h3>Rilmenidin</h3>
+<p>α₂-adrenerjik reseptörleri <b>ve imidazolin-1 reseptörünü</b> uyararak kan basıncını düşürür. İmidazolin-1 aracılığıyla böbrek tübüluslarında <b>su ve tuz tutulmasına</b> da neden olur. Hafif sedasyon, ağız kuruluğu ve konstipasyon yapar.</p>
+<p class="note">Klonidin benzeri diğer ilaçlar: <b>guanabenz, guanfasin ve moksonidin</b>.</p>
+<h3>Metildopa</h3>
+<p><b>Yalancı nöromediyatör</b> oluşturarak (α-metil NA) sinir uçlarından NA ile birlikte salıverilir ve <b>α₂ reseptörleri uyararak</b> antihipertansif etki oluşturur.</p>
+<p><b>Yan etkiler:</b> ortostatik hipotansiyon, yorgunluk duyumsama, <b>sedasyon</b> (ciddi boyutlarda olabilir), erkeklerde seksüel disfonksiyon.</p>
+<h3>Diğer sempatolitikler</h3>
+<p>MAO inhibitörleri (<b>pargilin</b>), veratrium alkaloidleri (proveratrin A ve B) ve <b>gangliyon blokörleri</b> yan etkilerinin fazlalığı nedeniyle günümüzde fazla kullanılmazlar.</p>
+<div class="key"><h4>Peynir reaksiyonu</h4>
+<p>Sağlıklı kişilerde besinle alınan <b>tiramin</b>, MAO enzimi ile sistemik dolaşıma girmeden yıkılır. <b>Seçici olmayan MAO inhibitörü</b> kullananlarda tiramin yıkılamaz ve sistemik dolaşıma geçer; tiramin <b>NA salınımını artırarak</b> hipertansiyon gelişimine neden olur.</p>
+<p>En az <b>150 mg tiramin</b> alınması gerekir (150 mg tiramin içeren peynir ya da tiraminden zengin besin yemek pratikte mümkün değildir). Yine de tiramine bağlı hipertansiyon gelişirse <b>tek doz oral veya dilaltı nifedipin</b> gibi bir kalsiyum kanal blokörü kullanılabilir.</p></div>
+</section>
+
+<section class="blk" id="b12">
+<h2>12 · Kalsiyum Kanal Blokörleri</h2>
+<div class="tw"><table><thead><tr><th>Grup</th><th>İlaçlar</th><th>Kanal tipi</th></tr></thead><tbody>
+<tr><td><b>A) 1,4-Dihidropiridin (DHP)</b></td><td>Nifedipin, nikardipin, nitrendipin, nizoldipin, amlodipin</td><td>L tipi</td></tr>
+<tr><td><b>B) Fenilalkilamin</b></td><td>Verapamil, gallopamil</td><td>L tipi</td></tr>
+<tr><td><b>C) Benzotiazepin</b></td><td>Diltiazem</td><td>L tipi</td></tr>
+<tr><td><b>D) Tetrolol</b></td><td>Mibefradil</td><td><b>T tipi</b></td></tr>
+</tbody></table></div>
+<p class="note">Esansiyel hipertansiyonun patogenezinde damar düz kas hücrelerinde <b>serbest Ca²⁺ artışı</b> → TPDR artışı vardır.</p>
+
+<h3>A) Nifedipin — etki mekanizması</h3>
+<ul>
+<li>Damar düz kas hücre membranında <b>voltaja bağımlı L tipi</b> kalsiyum kanallarını güçlü bloke ederek hücre içine Ca²⁺ girişini azaltır → arteriyol düz kası gevşer, TPDR ↓, kan basıncı ↓</li>
+<li>Kan basıncı düşmesine bağlı <b>refleks kalp stimülasyonu</b> olur, kalp hızında hafif artma (taşikardi); ancak <b>GF hızı düşmez, böbrek kan akımı azalmaz</b>. Natriüretik ve diüretik. Sadece <b>aferent</b> arteriyolü fazla gevşetirler</li>
+<li>Kalp üzerinde deprese edici etkisi zayıf olduğu için <b>β-blokörlerle kombinasyona en elverişli</b> gruptur</li>
+<li>Antianjinal — güçlü koroner dilatör</li>
+</ul>
+<h4>Farmakokinetik</h4>
+<div class="tw"><table><thead><tr><th>Yol</th><th>Özellik</th><th>Etki başlangıcı</th></tr></thead><tbody>
+<tr><td>Oral</td><td>GI absorpsiyon çabuk ve tama yakın</td><td><b>20 dakika</b></td></tr>
+<tr><td>Sublingual</td><td>Tablet çiğnendiği ve salyaya karışan kısmı istek dışı yutulduğu için absorpsiyonun ağız dışından olduğu kabul edilir</td><td><b>5 dakika</b></td></tr>
+</tbody></table></div>
+<p>Karaciğerde <b>ilk geçiş metabolizması verapamilin aksine fazla değildir</b>; metabolizma karaciğerde polar metabolitlere dönüştürülmek suretiyledir.</p>
+<h4>Yan etkiler</h4>
+<p>Ciltte vazodilatasyon, yüzde kızarma (<b>flushing</b>), baş ağrısı ve dönmesi, <b>ayak bileğinde ödem</b>, ortostatik hipotansiyon.</p>
+<div class="key"><b>Amlodipin neden uzun etkili?</b> 1) Yarılanma ömrü uzun, 2) metabolik inaktivasyonu yavaş, 3) sanal dağılım hacmi büyük, 4) reseptörüne yavaş bağlanıp yavaş ayrılır.</div>
+
+<h3>B) Verapamil (fenilalkilamin)</h3>
+<ul>
+<li>Negatif <b>inotrop</b> (kasılma gücü ↓; miyokardı deprese etmesi nedeniyle <b>hipertrofik kardiyomiyopatide</b>)</li>
+<li>Negatif <b>kronotrop</b> (kalp atım hızı ↓)</li>
+<li>Negatif <b>dromotrop</b> (iletim hızı ↓)</li>
+<li>Bu etkiler kan basıncının düşmesiyle ortaya çıkan <b>refleks taşikardi ile baskılanmaz</b></li>
+<li>Antianjinal (koroner kan akımını artırır, oksijen tüketimini azaltır), <b>antiaritmik</b></li>
+<li>Damar dışı düz kas gevşetici etkisi güçlü → <b>konstipasyon</b> yapar</li>
+</ul>
+
+<h3>C) Diltiazem (benzotiazepin)</h3>
+<p>Antianjinal; <b>koroner damarları en iyi dilate eder</b>. Negatif inotrop ve negatif kronotrop. <b>Konjestif kalp yetmezliğini artırmaz.</b></p>
+
+<h3>Karşılaştırmalı kardiyovasküler etkiler (0–5 ölçeği)</h3>
+<div class="tw"><table><thead><tr><th>İlaç sınıfı</th><th>Vazodilatasyon</th><th>Kontraktilite ↓</th><th>Otomatisite ↓ (SA)</th><th>İletim ↓ (AV)</th></tr></thead><tbody>
+<tr><td><b>Fenilalkilamin</b> (verapamil)</td><td>4</td><td><b>4</b></td><td>5</td><td><b>5</b></td></tr>
+<tr><td><b>Benzotiazepin</b> (diltiazem)</td><td>3</td><td>2</td><td>5</td><td>4</td></tr>
+<tr><td><b>Dihidropiridin</b> (nifedipin)</td><td><b>5</b></td><td>1</td><td>1</td><td>0</td></tr>
+</tbody></table></div>
+<div class="two">
+<div class="mini"><h4>DHP</h4><p><b>Vazoselektif</b>, sistemik vazodilatasyon</p></div>
+<div class="mini"><h4>Fenilalkilamin ve benzotiazepinler</h4><p>Vazodilatör etki görülen dozda kalpte <b>miyokard hücrelerini deprese eder</b></p></div>
+</div>
+
+<h3>Ca kanal blokörlerinin üstünlükleri</h3>
+<ul class="check">
+<li>Vital organların kan akımını ve doku perfüzyonunu bozmazlar</li>
+<li>Glukoz ve lipid metabolizması bozukluğu yapmazlar; hatta lipid metabolizmasına olumlu etkileri vardır</li>
+<li>Egzersize toleransı azaltmazlar</li>
+<li>Daha az ve seyrek ortostatik hipotansiyon</li>
+<li>Nifedipin ve DHP'ler sol ventrikülün sistolik ve diyastolik fonksiyonlarında düzeltme yaparlar</li>
+<li>Vazoselektif DHP'ler <b>astımlı, diyabetli ve anjinalı</b> hipertansiflerde kullanılır</li>
+</ul>
+</section>
+
+<section class="blk" id="b13">
+<h2>13 · ADE İnhibitörleri ve ARB'ler</h2>
+<h3>ADE inhibitörleri — etki</h3>
+<ul>
+<li>Plazma ve dokulardaki anjiyotensin miktarını azaltır → hem <b>arteriyollerde hem venüllerde</b> vazodilatasyon, TPDR ↓, kan basıncı ↓</li>
+<li>Böbreklerden renin salgılanması, A-II'nin <b>negatif geri bildirim</b> etkisinden kurtulduğu için artabilir → <b>hiperreninemi</b></li>
+<li><b>Bradikinin</b>, damar endotel hücrelerinde PG sentezini uyararak vazodilatör etkiyi <b>potansiyalize eder</b></li>
+</ul>
+<div class="key"><b>Böbrek üzerindeki etkisi:</b> Böbrek kan akımını <b>artırırlar</b> ancak GF hızında belirgin artma yapmazlar — çünkü <b>eferenti aferentten daha fazla genişletirler</b> (böbreğe fazla kan gelir, fazla kan çıkar), sonuçta kan basıncı düşer. Bu nedenle <b>böbrek fonksiyonu yetersizlerde kullanılmamalıdır</b>.<br>
+Kan basıncını düşürmelerine belirgin bir refleks sempatik stimülasyon ve <b>taşikardi eşlik etmez</b>. Diüretiklerle kan basıncı daha fazla düşer.</div>
+<h3>Yan etkiler</h3>
+<ul>
+<li><b>Öksürük:</b> dokuda kinin, P maddesi etkinliğinin ve PG üretiminin artmasına bağlı</li>
+<li><b>Anjiyoödem</b> (seyrek): dilde, glottiste veya larenkste oluştuğu takdirde <b>subkütan adrenalin</b> ile hemen düzeltilmelidir</li>
+</ul>
+<h3>ADE inhibitörü ilaçlar</h3>
+<p><b>Kaptopril</b> (içerdiği sülfidril grubuna bağlı yan etkileri nedeniyle daha sonra sülfidril içermeyenler çıkarılmıştır), <b>enalapril</b> ve diğerleri: lizinopril, fosinopril, silazapril, kinapril, trandolapril, benazepril, perindopril, ramipril — <b>günde bir kez</b>.</p>
+<div class="tw"><table><thead><tr><th></th><th>Kaptopril</th><th>Enalapril (ön ilaç)</th><th>Lizinopril</th></tr></thead><tbody>
+<tr><td>Sülfidril grubu</td><td><b>İçerir</b></td><td>İçermez</td><td>İçermez</td></tr>
+<tr><td>Besinlerin absorpsiyona etkisi</td><td><b>Azaltır</b></td><td>Azaltmaz</td><td>Azaltmaz</td></tr>
+<tr><td>Etki</td><td>Hızlı + kısa</td><td>Geç + uzun</td><td>Doğrudan etkili</td></tr>
+<tr><td>Böbrek yetmezliği</td><td>Etki süresini uzatır</td><td>Birikebilir, etki süresi uzayabilir</td><td>—</td></tr>
+<tr><td>Yan etkiler</td><td>Ciltte döküntü, <b>tat duyumsama kaybı (aguzi)</b>, böbrek fonksiyon bozukluğu</td><td>Benzer ancak <b>daha seyrek</b></td><td>Seyrek</td></tr>
+</tbody></table></div>
+<p><b>Kombinasyon:</b> Tiazidler ve furosemidle kullanıldığında antihipertansif etki potansiyalize olur; kaptopril de onların yaptığı <b>hipokalemiyi önler</b>. Ağır olgularda kombine kullanılır. Lizinopril, <b>renovasküler HT</b>'nin cerrahi girişim gerektirmeyen olgularında tercih edilir.</p>
+
+<h3>ADE inhibitörlerinin üstünlükleri</h3>
+<ul class="check">
+<li>Vital organların kan akımını azaltmazlar, hatta artırabilirler; GF hızını azaltmazlar (<b>renovasküler HT hariç</b>)</li>
+<li>Glukoz ve lipid metabolizması bozukluğu yapmazlar</li>
+<li>Egzersize toleransı azaltmazlar</li>
+<li>Kalp debisini ve hızını değiştirmezler</li>
+<li>Genellikle refleks taşikardiye neden olmazlar</li>
+<li>Uyuşukluk, zihinsel depresyon, hipovolemi gibi yan etkiler oluşturmazlar; erkekte seksüel fonksiyonları bozmazlar</li>
+<li><b>Hiperkalemi yapabilirler</b>; böbrek tübüluslarında Na⁺ ve ürik asit reabsorpsiyonunu azaltır, <b>ürik asit itrahını artırırlar</b></li>
+</ul>
+
+<h3>Anjiyotensin reseptör blokörleri (ARB)</h3>
+<p>Başta <b>saralazin</b> olmak üzere anjiyotensin II'yi bloke ederek kan basıncını düşürdükleri gösterilmiştir; ancak <b>oral alınamadıklarından</b> ilaç olarak değerleri düşüktür. Daha sonra oral alınabilen <b>peptid olmayanlar</b> geliştirilmiştir: <b>losartan, valsartan ve irbesartan</b> Türkiye'de pazarlanmıştır.</p>
+<div class="key">ARB'lerde <b>kuru öksürük ve anjiyoödem daha seyrektir</b> (bradikinin birikimi olmadığı için).</div>
+</section>
+
+<section class="blk" id="b14">
+<h2>14 · Direkt Etkili Vazodilatörler ve K Kanal Açıcılar</h2>
+<h3>Ortak özellikler</h3>
+<ul>
+<li>Arteriyollerin düz kaslarını gevşeterek TPDR'yi düşürür. <b>Koroner, serebral, splanknik ve renal</b> damar yatağında, cilt ve çizgili kas damar yatağına göre daha fazla genişleme yapar — <b>renal kan akımını artırması üstünlüğüdür</b></li>
+<li>Venüller üzerindeki etkisi <b>zayıftır</b>: kan basıncı düşmesi sonucu refleks olarak kalbi stimüle eder, fakat venöz kapasitansı artırmadığı için <b>kalp debisi aşırı çoğalır</b> → kalbin işi artar (koroner damar yetmezliği olanlarda <b>anjina ve MI riski</b>). Aynı reflekse bağlı olarak böbrekten <b>renin salgılanması da artar</b></li>
+<li>Vazodilatör etkisi kısmen <b>endotel bağımlıdır</b>; damar çeperinde PGI₂ ve diğer vazodilatör PG'lerin sentez ve salıverilmesini artırır; ayrıca intrasellüler depolardan Ca²⁺ salıverilmesini azaltır</li>
+</ul>
+<h3>Hidralazin</h3>
+<div class="warn"><b>Tek başına kullanılabilir mi? HAYIR.</b> Yanına <b>β-blokör</b> (propranolol — refleks taşikardiyi önler) ve <b>diüretik</b> (su ve tuz retansiyonunu önler) eklenir.</div>
+<ul>
+<li>GI kanaldan çabuk ve tama yakın emilir; <b>1–2 saat</b> içinde maksimum plazma konsantrasyonuna ulaşır</li>
+<li>Karaciğerde <b>N-asetil transferaz</b> ile asetillenerek metabolize edilir; biyoyararlanım <b>genetik farklılık</b> gösterir</li>
+<li>Plazma proteinlerine <b>%85</b> bağlanır</li>
+<li>Eliminasyon yarı ömrü kısadır; ancak damar düz kaslarına yüksek afinite gösterdiği için <b>antihipertansif yarı ömrü daha uzundur</b></li>
+<li>Uzun süre kullanılması <b>iyatrojenik lupus sendromuna</b> neden olabilir</li>
+<li><b>Yan etkiler:</b> bulantı, kusma, baş ağrısı, iştahsızlık, diyare, taşikardi, palpitasyon, burun tıkanıklığı, ruhsal depresyon, tremor</li>
+</ul>
+<h3>Potasyum kanal açıcı ilaçlar</h3>
+<div class="two">
+<div class="mini"><h4>Minoksidil</h4><p>Hiperpolarizasyona yol açan membran K kanallarını açar. Arteriyollerin düz kasları gevşer; <b>venüller üzerinde belirgin etkisi yoktur</b>. Hidralazinden <b>daha fazla ve uzun</b> vazodilatasyon yapar. Hidralazinin cevap vermediği <b>refrakter ağır HT</b> ve <b>malign HT</b>'de kullanılır.<br><b>Yan etki: hipertrikoz</b></p></div>
+<div class="mini"><h4>Kromakalim</h4><p>Potasyum kanal açıcı özelliği olan bir vazodilatördür. Damar düz kaslarından başka <b>bronşiyal düz kaslar</b> üzerinde de güçlü gevşetici etkinlik gösterir.</p></div>
+</div>
+</section>
+
+<section class="blk" id="b15">
+<h2>15 · Hipertansif Kriz Tedavisi</h2>
+<p><b>Sodyum nitroprussiat, trimetofan kamsilat, diazoksid.</b></p>
+<div class="warn"><b>Hipertansif kriz:</b> Arteriyel kan basıncının aşırı yükselmesinin eşlik ettiği ve girişim yapılmadığı takdirde <b>hipertansif ensefalopati, intrakraniyal kanama ve akut sol kalp yetmezliği</b> ile ona bağlı ödemin beklendiği <b>acil</b> bir durumdur.<br>
+<b>Eşik:</b> diyastolik kan basıncı <b>&gt;115 mmHg</b> ve sistolik kan basıncı <b>&gt;200 mmHg</b>.<br>
+<b>Amaç:</b> belirtilen organlarda zedelenmeyi önlemek ve kısıtlamak.</div>
+<div class="tw"><table><thead><tr><th>İlaç</th><th>Özellikler</th></tr></thead><tbody>
+<tr><td><b>Sodyum nitroprussiat</b></td><td>Vücutta <b>NO ve CN (siyanür)</b> iyonu salıverir. Hem arteriyolleri hem venülleri genişletir, kan basıncını ve TPDR'yi düşürür. Düz kas hücrelerinde <b>hiperpolarizasyon</b> yapar, Ca girişini inhibe eder. İ.v. infüzyon; rutin kullanımı yok.</td></tr>
+<tr><td><b>Trimetofan kamsilat</b></td><td>İ.v. infüzyonla kullanılır; <b>kısa süreli gangliyon blokörü</b>.</td></tr>
+<tr><td><b>Diazoksid</b></td><td>Tiazid diüretiklerine <b>benzer ama diüretik değildir</b>. Direkt etki ile arteriyolleri genişletir; Ca girişini inhibe eder.</td></tr>
+</tbody></table></div>
+<h3>Sodyum nitroprussiat ve siyanür intoksikasyonu</h3>
+<ul>
+<li>Siyanür iyonu karaciğerde <b>tiyosiyanata</b> dönüştürülerek detoksifiye edilir</li>
+<li>Siyanür zehirlenmesi ortaya çıkarsa <b>sodyum tiyosülfat</b> solüsyonu ve mümkünse <b>hidroksikobalamin</b> i.v. infüzyonla uygulanır</li>
+<li>Uygulama <b>yoğun bakım</b> ünitelerinde kan basıncı devamlı izlenerek yapılır</li>
+<li><b>Erken yan etkiler:</b> bulantı, kusma, ajitasyon. Yüksek hızda ve uzun süren infüzyon siyanür intoksikasyonuna neden olabilir</li>
+<li>Hücrede hızla siyanüre yıkılır; kanda büyük kısmı <b>alyuvarların içinde</b> toplanır. Bir molekül nitroprussiattan <b>5 siyanür radikali</b> oluşur; bir kısmı <b>hemoglobinle birleşerek siyanomethemoglobine</b> çevirir</li>
+<li>Siyanür beyin dahil tüm dokularda <b>sitotoksik tipte hipoksi</b> yapar</li>
+</ul>
+</section>
+
+<section class="blk" id="b16">
+<h2>16 · Basamak Tedavi ve Özel Durumlar</h2>
+<div class="tw"><table><thead><tr><th>Basamak</th><th>Tedavi</th></tr></thead><tbody>
+<tr><td><b>1. basamak</b><br>(monoterapi)</td><td>β-blokör <b>veya</b> diüretik<br>• <b>PRE yüksek</b> → ADE inhibitörü veya β-blokör<br>• <b>PRE düşük</b> → diüretik veya Ca²⁺ blokör veya prazosin/doksazosin<br>• <b>Diyabetik</b> → ADE inhibitörü</td></tr>
+<tr><td><b>2. basamak</b></td><td>Diüretik + β-blokör, buna <b>+ADE</b> veya <b>+Ca²⁺ blokör</b></td></tr>
+<tr><td><b>3. basamak</b></td><td>β-blokör + diüretik + <b>hidralazin</b><br>(Kan basıncı yeterli düşmezse diüretik yerine ADE veya Ca²⁺ blokör)</td></tr>
+<tr><td><b>4. basamak</b></td><td>Üçlü tedavi + <b>adrenerjik nöron blokörü</b></td></tr>
+</tbody></table></div>
+<h3>Eşlik eden hastalığa göre seçim</h3>
+<div class="tw"><table><thead><tr><th>Durum</th><th>Tercih</th></tr></thead><tbody>
+<tr><td>Migren + HT</td><td><b>β-blokör</b></td></tr>
+<tr><td>Konjestif kalp yetmezliği + HT</td><td>Diüretik, β-blokör, ADE inhibitörü ve <b>spironolakton</b></td></tr>
+<tr><td>Benign prostat hiperplazisi + HT</td><td><b>α-blokör</b></td></tr>
+<tr><td>Astım + HT</td><td><b>Kardiyoselektif β-blokör</b> veya vazoselektif DHP</td></tr>
+<tr><td>Diyabet + HT</td><td>ADE inhibitörü; β-blokör gerekirse <b>asebutolol</b></td></tr>
+<tr><td>Kronik renal yetmezlik + HT</td><td><b>Santral etkili sempatolitikler</b> (böbrek kan akımını düşürmez)</td></tr>
+<tr><td>Böbrek fonksiyonu bozuk + HT</td><td><b>Furosemid</b> (PGE₂ ile böbrek kan akımını artırır)</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="blk" id="b17">
+<h2>17 · Hipertansiyon Riskini Artıran İlaçlar</h2>
+<ul class="cols">
+<li>Kombinasyon tipi <b>oral kontraseptifler</b></li>
+<li><b>Kortikosteroidler</b></li>
+<li><b>Siklosporin</b></li>
+<li><b>MAO inhibitörleri</b></li>
+<li><b>Eritropoietin</b></li>
+<li><b>Sempatomimetik ilaçlar</b></li>
+<li><b>Efervesan tabletler</b> içinde fazla miktarda sodyum alınması</li>
+</ul>
+</section>
+</div>
+  <div class="pane" id="pane-test">
+    <div class="controls">
+      <button class="btn" id="reset">&#8635; Sıfırla</button>
+      <span class="pill ok" id="sOk">Doğru: 0</span>
+      <span class="pill bad" id="sBad">Yanlış: 0</span>
+      <span class="pill" id="sLeft">Kalan: 40</span>
+    </div>
+    <div class="result" id="result">
+      <h3>Test tamamlandı</h3>
+      <div class="score" id="score"></div>
+      <p id="pct"></p>
+    </div>
+    <div id="qs"></div>
+  </div>
+</div>
+<footer>Antihipertansif İlaçlar &middot; Dr. Öğr. Üye. Çağlar Macit</footer>
+<script>
+var DATA=[{"q": "Hipertansiyon tanısı için slaytta verilen eşik değerler aşağıdakilerden hangisidir?", "o": ["Sistolik >120 mmHg, diyastolik >80 mmHg", "Sistolik >130 mmHg, diyastolik >85 mmHg", "Sistolik >140 mmHg, diyastolik >90 mmHg", "Sistolik >160 mmHg, diyastolik >100 mmHg", "Sistolik >180 mmHg, diyastolik >110 mmHg"], "a": 2, "e": "Hipertansiyon, sistolik kan basıncının 140 mmHg'yi, diyastolik kan basıncının 90 mmHg'yi aşması ile tanımlanır. 160/100 Evre 2, 180/110 Evre 3 sınırlarıdır."}, {"q": "Esansiyel (primer) hipertansiyon tüm hipertansiyon olgularının yaklaşık yüzde kaçını oluşturur?", "o": ["%5-10", "%20-30", "%40-50", "%60-70", "%90-95"], "a": 4, "e": "Esansiyel hipertansiyon nedeni belli olmayan tiptir ve olguların %90-95'ini oluşturur. %5-10'luk kısım ise altta yatan bir hastalığa bağlı sekonder hipertansiyondur."}, {"q": "Kan basıncı formülüne göre kan basıncı hangi iki değişkenin çarpımıdır?", "o": ["Kalp hızı × atım hacmi", "Kan hacmi × kan viskozitesi", "Venöz dönüş × kalp hızı", "Kalp debisi × TPDR", "Arteriyol çapı × kalp debisi"], "a": 3, "e": "Kan basıncı = Kalp debisi × TPDR (total periferik damar direnci). Antihipertansif ilaçlar da kan basıncını bu iki değişken üzerinden düşürürler."}, {"q": "Kan basıncı yükseldiğinde baroreseptör refleksinin sonucu ne olur?", "o": ["Vazomotor merkez uyarılır, kalp hızı artar", "Renin salgısı artar ve vazokonstriksiyon olur", "Vazomotor merkez inhibe olur, kalp atım hızı azalır ve vazodilatasyon olur", "Parasempatik sistem inhibe olur, vazokonstriksiyon gelişir", "Kalp debisi artar ancak TPDR değişmez"], "a": 2, "e": "Kan basıncı yükseldiğinde baroreseptörler aktive olur, vazomotor merkez (sempatik sistem) inhibe olur; kalp atım hızı azalır ve damarlarda vazodilatasyon gelişir."}, {"q": "Hipertansif bir hastada kan basıncının 100/70 mmHg'ye kadar düşürülmesinin beklenen sonucu nedir?", "o": ["Böbrek kan akımı belirgin artar", "Serebral iskemi belirtileri ortaya çıkar", "Koroner perfüzyon optimal düzeye gelir", "Baroreseptör duyarlılığı normale döner", "Renin salgısı tamamen baskılanır"], "a": 1, "e": "Slaytta belirtildiği gibi kan basıncı 220/150'den 140/90'a düşerse beyin kan akımı azalır; 100/70'e düşerse serebral iskemi belirtileri ortaya çıkar."}, {"q": "Diüretiklerin kısa süreli uygulamasında kan basıncının düşmesinin temel mekanizması nedir?", "o": ["TPDR'nin azalması", "Damar düz kasında intraselüler kalsiyumun azalması", "Renin salgısının baskılanması", "Baroreseptör duyarlılığının artması", "Hacim deplesyonu sonucu venöz dönüş ve kalp debisinin azalması"], "a": 4, "e": "Kısa süreli uygulamada ekstraselüler sıvı hacmi azalır, hipovolemi gelişir, venöz dönüş azalır ve kalp debisi düşer. TPDR azalması ve intraselüler Ca düşüşü uzun süreli (6-8 hafta) etkidir."}, {"q": "Tiazid grubu diüretiklerin primer etki yeri ve mekanizması hangisidir?", "o": ["Proksimal tübül – karbonik anhidraz inhibisyonu", "Henle kulbu çıkan kolu – Na+-K+-2Cl¯ taşıyıcı inhibisyonu", "Distal tübül – Na+/Cl¯ taşıyıcısının inhibisyonu", "Toplayıcı tübül – sodyum kanal blokajı", "Toplayıcı tübül – aldosteron reseptör antagonizması"], "a": 2, "e": "Tiazidlerin primer etki yeri distal tübüldür ve Na+/Cl¯ taşıyıcısının etkinliğini bozarak Na+-Cl¯ geri emilimini inhibe ederler."}, {"q": "Tiazid grubu diüretiklerin kalsiyum üzerine etkisi nedir?", "o": ["Ca2+ atılımını artırır, hipokalsemi yapar", "Kalsiyum metabolizmasını etkilemez", "Ca2+ kanal blokajı yaparak hücre içi kalsiyumu düşürür", "Ca2+ reabsorpsiyonunu artırır, hiperkalsemi yapar", "Yalnızca kemikten kalsiyum salınımını artırır"], "a": 3, "e": "Tiazidler Ca2+ reabsorpsiyonunu artırarak hiperkalsemiye yol açar; bu nedenle yaşlılarda osteoporoz ve hiperkalsiüride de kullanılırlar. Hipokalsemi ise kıvrım diüretiklerinin etkisidir."}, {"q": "GF hızı 30 mL/dak'nın altında olan bir hastada tiazid grubundan hangi ilaç tercih edilir?", "o": ["Hidroklorotiazid", "Klortalidon", "İndapamid", "Politiazid", "Metolazon"], "a": 4, "e": "GF hızı 30 mL/dak altında olanlarda tiazid grubundan sadece METOLAZON tercih edilir."}, {"q": "Furosemidin etki mekanizması aşağıdakilerden hangisidir?", "o": ["Distal tübülde Na+/Cl¯ taşıyıcısını inhibe eder", "Toplayıcı tübülde sodyum kanallarını bloke eder", "Aldosteron reseptörlerini kompetitif olarak bloke eder", "Proksimal tübülde karbonik anhidrazı inhibe eder", "Henle kulbunun çıkan segmentinde Na+-K+-2Cl¯ taşıyıcısının aktivitesini engeller"], "a": 4, "e": "Furosemid, Henle kulbunun çıkan segmentinde Na+-K+-2Cl¯ taşıyıcısının aktivitesini engeller; Na, Cl, K, Mg ve Ca atılımına neden olur."}, {"q": "Spironolaktonun erkeklerde görülen tipik yan etkileri aşağıdakilerden hangisidir?", "o": ["Hipertrikoz ve lupus benzeri sendrom", "Erektil fonksiyon bozukluğu ve prostat hiperplazisi", "Kuru öksürük ve anjiyoödem", "İlk doz senkopu ve ortostatik hipotansiyon", "Aguzi (tat kaybı) ve ciltte döküntü"], "a": 1, "e": "Spironolakton kan basıncını düşürmekle birlikte erektil fonksiyon bozukluğu ve prostat hiperplazisi yapar."}, {"q": "Karbonik anhidraz inhibitörlerinin hipertansiyon tedavisinde fazla kullanılmamasının nedeni nedir?", "o": ["Böbrek yetmezliği yapmaları", "Diüretik etkilerine kısa sürede tolerans gelişmesi", "Hiperkalemi riski taşımaları", "Ağızdan emilmemeleri", "Refleks taşikardi yapmaları"], "a": 1, "e": "Karbonik anhidraz inhibitörlerinin diüretik etkilerine kısa sürede tolerans geliştiği için fazla kullanılmazlar; aköz hümör salgısını azalttıkları için daha çok glokomda tercih edilirler."}, {"q": "Diüretik gruplarına göre kalsiyum ve potasyum üzerindeki etkiler için hangisi doğrudur?", "o": ["Kıvrım → hiperkalsemi; tiazid → hipokalsemi", "Tiazid → hiperkalemi; K tutucular → hipokalemi", "Kıvrım → hipokalsemi; tiazid → hiperkalsemi; K tutucular → hiperkalemi", "Kıvrım → hiperkalemi; tiazid → hiperkalemi", "Tüm diüretikler hipokalsemi yapar"], "a": 2, "e": "Kıvrım diüretikleri Ca atılımını artırarak hipokalsemi, tiazidler Ca reabsorpsiyonunu artırarak hiperkalsemi, K tutucular ise hiperkalemi yapar."}, {"q": "İndometazin ve piroksikam gibi NSAİİ'ler diüretiklerin antihipertansif etkisini nasıl değiştirir?", "o": ["Renin salgısını artırarak artırır", "Prostaglandin sentezini inhibe ederek azaltır", "Değiştirmez", "Böbrek kan akımını artırarak güçlendirir", "Yalnızca kıvrım diüretiklerinin etkisini artırır"], "a": 1, "e": "NSAİİ'ler ve COX-2 inhibitörleri prostaglandin sentezini inhibe ederek diüretiklerin antihipertansif etkilerini azaltırlar."}, {"q": "İntrinsik sempatomimetik etkinliği (İSE) en yüksek olan beta blokör hangisidir?", "o": ["Propranolol", "Metoprolol", "Atenolol", "Nadolol", "Pindolol"], "a": 4, "e": "İSE'si en yüksek olan beta blokör pindolol'dür. Diğer İSE(+) ilaçlar oksprenolol, asebutolol, karteolol ve seliprololdür."}, {"q": "Propranololün negatif <b>dromotrop</b> etkisi ne anlama gelir?", "o": ["Kalbin kasılma gücünü azaltma", "Kalbin uyarılabilirliğini azaltma", "Kalbin ileti hızını azaltma", "Kalp atım hızını azaltma", "Kalbin gevşemesini hızlandırma"], "a": 2, "e": "Negatif dromotrop kalbin ileti hızını azaltmadır. İnotrop kontraktilite, batmotrop uyarılabilirlik, kronotrop ise kalp hızı ile ilgilidir."}, {"q": "Propranololün metabolik etkileri arasında aşağıdakilerden hangisi <b>doğrudur</b>?", "o": ["HDL'yi artırır, trigliseridi azaltır", "Lipid profilini hiç etkilemez", "İnsülin salıverilmesini artırır", "Total kolesterol, VLDL ve TG'yi artırır, HDL'yi azaltır", "Glikojenolizi artırır"], "a": 3, "e": "Propranolol uzun süre kullanıldığında total kolesterol, VLDL ve TG'yi artırır, HDL'yi azaltır (olumsuz etki). Ayrıca glikojenolizi (β2) ve insülin salıverilmesini azaltır."}, {"q": "Beta blokörlerin aniden kesilmesinin en önemli tehlikesi nedir?", "o": ["Tehlikeli taşiaritmiler", "Rebound hipertansiyon yoktur, güvenle kesilebilir", "İyatrojenik lupus sendromu", "Hipertrikoz", "Hepatik koma"], "a": 0, "e": "Beta blokörlerin birden kesilmesi tehlikeli taşiaritmilere neden olur; doz azaltılarak kesilmelidir."}, {"q": "Prazosinin en karakteristik yan etkisi olan 'ilk doz senkopu'nu azaltmak için ne önerilir?", "o": ["İlk doz normal dozun 1/3'ü veya 1/4'ü kadar ve yatmadan önce alınmalıdır", "İlk doz normalin iki katı verilmelidir", "İlk doz sabah aç karnına alınmalıdır", "İlacın yanında mutlaka bir beta blokör verilmelidir", "Hasta ilk doz sonrası ayakta durmalıdır"], "a": 0, "e": "İlk doz senkopunu hafifletmek için ilk doz, normal dozun 1/3'ü veya 1/4'ü kadar olacak şekilde ve özellikle yatmadan önce alınmalıdır."}, {"q": "Santral etkili sempatolitik ilaçlar antihipertansif etkilerini hangi reseptör üzerinden oluşturur?", "o": ["Periferik α1 reseptörlerini bloke ederek", "Kalpteki β1 reseptörlerini bloke ederek", "Damar düz kasında β2 reseptörlerini uyararak", "Beyin sapındaki nöronların postsinaptik α2 reseptörlerini uyararak", "Böbrekteki anjiyotensin reseptörlerini bloke ederek"], "a": 3, "e": "Klonidin, guanfasin, guanabenz ve metildopa beyin sapında nucleus tractus solitarii ve vazomotor merkezdeki nöronların postsinaptik α2 reseptörlerini uyararak vazomotor merkezi inhibe ederler."}, {"q": "Klonidin tedavisi aniden kesilirse ne görülür ve bu nedenle nasıl kesilmelidir?", "o": ["Hipotansif şok görülür; ilaç aniden kesilmelidir", "Bradikardi görülür; atropinle kesilmelidir", "Rebound hipertansiyon veya hipertansif kriz görülür; doz azaltılarak kesilmelidir", "Hiçbir şey olmaz; istenildiği gibi kesilebilir", "Hipoglisemi görülür; glukoz verilerek kesilmelidir"], "a": 2, "e": "Klonidin kesildiğinde veya birkaç gün atlandığında rebound hipertansiyon veya hipertansif kriz gelişir (tremor, terleme, bulantı, baş ağrısı, aritmiler, huzursuzluk, uykusuzluk). Bu nedenle doz azaltılarak kesilmelidir."}, {"q": "Metildopanın etki mekanizması aşağıdakilerden hangisidir?", "o": ["Yalancı nöromediyatör (alfa-metil NA) oluşturarak α2 reseptörlerini uyarır", "Veziküler amin pompasını bloke eder", "MAO enzimini inhibe eder", "Dopamin beta hidroksilazı aktive eder", "Periferik α1 reseptörlerini bloke eder"], "a": 0, "e": "Metildopa yalancı nöromediyatör olan alfa-metil noradrenalini oluşturur; bu madde sinir uçlarından NA ile birlikte salıverilir ve α2 reseptörleri uyararak antihipertansif etki gösterir."}, {"q": "Peynir reaksiyonu hangi ilaç grubu kullanan hastalarda ortaya çıkar?", "o": ["ADE inhibitörleri", "Kalsiyum kanal blokörleri", "Seçici olmayan MAO inhibitörleri", "Tiazid diüretikleri", "Potasyum kanal açıcıları"], "a": 2, "e": "Seçici olmayan MAO inhibitörü kullananlarda besinle alınan tiramin yıkılamaz, sistemik dolaşıma geçer ve NA salınımını artırarak hipertansiyona neden olur (peynir reaksiyonu)."}, {"q": "Amlodipinin uzun etkili olmasının nedenleri arasında aşağıdakilerden hangisi <b>yoktur</b>?", "o": ["Yarılanma ömrünün uzun olması", "Plazma proteinlerine hiç bağlanmaması", "Metabolik inaktivasyonunun yavaş olması", "Sanal dağılım hacminin büyük olması", "Reseptörüne yavaş bağlanıp yavaş ayrılması"], "a": 1, "e": "Amlodipinin uzun etkili olmasının nedenleri: uzun yarılanma ömrü, yavaş metabolik inaktivasyon, büyük sanal dağılım hacmi ve reseptörüne yavaş bağlanıp yavaş ayrılmasıdır."}, {"q": "Verapamilin kan basıncı düşmesine bağlı etkileriyle ilgili hangisi doğrudur?", "o": ["Belirgin refleks taşikardi yapar ve bu etkileri maskelenir", "Negatif inotrop, kronotrop ve dromotrop etkileri refleks taşikardi ile baskılanmaz", "Pozitif inotrop etkilidir", "Kalpte hiçbir etkisi yoktur", "Konstipasyon yerine diyare yapar"], "a": 1, "e": "Verapamilin negatif inotrop, kronotrop ve dromotrop etkileri, kan basıncı düşmesiyle ortaya çıkan refleks taşikardi ile baskılanmaz. Damar dışı düz kas gevşetici etkisi güçlü olduğu için konstipasyon yapar."}, {"q": "Koroner damarları en iyi dilate eden ve konjestif kalp yetmezliğini artırmayan kalsiyum kanal blokörü hangisidir?", "o": ["Nifedipin", "Amlodipin", "Verapamil", "Diltiazem", "Mibefradil"], "a": 3, "e": "Diltiazem antianjinal etkilidir, koroner damarları en iyi dilate eder, negatif inotrop ve kronotroptur ve konjestif kalp yetmezliğini artırmaz."}, {"q": "ADE inhibitörlerinin böbrek hemodinamiği üzerindeki etkisi için hangisi doğrudur?", "o": ["Eferenti aferentten daha fazla genişletirler; böbrek kan akımı artar ama GF hızında belirgin artma olmaz", "Aferenti eferentten daha fazla genişletirler", "Hem aferent hem eferenti daraltırlar", "Böbrek kan akımını azaltırlar", "GF hızını belirgin olarak artırırlar"], "a": 0, "e": "ADE inhibitörleri eferent arteriyolü aferentten daha fazla genişletir; böbreğe fazla kan gelir ve fazla kan çıkar, böbrek kan akımı artar ancak GF hızında belirgin artış olmaz. Bu nedenle böbrek fonksiyonu yetersizlerde kullanılmamalıdır."}, {"q": "ADE inhibitörlerinin öksürük yapmasının nedeni nedir?", "o": ["Bronkokonstriksiyon yapmaları", "Histamin salınımını artırmaları", "Beta2 reseptörlerini bloke etmeleri", "Akciğerde ödem yapmaları", "Dokuda kinin, P maddesi etkinliğinin ve PG üretiminin artması"], "a": 4, "e": "ADE inhibitörlerinde görülen öksürük, dokuda kinin ve P maddesi etkinliğinin ve prostaglandin üretiminin artmasına bağlıdır."}, {"q": "Kaptopril ile enalapril karşılaştırıldığında hangisi <b>doğrudur</b>?", "o": ["Kaptopril sülfidril içermez, etkisi geç ve uzundur", "Enalapril bir ön ilaç değildir, doğrudan etkilidir", "Enalaprilde besinler absorpsiyonu azaltır", "Kaptopril yan etki açısından enalaprilden daha güvenlidir", "Kaptopril sülfidril grubu içerir, etkisi hızlı ve kısadır; besinler absorpsiyonunu azaltır"], "a": 4, "e": "Kaptopril sülfidril grubu içerir, besinler absorpsiyonunu azaltır, etkisi hızlı ve kısadır. Enalapril ön ilaçtır, sülfidril içermez, etkisi geç başlar ve uzun sürer; yan etkileri daha seyrektir."}, {"q": "Anjiyotensin reseptör blokörleri ile ilgili hangisi doğrudur?", "o": ["Saralazin oral alınabilen ilk ARB'dir", "ARB'lerde kuru öksürük ADE inhibitörlerinden daha sıktır", "ARB'ler anjiyotensin dönüştürücü enzimi inhibe eder", "ARB'ler yalnızca parenteral kullanılır", "Losartan, valsartan ve irbesartan oral alınabilen peptid olmayan türevlerdir"], "a": 4, "e": "Saralazin oral alınamadığı için ilaç olarak değeri düşüktür. Daha sonra oral alınabilen peptid olmayanlar geliştirilmiştir: losartan, valsartan ve irbesartan. ARB'lerde kuru öksürük ve anjiyoödem daha seyrektir."}, {"q": "Hidralazin neden tek başına antihipertansif olarak kullanılmaz ve yanına neler eklenir?", "o": ["Tek başına kullanılabilir, ek ilaç gerekmez", "Refleks taşikardi ve su-tuz retansiyonu nedeniyle; beta blokör ve diüretik eklenir", "Hipokalemi yaptığı için; potasyum tutucu diüretik eklenir", "Bradikardi yaptığı için; atropin eklenir", "Hiperkalemi yaptığı için; kıvrım diüretiği eklenir"], "a": 1, "e": "Hidralazin tek başına kullanılmaz: refleks taşikardi için beta blokör (propranolol), su ve tuz retansiyonunu önlemek için diüretik eklenir."}, {"q": "Hidralazinin uzun süre kullanımına bağlı gelişebilen karakteristik sendrom hangisidir?", "o": ["İyatrojenik lupus sendromu", "Hipertrikoz", "Serotonin sendromu", "Cushing sendromu", "Stevens-Johnson sendromu"], "a": 0, "e": "Hidralazinin uzun süre kullanılması iyatrojenik lupus sendromuna neden olabilir."}, {"q": "Minoksidilin etki mekanizması ve karakteristik yan etkisi hangisidir?", "o": ["Membran K kanallarını açarak hiperpolarizasyon – hipertrikoz", "L tipi Ca kanal blokajı – ayak bileği ödemi", "Aldosteron antagonizması – jinekomasti", "α1 blokajı – ilk doz senkopu", "ADE inhibisyonu – kuru öksürük"], "a": 0, "e": "Minoksidil hiperpolarizasyona yol açan membran K kanallarını açar, arteriyol düz kaslarını gevşetir; karakteristik yan etkisi hipertrikozdur."}, {"q": "Hipertansif kriz tanımında verilen kan basıncı eşik değerleri hangileridir?", "o": ["Diyastolik >90 mmHg ve sistolik >140 mmHg", "Diyastolik >100 mmHg ve sistolik >160 mmHg", "Diyastolik >110 mmHg ve sistolik >180 mmHg", "Diyastolik >115 mmHg ve sistolik >200 mmHg", "Diyastolik >130 mmHg ve sistolik >220 mmHg"], "a": 3, "e": "Hipertansif krizde diyastolik kan basıncı 115 mmHg ve sistolik kan basıncı 200 mmHg'nin üzerindedir."}, {"q": "Sodyum nitroprussiatın etkileri için hangisi doğrudur?", "o": ["Vücutta NO ve siyanür iyonu salıverir; hem arteriyolleri hem venülleri genişletir", "Yalnızca arteriyolleri genişletir", "Düz kas hücrelerinde depolarizasyon yapar", "Kalsiyum girişini artırır", "Ağızdan kullanılır"], "a": 0, "e": "Sodyum nitroprussiat vücutta NO ve CN (siyanür) iyonu salıverir; hem arteriyolleri hem venülleri genişletir, TPDR'yi düşürür, düz kas hücrelerinde hiperpolarizasyon yapar ve Ca girişini inhibe eder. İ.v. infüzyonla kullanılır."}, {"q": "Diyabetik bir hipertansiyon hastasında 1. basamak tedavide tercih edilen ilaç grubu hangisidir?", "o": ["Tiazid diüretiği", "Beta blokör", "Alfa blokör", "ADE inhibitörü", "Adrenerjik nöron blokörü"], "a": 3, "e": "Basamak tedavi şemasında diyabetik hastada ADE inhibitörü tercih edilir."}, {"q": "Basamak tedavide 3. basamak kombinasyonu aşağıdakilerden hangisidir?", "o": ["Yalnızca diüretik", "Diüretik + beta blokör", "Beta blokör + diüretik + hidralazin", "Üçlü tedavi + adrenerjik nöron blokörü", "ADE inhibitörü + ARB"], "a": 2, "e": "3. basamak tedavi beta blokör + diüretik + hidralazindir. Kan basıncı yeterince düşmezse diüretik yerine ADE veya Ca blokör kullanılır. 4. basamakta üçlü tedaviye adrenerjik nöron blokörü eklenir."}, {"q": "Benign prostat hiperplazisi (BPH) ile birlikte hipertansiyonu olan bir hastada tercih edilecek ilaç grubu hangisidir?", "o": ["Beta blokör", "Tiazid diüretiği", "Kalsiyum kanal blokörü", "Alfa blokör", "Santral etkili sempatolitik"], "a": 3, "e": "BPH + HT birlikteliğinde alfa blokörler tercih edilir; hem kan basıncını düşürür hem de prostat düz kasını gevşeterek idrar yapmayı kolaylaştırır."}, {"q": "Migren ile birlikte hipertansiyonu olan hastada tercih edilen grup hangisidir?", "o": ["Beta blokör", "Alfa blokör", "Osmotik diüretik", "Potasyum kanal açıcı", "Gangliyon blokörü"], "a": 0, "e": "Migren + HT birlikteliğinde beta blokör tercih edilir; propranolol hem antihipertansif hem migren profilaksisinde etkilidir."}, {"q": "Astımı olan bir hipertansiyon hastasında beta blokör seçimi nasıl olmalıdır?", "o": ["Nonselektif beta blokör tercih edilir", "Kardiyoselektif beta blokör tercih edilir çünkü daha az bronkokonstriksiyon yapar", "İSE pozitif nonselektif beta blokör tercih edilir", "Beta blokör kesinlikle kullanılmaz, yerine gangliyon blokörü verilir", "Membran stabilizasyonu yapan beta blokör tercih edilir"], "a": 1, "e": "Kardiyoselektif (β1 selektif) ilaçlar daha az bronkokonstriksiyon yaptıkları için astım + HT birlikteliğinde tercih edilir. Ayrıca vazoselektif DHP'ler de astımlı hipertansiflerde kullanılır."}], L=['A','B','C','D','E'], st=[];
+function esc(s){return s;}
+function render(){
+ var w=document.getElementById('qs'); w.innerHTML=''; st=DATA.map(function(){return null;});
+ DATA.forEach(function(d,i){
+  var c=document.createElement('div'); c.className='mq'; c.id='q'+(i+1);
+  var h='<div class="mq-head"><span class="mq-num">'+(i+1)+'.</span><span class="mq-q">'+d.q+'</span></div><div class="opts">';
+  d.o.forEach(function(o,j){h+='<button class="opt" data-i="'+i+'" data-j="'+j+'"><span class="letter">'+L[j]+'</span><span>'+o+'</span></button>';});
+  h+='</div><div class="mexp"><b>Açıklama:</b> '+d.e+'</div>';
+  c.innerHTML=h; w.appendChild(c);
+ });
+ upd();
+}
+function upd(){
+ var ok=0,bad=0;
+ st.forEach(function(v){if(v===1)ok++;else if(v===0)bad++;});
+ document.getElementById('sOk').textContent='Doğru: '+ok;
+ document.getElementById('sBad').textContent='Yanlış: '+bad;
+ document.getElementById('sLeft').textContent='Kalan: '+(DATA.length-ok-bad);
+ var r=document.getElementById('result');
+ if(ok+bad===DATA.length){
+  r.classList.add('show');
+  document.getElementById('score').textContent=ok+' / '+DATA.length;
+  document.getElementById('pct').textContent='Başarı: %'+Math.round(ok*100/DATA.length);
+ } else { r.classList.remove('show'); }
+}
+document.addEventListener('click',function(e){
+ var b=e.target.closest('.opt'); if(!b)return;
+ var i=+b.dataset.i, j=+b.dataset.j;
+ if(st[i]!==null&&st[i]!==undefined)return;
+ var card=document.getElementById('q'+(i+1)), a=DATA[i].a;
+ card.querySelectorAll('.opt').forEach(function(o){
+  var k=+o.dataset.j; o.disabled=true;
+  if(k===a)o.classList.add('correct');
+  else if(k===j)o.classList.add('wrong');
+  else o.classList.add('dim');
+ });
+ card.classList.add('done');
+ st[i]=(j===a)?1:0; upd();
+});
+document.getElementById('reset').addEventListener('click',function(){
+ render(); window.scrollTo({top:0,behavior:'smooth'});
+});
+document.querySelectorAll('.tab').forEach(function(t){
+ t.addEventListener('click',function(){
+  document.querySelectorAll('.tab').forEach(function(x){x.classList.remove('on');});
+  document.querySelectorAll('.pane').forEach(function(x){x.classList.remove('on');});
+  t.classList.add('on');
+  document.getElementById(t.dataset.p).classList.add('on');
+  window.scrollTo({top:0,behavior:'instant'});
+ });
+});
+render();
+</script>
+</body>
+</html>

@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Konjestif Kalp Yetmezliği ve Antianjinal İlaçlar - Özet ve Test</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+<style>*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#f7f5f0;--card-bg:#fff;--text:#2c2c2c;--text-muted:#6b6b6b;--accent:#1a6b4e;--accent-light:#e8f5ee;--border:#e2ddd5;--answer-bg:#fdf8f0;--answer-border:#e8c87a;--ok:#1f7a4d;--ok-bg:#d3eedd;--ok-bd:#2f9a63;--bad:#b5442d;--bad-bg:#f8d8cf;--bad-bd:#cf5a40}
+body{font-family:'Source Sans 3',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6}
+.hero{width:100%;padding:3rem 1.5rem 2rem;text-align:center;background:linear-gradient(135deg,#1a6b4e 0%,#0d3d2d 100%);color:#fff;position:relative}
+.hero h1{font-family:'Playfair Display',serif;font-size:2rem;font-weight:700}
+.hero p{font-size:1rem;opacity:.85;margin-top:.4rem}
+.back-link{display:inline-flex;align-items:center;gap:.4rem;color:rgba(255,255,255,.75);text-decoration:none;font-size:.9rem;margin-bottom:1rem}
+.back-link:hover{color:#fff}
+.tabbar{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:1px solid var(--border);box-shadow:0 2px 8px rgba(0,0,0,.04)}
+.tabbar-in{max-width:900px;margin:0 auto;display:flex;gap:.5rem;padding:.7rem 1rem}
+.tab{flex:1;padding:.7rem 1rem;border:2px solid var(--accent);border-radius:9px;background:#fff;color:var(--accent);font:600 .95rem 'Source Sans 3',sans-serif;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:.45rem}
+.tab:hover{background:var(--accent-light)}
+.tab.on{background:var(--accent);color:#fff}
+.container{max-width:900px;margin:0 auto;padding:2rem 1.5rem 4rem}
+.pane{display:none}.pane.on{display:block}
+.blk{background:var(--card-bg);border:1px solid var(--border);border-radius:14px;padding:1.5rem 1.6rem;margin-bottom:1.5rem}
+.blk h2{font-family:'Playfair Display',serif;font-size:1.4rem;color:var(--accent);border-bottom:2px solid var(--accent-light);padding-bottom:.5rem;margin-bottom:1rem}
+.blk h3{font-size:1.06rem;color:#14543d;margin:1.3rem 0 .55rem;font-weight:600}
+.blk h4{font-size:.96rem;color:#14543d;margin-bottom:.35rem;font-weight:600}
+.blk p{margin-bottom:.7rem}
+.blk ul,.blk ol{margin:0 0 .8rem 1.25rem}
+.blk li{margin-bottom:.35rem}
+.blk ul.check{list-style:none;margin-left:0}
+.blk ul.check li{padding-left:1.45rem;position:relative}
+.blk ul.check li::before{content:'\2713';position:absolute;left:0;color:var(--accent);font-weight:700}
+ol.cols{columns:2;column-gap:2rem}
+ol.bigol li{margin-bottom:.5rem}
+ul.cols{columns:2;column-gap:2rem;list-style:none;margin-left:0}
+ul.cols li{padding-left:1rem;position:relative;break-inside:avoid}
+ul.cols li::before{content:'\2022';position:absolute;left:0;color:var(--accent)}
+.tw{overflow-x:auto;margin-bottom:1rem;-webkit-overflow-scrolling:touch}
+table{width:100%;min-width:460px;border-collapse:collapse;font-size:.92rem}
+th{background:var(--accent);color:#fff;padding:.55rem .7rem;text-align:left;font-weight:600}
+td{padding:.55rem .7rem;border-bottom:1px solid var(--border);vertical-align:top}
+tbody tr:nth-child(even){background:#faf9f6}
+.key{background:var(--answer-bg);border-left:4px solid var(--answer-border);border-radius:0 8px 8px 0;padding:.85rem 1rem;margin:1rem 0;font-size:.95rem}
+.key h4{margin-bottom:.4rem}
+.warn{background:#fdeeea;border-left:4px solid var(--bad-bd);border-radius:0 8px 8px 0;padding:.85rem 1rem;margin:1rem 0;font-size:.95rem}
+.case{background:var(--accent-light);border:1px solid #bfe0cf;border-radius:10px;padding:1rem 1.1rem;margin:1rem 0}
+.case h4{color:var(--accent)}
+.formula{text-align:center;font-weight:700;font-size:1.05rem;letter-spacing:.02em;background:var(--accent-light);color:#0f4a33;border-radius:10px;padding:.9rem;margin:.9rem 0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin:.8rem 0}
+.mini{background:#faf9f6;border:1px solid var(--border);border-radius:10px;padding:.8rem .9rem;font-size:.93rem}
+.chain{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center;margin:.8rem 0}
+.chain span{background:var(--accent-light);color:#0f4a33;border-radius:20px;padding:.3rem .75rem;font-size:.85rem;font-weight:600}
+.chain span+span::before{content:'\2192 ';margin-right:.25rem;color:var(--accent);font-weight:400}
+.tag{display:inline-block;background:var(--accent);color:#fff;border-radius:5px;padding:.08rem .45rem;font-size:.78rem;font-weight:600;margin-right:.3rem}
+.note{font-size:.9rem;color:var(--text-muted);font-style:italic}
+.toc{background:var(--card-bg);border:1px solid var(--border);border-radius:14px;padding:1.2rem 1.4rem;margin-bottom:1.5rem}
+.toc h3{font-family:'Playfair Display',serif;color:var(--accent);margin-bottom:.6rem}
+.toc ol{columns:2;column-gap:2rem;margin-left:1.1rem;font-size:.93rem}
+.toc a{color:var(--text);text-decoration:none}
+.toc a:hover{color:var(--accent);text-decoration:underline}
+.controls{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin-bottom:1.5rem;position:sticky;top:3.9rem;z-index:20;background:var(--bg);padding:.8rem 0}
+.btn{padding:.55rem 1.1rem;border:2px solid var(--accent);border-radius:8px;font-weight:600;font-size:.88rem;cursor:pointer;font-family:inherit;background:#fff;color:var(--accent)}
+.btn:hover{background:var(--accent-light)}
+.pill{padding:.4rem .8rem;border-radius:20px;font-size:.85rem;font-weight:600;background:#fff;border:1px solid var(--border)}
+.pill.ok{color:var(--ok);border-color:var(--ok-bd)}
+.pill.bad{color:var(--bad);border-color:var(--bad-bd)}
+.mq{background:var(--card-bg);border:1px solid var(--border);border-radius:12px;padding:1.2rem 1.25rem 1.05rem;margin-bottom:1rem}
+.mq-head{display:flex;gap:.7rem;margin-bottom:.85rem}
+.mq-num{color:var(--accent);font-weight:700;min-width:2rem}
+.mq-q{font-weight:500}
+.opts{display:flex;flex-direction:column;gap:.45rem}
+.opt{display:flex;gap:.7rem;align-items:flex-start;text-align:left;width:100%;padding:.6rem .8rem;border:1.5px solid var(--border);border-radius:9px;background:#fff;font:400 .94rem 'Source Sans 3',sans-serif;color:var(--text);cursor:pointer;line-height:1.45}
+.opt:hover:not(:disabled){border-color:var(--accent);background:var(--accent-light)}
+.opt:disabled{cursor:default}
+.letter{flex-shrink:0;width:1.6rem;height:1.6rem;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.8rem;background:var(--accent-light);color:var(--accent)}
+.opt.correct{border-color:var(--ok-bd);background:var(--ok-bg);color:#14472e;font-weight:600}
+.opt.correct .letter{background:var(--ok);color:#fff}
+.opt.wrong{border-color:var(--bad-bd);background:var(--bad-bg);color:#6e2414}
+.opt.wrong .letter{background:var(--bad);color:#fff}
+.opt.dim{opacity:.5}
+.mexp{display:none;margin-top:.85rem;padding:.7rem .9rem;background:var(--answer-bg);border-left:3px solid var(--answer-border);border-radius:0 6px 6px 0;font-size:.91rem;color:#3d2f0a}
+.mq.done .mexp{display:block}
+.result{display:none;background:var(--card-bg);border:2px solid var(--accent);border-radius:14px;padding:1.5rem;text-align:center;margin-bottom:1.5rem}
+.result.show{display:block}
+.result h3{font-family:'Playfair Display',serif;color:var(--accent);font-size:1.4rem;margin-bottom:.4rem}
+.score{font-size:2rem;font-weight:700;color:var(--accent)}
+footer{text-align:center;padding:2rem 1.5rem;color:var(--text-muted);font-size:.85rem;border-top:1px solid var(--border)}
+@media(max-width:700px){
+.two{grid-template-columns:1fr}
+ol.cols,ul.cols,.toc ol{columns:1}
+.hero h1{font-size:1.55rem}
+.container{padding:1.25rem 1rem 3rem}
+.blk{padding:1.1rem 1rem}
+.tabbar-in{padding:.6rem .7rem;gap:.4rem}
+.tab{font-size:.88rem;padding:.6rem .5rem}
+.controls{top:3.6rem;gap:.35rem;padding:.6rem 0}
+.btn,.pill{font-size:.8rem;padding:.4rem .7rem}
+.opt{font-size:.9rem;padding:.55rem .65rem}
+table{font-size:.85rem}
+th,td{padding:.45rem .5rem}
+}
+td,th{overflow-wrap:break-word}
+</style>
+</head>
+<body>
+<div class="hero">
+  <a class="back-link" href="./">&larr; Farmakoloji II</a>
+  <h1>Konjestif Kalp Yetmezliği ve Antianjinal İlaçlar</h1>
+  <p>Dr. Öğr. Üyesi Çağlar Macit &middot; Detaylı özet ve 36 soruluk test</p>
+</div>
+<div class="tabbar"><div class="tabbar-in">
+  <button class="tab on" data-p="pane-ozet">&#128214; Detaylı Özet</button>
+  <button class="tab" data-p="pane-test">&#9999;&#65039; Test (36 soru)</button>
+</div></div>
+<div class="container">
+  <div class="pane on" id="pane-ozet"><div class="toc"><h3>İçindekiler</h3><ol><li><a href="#b1">Konjestif Kalp Yetmezliği Nedir?</a></li><li><a href="#b2">Ön Yük, Arka Yük ve Tedavi Hedefi</a></li><li><a href="#b3">Belirtiler ve Kompansasyon Mekanizmaları</a></li><li><a href="#b4">KKY'de Kullanılan İlaçlar</a></li><li><a href="#b5">Kalp Glikozidleri (Dijitaller)</a></li><li><a href="#b6">Vazodilatörler</a></li><li><a href="#b7">Diüretikler, Beta Blokörler ve PDE İnhibitörleri</a></li><li><a href="#b8">Anjina Pektoris Nedir?</a></li><li><a href="#b9">Anjina Pektoris Çeşitleri</a></li><li><a href="#b10">Antianjinal İlaçların Etki İlkeleri</a></li><li><a href="#b11">Organik Nitratlar (Nitrovazodilatörler)</a></li><li><a href="#b12">Kalsiyum Kanal Blokörleri</a></li><li><a href="#b13">β-Adrenoseptör Blokörleri ve Kombinasyonlar</a></li><li><a href="#b14">Yeni Antianjinal İlaçlar</a></li></ol></div>
+<section class="blk" id="b1">
+<h2>1 · Konjestif Kalp Yetmezliği Nedir?</h2>
+<div class="key"><b>Tanım:</b> Kalbin dokulara, onların gereksindikleri oksijen ve diğer maddeleri yeterli derecede taşıyacak miktarda <b>kan pompalayamamasıdır</b>.</div>
+<h3>Normal kalp fizyolojisi — kısa hatırlatma</h3>
+<p>Vücutta kirlenen kan sağ atriyumdan <b>triküspid</b> kapak aracılığıyla sağ ventriküle geçer ve oradan temizlenmek üzere <b>pulmoner arter</b> ile akciğerlere pompalanır (oksijensiz, CO₂'den zengin). <b>Pulmoner ven</b> ile oksijenlenmiş kan sol atriyuma, <b>mitral</b> kapaktan sol ventriküle geçer ve sistol sırasında <b>aortadan</b> tüm vücuda pompalanır.</p>
+<p class="note">Diyastolde kan dolumu sağlanır, sistolde kontraksiyon ile kan pompalanır.</p>
+<h3>KKY nedenleri</h3>
+<ul class="cols">
+<li>Koroner arter hastalığı</li><li>Miyokard enfarktüsü</li><li>Hipertansiyon</li><li>Kalp kapakçık hastalıkları</li>
+<li>Kalp kası enfeksiyonu (kardiyomiyopati)</li><li>Akciğer hastalıkları</li><li>Anemi</li>
+<li>Hipertiroidizm</li><li>Hipotiroidizm</li><li>Böbrek yetmezliği</li><li>Atriyal fibrilasyon</li>
+</ul>
+<h3>KKY'de temel bozukluk</h3>
+<p>Miyokardın <b>kasılma gücünde azalma</b> ve kalp boşluklarında <b>genişleme</b> vardır. Art yük (arka yük) artar, sistolik fonksiyonda baskılanma olur, ventriküller giderek genişler ve kasılma işlevi azalır.</p>
+</section>
+
+<section class="blk" id="b2">
+<h2>2 · Ön Yük, Arka Yük ve Tedavi Hedefi</h2>
+<div class="two">
+<div class="mini"><h4>Ön yük (preşarj)</h4><p>Kalbin kasılmasından <b>önce</b> ventriküllere dolan kan hacmi.</p></div>
+<div class="mini"><h4>Arka yük (postşarj)</h4><p>Kalbin kasılması <b>sırasında (sistolde)</b> arterdeki basınç. <b>Arka yük azalırsa kasılma artar.</b></p></div>
+</div>
+<div class="key"><b>Tedavi hedefi:</b> pozitif inotrop etki (kasılma gücü ↑) sağlamak ve ön yük veya arka yükü azaltmak.</div>
+<h3>Fizyopatoloji yönünden 3 tip</h3>
+<ol>
+<li>Sol ventrikül <b>sistolik</b> disfonksiyonu</li>
+<li>Sol ventrikül <b>diyastolik</b> disfonksiyonu</li>
+<li>Mitral/aorta kapakçığı yetmezliği veya <b>tirotoksikoz</b></li>
+</ol>
+<h3>Sistolik ve diyastolik disfonksiyonun karşılaştırılması</h3>
+<div class="tw"><table><thead><tr><th></th><th>Sistolik disfonksiyon</th><th>Diyastolik disfonksiyon</th></tr></thead><tbody>
+<tr><td><b>Temel kusur</b></td><td>Kalp tam olarak kasılamaz; kalp kasının güçsüzlüğü veya kapak malformasyonları nedeniyle bütün kanı pompalayamaz</td><td>Ventrikülün diyastol sırasında <b>uyuncunun (genişleme yeteneğinin) azalması</b>; ventrikül çeperinin rijiditesi artmıştır</td></tr>
+<tr><td><b>Sonuç</b></td><td>Kan ventrikülde kalır, dokulara ve akciğerlere giden kan azalır</td><td>Kalp kası sert ve kalın olduğu için kan geriye birikir; sol atriyum ve akciğerde <b>konjesyon</b></td></tr>
+</tbody></table></div>
+<div class="key"><b>Starling eğrisi (ventrikül fonksiyon eğrisi):</b> Ventriküllerin sistolde arterlere pompaladığı kan hacmi (atış hacmi), ventrikül miyokardının <b>diyastol sonundaki gerilme derecesi</b> ile doğru orantılıdır — ne kadar çok kan gelirse o kadar çok gerilir ve o kadar çok kan pompalar.</div>
+<h3>KKY neden çoğunlukla sol ventrikül yetmezliği olarak görülür?</h3>
+<ul>
+<li>Kalbin sistolde yenmesi gereken <b>yükün arttığı</b> durumlarda (aorta kapakçığı yetmezliği, hipertansiyon)</li>
+<li>Ventrikülün pompalaması gereken <b>kan hacminin arttığı</b> durumlarda (mitral yetmezlik, ductus arteriosus açıklığı)</li>
+<li>Kronik koroner yetmezliğinin yaptığı <b>iskemiye</b> bağlı olarak</li>
+</ul>
+<h3>KKY'ye giden süreç</h3>
+<div class="chain"><span>Diyastol sonu hacim ↑</span><span>Ventrikül hipertrofisi</span><span>Diyastol sonu gerilim ↑</span><span>Sistolik fonksiyon bozulur</span><span>Rezidüel kan</span><span>Atış hacmi ve kalp debisi ↓</span></div>
+<p class="note">Kalp artan yük ile bir süre mücadele edebilir; pompalanamayıp kalan kana <b>rezidüel kan</b> denir. Kalp kendini dekompanse etmeye çalışır.</p>
+</section>
+
+<section class="blk" id="b3">
+<h2>3 · Belirtiler ve Kompansasyon Mekanizmaları</h2>
+<h3>Ana belirtiler</h3>
+<ul>
+<li>Ventrikülün <b>gerisinde</b> konjesyon: sol ventrikül yetmezliğinde <b>akciğerde</b>, sağ ventrikül yetmezliğinde <b>sistemik venöz dolaşımda</b></li>
+<li>Debi azalır, <b>doku hipoperfüzyonu</b> gelişir: güçsüzlük, yorgunluk, dispne, egzersiz toleransında azalma</li>
+<li>Nefes darlığı, ayak-bacaklarda şişme, gece yatarken nefes alma güçlüğü, köpüklü balgamla öksürük, gece idrara çıkma artışı, karında şişkinlik ve iştahsızlık, konfüzyon ve hafıza bozukluğu</li>
+</ul>
+<div class="key">KKY sonucu <b>hipervolemi (ödem)</b> oluşur. ADH (vazopressin) artar; hipervolemi nedeniyle <b>renin salgılanması frenlenir</b>. <b>Atriyal natriüretik peptid</b> hipervolemiyi kompanse etmek için salınır.</div>
+<h3>Kompansasyon mekanizmaları</h3>
+<h4>1. Sempatoadrenal etkinlik</h4>
+<p>KKY gelişirken sempatik sistem aktive olur, katekolamin salgılanması artar (adrenalin ve NA ↑). Bu nedenle yetmezlikte <b>taşikardi</b> ve periferde yaygın <b>vazokonstriksiyon</b> vardır. Yetmezlik belirginleştiğinde kalp debisi daha da azalır ve refleks olarak sempatik etkinlik daha da artar. Bu durum ön yükü ve arka yükü nispeten yüksek tuttuğu için yetmezliğe girmiş kalp üzerinde <b>olumsuz</b> etki yapar.</p>
+<div class="key">Artmış sempatoadrenal etkinlik miyokarddaki <b>beta adrenerjik reseptörlerde downregülasyona</b> neden olur; böylece aşırı adrenerjik etkinliğin kalbe yansıması kısmen tamponlanır.</div>
+<h4>2. Renin-anjiyotensin-aldosteron sistemi</h4>
+<p>Kalp debisinin ve böbrek kan akımının azalması sempatik sistemi aktive eder. Buna karşılık <b>hipervolemiyi kompanse etmek için renin salgılanması frenlenir</b>.</p>
+</section>
+
+<section class="blk" id="b4">
+<h2>4 · KKY'de Kullanılan İlaçlar</h2>
+<ol class="bigol">
+<li><b>İnotropik ilaçlar</b> (kalp glikozidleri)</li>
+<li><b>Vazodilatörler</b> (ADE inhibitörleri; beta adrenerjik ve dopaminerjik agonistler)</li>
+<li><b>Diüretikler</b> (ekstraselüler sıvı hacmini azaltır)</li>
+<li><b>Beta blokörler</b></li>
+<li><b>Diğer pozitif inotrop ajanlar</b> (amrinon, dobutamin, milrinon, ksameterol vb.)</li>
+</ol>
+</section>
+
+<section class="blk" id="b5">
+<h2>5 · Kalp Glikozidleri (Dijitaller)</h2>
+<p><b>Digoksin</b>, <i>Digitalis purpurea</i> ve <i>D. lanata</i> yapraklarından elde edilir.</p>
+<h3>Etki mekanizması</h3>
+<p>Na⁺/K⁺-ATPaz pompası normalde <b>3 Na atar, 2 K'u hücreye sokar</b>. Dijitaller bu pompayı inhibe ederek hücre içi Na'u yükseltir; Na⁺/Ca²⁺ değişimi üzerinden hücre içi serbest Ca²⁺ artar ve miyokardın kasılabilirliği artar (<b>pozitif inotrop etki</b>).</p>
+<div class="tw"><table><thead><tr><th>Doz</th><th>Etki</th></tr></thead><tbody>
+<tr><td><b>Düşük doz</b></td><td>Parasempatik tonusu artırarak <b>negatif kronotrop</b> ve <b>negatif dromotrop</b> etki; Purkinje liflerinde, miyokard içinde ve AV düğümde iletim hızını azaltır</td></tr>
+<tr><td><b>Yüksek doz</b></td><td>Santral etkileriyle <b>sempatik tonusu artırır</b> (kompansasyon açısından olumlu etki)</td></tr>
+</tbody></table></div>
+<h3>KKY'deki yararlı etkileri</h3>
+<ul class="check">
+<li>Kalp debisini artırarak doku perfüzyonu ve böbrek kan akımındaki azalmayı düzeltirler</li>
+<li>Renin-anjiyotensin-aldosteron ekseni üzerindeki stimülasyonu kaldırır veya azaltırlar; böylece <b>ödemi çözer ve diüretik etki</b> yaparlar</li>
+<li>Doku hipoksisine bağlı refleks sempatoadrenal stimülasyonu ortadan kaldırırlar; yükselmiş kalp atış hızını düşürür ve vazodilatasyon yaparlar</li>
+<li><b>Sistolik fonksiyon bozukluğuna bağlı KKY'de</b> (hipertansiyon veya aorta kapakçık darlığı gibi) tercih edilirler</li>
+</ul>
+<h3>Farmakokinetik</h3>
+<ul>
+<li>Yarılanma ömrü uzun: <b>36–48 saat</b>; <b>7 günde</b> kararlı duruma ulaşır</li>
+<li><b>Böbreklerden</b> itrah edilir</li>
+<li>Sıvı dolgulu kapsülleri (Lanoxicaps) tabletlerinden (Lanoxin) <b>daha yüksek biyoyararlanıma</b> sahiptir</li>
+</ul>
+<div class="warn"><b>Dijital duyarlılığını ve toksisiteyi artıran durumlar:</b> ileri yaş, <b>hipokalemi</b>, <b>hipomagnezemi</b>, <b>hiponatremi</b> ve <b>hiperkalsemi</b>.<br>
+<b>Kardiyotoksisite potansiyelini artıran ilaçlar:</b> amiodaron, eritromisin, kinidin, tetrasiklin, verapamil — ayrıca kortikosteroidler, tiazid ve kıvrım diüretiklerinin yaptığı <b>düşük kan potasyumu</b>.</div>
+<h3>Toksik etkileri</h3>
+<ul>
+<li><b>Ekstrasistol (bigemini)</b> — nabızda iki atıştan sonra uzun süren bir ara — ve aritmi</li>
+<li>CRTZ'yi uyararak <b>bulantı ve kusma</b></li>
+<li><b>Görme bozukluğu</b></li>
+<li>Uyuklama</li>
+</ul>
+<h3>Akut dijital zehirlenmesinin tedavisi</h3>
+<div class="tw"><table><thead><tr><th>Yaklaşım</th><th>Amaç</th></tr></thead><tbody>
+<tr><td>İ.v. <b>KCl</b></td><td>Potasyumu yükseltmek</td></tr>
+<tr><td>İ.v. <b>lidokain</b> veya <b>fenitoin</b></td><td>Antiaritmik</td></tr>
+<tr><td><b>Kolestiramin</b> ve <b>aktif kömür</b></td><td>İnce barsaktan geri emilimi önlemek</td></tr>
+<tr><td>Digoksine özgü antikor <b>FAB segmentleri (Digibind)</b></td><td><b>Güçlü antidot</b></td></tr>
+</tbody></table></div>
+</section>
+
+<section class="blk" id="b6">
+<h2>6 · Vazodilatörler</h2>
+<h3>ADE inhibitörleri</h3>
+<p>Kalbe dönüşü azaltırlar.</p>
+<ol>
+<li>KKY'de <b>sağkalımı artırırlar</b> — kaptopril 6,25 mg, lizinopril 5 mg gibi <b>düşük dozlarda</b></li>
+<li>Miyokard enfarktüsü sonrası ventrikülün <b>yeniden şekillenmesini (remodeling)</b> önleyerek sol ventrikül işlev bozukluğu gelişmesini engellerler</li>
+</ol>
+<div class="key"><b>Sağkalımı artırdığı gösterilenler:</b> hidralazin–izosorbid dinitrat kombinasyonu, ADE inhibitörleri ve ARB'ler. <b>İzosorbid dinitrat</b> koroner arter vazodilatasyonu yapar, egzersiz kapasitesinde artış ve KKY belirtilerinde azalma sağlar.</div>
+<h3>AT1 reseptör antagonistleri (ARB)</h3>
+<p><b>Bradikinin aracılı yan tesir</b> gelişme olasılığını azaltırlar; ADE inhibitörünü tolere edemeyenlerde iyi bir seçenektir.</p>
+<h3>Renin inhibitörleri — Aliskiren (Tekturna, Rasilez)</h3>
+<p>Renin, anjiyotensin I ve II'yi azaltır. <b>Önemli bir refleks taşikardi gelişmeden</b> sistemik kan basıncı azalır. Doğrudan renin inhibisyonunun hipertansiyonun neden olduğu <b>son organ hasarını</b> azaltabileceği düşünülmektedir.</p>
+<h3>Dopamin — sadece i.v. infüzyonla</h3>
+<div class="tw"><table><thead><tr><th>İnfüzyon hızı</th><th>Reseptör</th><th>Etki</th></tr></thead><tbody>
+<tr><td><b>Düşük</b></td><td>Dopaminerjik (DA₁)</td><td>Tüm damar yataklarında vazodilatasyon; böbrek kan akımını artırır, TPR'yi düşürür. Diüretiklere dirençli böbrek işlev bozukluğu olan, hastaneye yatırılmış KKY hastalarında <b>yeterli GFH sürdürülmesini</b> sağlar</td></tr>
+<tr><td><b>Biraz yüksek</b></td><td>β₁</td><td><b>Pozitif inotrop</b> etki</td></tr>
+</tbody></table></div>
+<h3>α₁ blokör — Prazosin (Minipress®)</h3>
+<p>Hem arteriyolleri hem venülleri gevşettiği için kalbin hem <b>preşarjını hem postşarjını</b> düşürür; bu nedenle kalp yetmezliği tedavisinde kullanılır. Ancak kronik tedavide su ve tuz tutulmasına ve kalp debisinde artmaya neden olur; bu nedenle etkilerine karşı zamanla <b>tolerans gelişir</b>.</p>
+</section>
+
+<section class="blk" id="b7">
+<h2>7 · Diüretikler, Beta Blokörler ve PDE İnhibitörleri</h2>
+<h3>Diüretikler</h3>
+<ul>
+<li>Sol ventrikül işlev bozukluğu olanlarda <b>tuz alımının 2–3 g/gün</b> ile kısıtlanması önerilmelidir</li>
+<li>Kıvrım diüretiklerinden <b>furosemid (Lasix), bumetanid (Bumex)</b> veya <b>torsemid (Demadex)</b> tercih edilir</li>
+<li>Kıvrım diüretiklerine <b>dirençli</b> olgularda <b>tiazidlerin</b> (Diuril, Hidrodiuril) tedaviye eklenmesi etkili olur</li>
+<li>Kıvrım diüretikleri yükselmiş <b>aldosteron</b> varlığında K salgılanmasını artırır</li>
+</ul>
+<h3>Beta blokörler</h3>
+<p><b>Metoprolol</b> (Lopressor, Beloc) ve <b>karvedilol</b> (Coreg):</p>
+<ul>
+<li>Miyokard iskemisini önler veya miyokard sistolik işlev bozukluğunun <b>ilerlemesini geciktirirler</b></li>
+<li><b>Negatif kronotrop ve dromotrop</b> etkileriyle kalp debisini azaltır ve kan basıncını düşürürler</li>
+</ul>
+<h3>Fosfodiesteraz inhibitörleri — Amrinon (inamrinon), Milrinon</h3>
+<ul>
+<li><b>Pozitif inotrop</b> etki ile kalp debisini artırırlar</li>
+<li>Miyokard kasılabilirliğini uyarır ve miyokard <b>gevşemesini hızlandırırlar</b></li>
+<li>Kalp debisinde yaptıkları artış <b>nitroprussiatten üstündür</b>; arter ve venlerdeki genişletici etkileri ise <b>dobutaminden fazladır</b></li>
+</ul>
+<div class="key"><b>Sağkalım karşılaştırması:</b> Digoksin + diüretik + ACE inhibitörü alan hastalarda kalp yetmezliği, diğer üç tedavi grubuna (digoksin+diüretik, ACE inhibitörü+diüretik, tek başına diüretik) göre <b>daha az sıklıkla ilerlemektedir</b>.</div>
+<h3>Evrelere göre tedavi seçenekleri</h3>
+<div class="tw"><table><thead><tr><th>Evre</th><th>Tanım</th><th>Yaklaşım</th></tr></thead><tbody>
+<tr><td><b>A</b></td><td>Yüksek risk, belirti yok</td><td>Risk faktörlerinin azaltılması, hasta eğitimi; hipertansiyon, diyabet ve dislipidemi tedavi edilmeli; bazı hastalarda ADE inhibitörü/ARB</td></tr>
+<tr><td><b>B</b></td><td>Yapısal kalp hastalığı var, belirti yok</td><td>Tüm hastalarda ADE inhibitörü/ARB, seçilmiş hastalarda β-blokör</td></tr>
+<tr><td><b>C</b></td><td>Yapısal kalp hastalığı, geçmiş ya da mevcut belirtiler</td><td>Diyette sodyum kısıtlaması, diüretik ve digoksin; tüm hastalarda ADE inhibitörü ve β-blokör</td></tr>
+<tr><td><b>D</b></td><td>İnatçı (refrakter) bulgular</td><td>Özel girişimler gerektirir</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="blk" id="b8">
+<h2>8 · Anjina Pektoris Nedir?</h2>
+<div class="key"><b>Tanım:</b> Kalp dokusunun <b>oksijenlenmiş kana gereksinimi</b> ile kalbe koroner arterler içinde <b>sunulan kan miktarı</b> arasındaki dengenin bozulmasıdır.</div>
+<h3>Anjinal nöbetlerin oluşma nedenleri</h3>
+<ul>
+<li>Koroner arter dalları üzerine yerleşmiş <b>aterosklerotik plaklar</b> nedeniyle koroner kan akımının azalması</li>
+<li>Egzersiz ve benzeri durumlarda miyokard oksijen gereksiniminin artması sonucu ortaya çıkan <b>geçici iskemi</b></li>
+<li>Stenotik (anormal daralma) segmentlerde <b>endotel disfonksiyonu</b>: NO ve PGI₂ salgılanması azalır, vazodilatasyon bozulur</li>
+</ul>
+<h3>Miyokard iskemisi</h3>
+<p>Ağrısız olanına <b>sessiz iskemi</b> denir. İskemi refleks olarak gelişen <b>sempatoadrenal stimülasyona</b> ve katekolamin salıverilmesine yol açar; bu durum kalp hızını artırır ve <b>diyastol süresini kısaltır</b>, yani koronerlere aortadan kan geçmesini olumsuz etkiler.</p>
+<div class="warn"><b>Çalma olayı (steal fenomeni):</b> Katekolaminler, miyokardın <b>normal kalan</b> bölgelerinde koroner kan akımını artırmak suretiyle, iskemik bölgede kan akımını <b>daha da azaltabilirler</b>.</div>
+<h3>Miyokardın oksijen tüketimi ne zaman artar?</h3>
+<ul>
+<li><b>İkili çarpım</b> = kalbin atış hızı × arteriyel basınç; artarsa kalbin işi ve oksijen tüketimi artar</li>
+<li><b>Kontraktilite</b>: refleks sempatik etki ve kan basıncı arttığında</li>
+<li><b>Ventrikülün duvar gerilimi</b> arttığında (sol ventrikülün diyastol sonu basınç ve volümü ↑)</li>
+</ul>
+<p class="note">Diyastol sırasında kan hücum eder, basınç artar, ventrikül duvar gerilimi artar; sistolik fonksiyon bozulur, yeterince kan perifere atılamaz ve kalp hızı düşer — bu etki anjinal ağrının başlamasından hemen önce görülür.</p>
+</section>
+
+<section class="blk" id="b9">
+<h2>9 · Anjina Pektoris Çeşitleri</h2>
+<div class="tw"><table><thead><tr><th></th><th>Stabil (efor, klasik, kararlı)</th><th>Unstabil (kararsız)</th></tr></thead><tbody>
+<tr><td><b>Sıklık</b></td><td>Olguların <b>%95</b>'i</td><td>—</td></tr>
+<tr><td><b>Ağrı süresi</b></td><td><b>2–5 dakika</b></td><td><b>5–30 dakika</b>, nöbet daha uzun</td></tr>
+<tr><td><b>Ağrıyı başlatan</b></td><td>Egzersiz; efor, stres, anksiyete, soğuğa maruz kalma → miyokardın oksijen gereksinimi ↑ → geçici iskemi</td><td>Ağrı <b>istirahatte de</b> görülür</td></tr>
+<tr><td><b>EKG</b></td><td><b>ST depresyonu</b>; EKG olguların %50'sinde normal</td><td>—</td></tr>
+<tr><td><b>İstirahat ve nitrat</b></td><td>Ağrı <b>geçer</b></td><td>Ağrı <b>geçmez</b></td></tr>
+<tr><td><b>Patoloji / seyir</b></td><td>—</td><td>Olguların <b>%30</b>'u birkaç saat içinde MI'ya dönüşebilir. <b>%70</b>'inde aterosklerotik plağın yarılması/patlaması sonucu akut gelişen, lümeni tıkamaya yakın trombüs oluşumu; koroner arterde minimum <b>%50 darlık</b> vardır</td></tr>
+</tbody></table></div>
+<h3>Varyant anjina (Prinzmetal)</h3>
+<ul>
+<li><b>Vazospastik</b> anjinadır</li>
+<li>Koroner damarlarda <b>geçici tonus artması</b> sonucu vazospazm</li>
+<li>Tedavi: <b>uzun etkili nitratlar</b> ve <b>kalsiyum kanal blokörleri</b></li>
+<li>Gerektiğinde artere <b>stent</b> takılıp damar açılır</li>
+</ul>
+</section>
+
+<section class="blk" id="b10">
+<h2>10 · Antianjinal İlaçların Etki İlkeleri</h2>
+<ul>
+<li><b>Ön yük ↓</b> — venodilatasyon, venöz dönüş azalır</li>
+<li><b>Arka yük ↓</b> — arterlerin dilatasyonu, arteriyel kan basıncı düşer; kalbin yaptığı işi hafifletir</li>
+<li><b>Koroner dilatör etki</b> — koroner damar yatağında güçlü vazodilatasyon yapmalı, <b>fakat</b> diğer damar yataklarını ileri derecede genişletmemeli ve arteriyel kan basıncını fazla düşürmemeli</li>
+</ul>
+<div class="key"><b>Terapötik değer</b> iki orana bakılarak belirlenir: ilacın <b>koroner kan akım hızında</b> yaptığı değişim ve <b>kalbin yaptığı mekanik işte</b> oluşturduğu değişim.</div>
+<h3>Koroner perfüzyon</h3>
+<p>Koroner damar yatağı esas olarak <b>diyastolde</b> perfüze edilir; sistolde mekanik sıkışma nedeniyle perfüzyon hızı azalır.</p>
+<div class="formula">Diyastolik perfüzyon basıncı (DPB) = Aortadaki diyastolik basınç − Diyastol sonu ventrikül içi basınç</div>
+<p class="note">DPB, kanı aortadan koronere iten güçtür.</p>
+</section>
+
+<section class="blk" id="b11">
+<h2>11 · Organik Nitratlar (Nitrovazodilatörler)</h2>
+<h3>Etki mekanizması</h3>
+<p>Hücrede sistein (asetilsistein vb.) gibi <b>–SH (tiol) grubu</b> içeren bileşenlerle etkileşerek stabil olmayan <b>S-nitrozotiol</b> türevlerine dönerler; S-nitrozotiol organik nitratların <b>NO salıvermesini</b> sağlar.</p>
+<div class="chain"><span>Uygulanan nitrat</span><span>Nitrit</span><span>Nitrik oksit</span><span>Guanilil siklaz aktivasyonu</span><span>cGMP ↑</span><span>Miyozin hafif zincirinin defosforilasyonu</span><span>Damar düz kasında gevşeme</span></div>
+<h3>Hemodinamik etkiler</h3>
+<div class="tw"><table><thead><tr><th>Damar yatağı</th><th>Etki</th><th>Sonuç</th></tr></thead><tbody>
+<tr><td><b>Ven ve venüller</b></td><td>Genişleme → kanın periferde göllenmesi</td><td>Venöz dönüş ↓, duvar gerilimi ↓, <b>ön yük azalır</b></td></tr>
+<tr><td><b>Arter ve arteriyoller</b></td><td>Genişleme</td><td>TPDR ↓, kan basıncı ↓, kontraktilite ↓, oksijen tüketimi ↓, <b>arka yük azalır</b></td></tr>
+</tbody></table></div>
+<p class="note">Kalp hızı düşer; ancak <b>refleks taşikardi</b> olumsuz bir etkidir.</p>
+<h3>İndirekt (kompansatuvar) etkiler</h3>
+<ol>
+<li>Sempatik sinir sistemi: <b>taşikardi</b> ve kardiyak kontraktilitede artış</li>
+<li>RAA sistemi: <b>tuz ve su tutulumu</b> (orta ve uzun etkili nitratlarla)</li>
+</ol>
+<p>Bu kompansatuvar cevaplar <b>tolerans gelişimine</b> katkıda bulunur.</p>
+<div class="key"><b>Önemli:</b> Nitratların anjina nöbetini geçirmesinde koroner damar yatağında vazodilatasyon yapmalarının katkısı <b>ikincil derecede</b> önemlidir. Kan basıncını düşürdükleri için koroner kan akımında belirgin artma yapmazlar — çünkü <b>diyastolik perfüzyon basıncını düşürürler</b>.</div>
+<p>Sadece damar düz kaslarını değil <b>bütün düz kasları</b> gevşetirler: Oddi sfinkteri, safra kanalı, mide-barsak kanalı, bronş ve üreter düz kasları.</p>
+<h3>Farmakokinetik</h3>
+<ul>
+<li>Lipofilik yapıları nedeniyle karaciğerde <b>ilk geçiş eliminasyonuna</b> uğrarlar; <b>nitrat redüktaz</b> enzimi ile organik nitrit iyonuna dönüşürler → <b>oral biyoyararlanım düşüktür</b></li>
+<li><b>Dilaltı</b> uygulamada ilk geçiş etkisi oluşmadığı için terapötik kan seviyesi çabuk sağlanır; bu nedenle tercih edilirler. Etki süresi kısadır (<b>15–30 dakika</b>)</li>
+<li>Absorbe edilen değişmemiş nitrat bileşiklerinin yarılanma ömrü <b>yalnızca 2–8 dakika</b>; metabolitlerin yarılanma ömrü çok daha uzundur (<b>3 saate kadar</b>)</li>
+</ul>
+<h3>Preparatlar ve etki süreleri</h3>
+<div class="tw"><table><thead><tr><th>İlaç / form</th><th>Etki başlangıcı</th><th>Etki süresi</th></tr></thead><tbody>
+<tr><td><b>Nitrogliserin</b> – dilaltı tablet veya sprey</td><td>2 dakika (1,5–2 dk)</td><td>25 dakika (30–60 dk)</td></tr>
+<tr><td>Nitrogliserin – oral, yavaş salınım</td><td>30 dakika</td><td>4–8 saat</td></tr>
+<tr><td>Nitrogliserin – transdermal (TTS, flaster)</td><td>30 dakika</td><td>8–14 saat</td></tr>
+<tr><td><b>İzosorbid dinitrat</b> – dilaltı</td><td>5 dakika</td><td>1 saat</td></tr>
+<tr><td>İzosorbid dinitrat – oral, yavaş salınım</td><td>30 dakika</td><td>8 saat</td></tr>
+<tr><td><b>İzosorbid mononitrat</b> – oral, yavaş salınım</td><td>30 dakika</td><td><b>12 saat</b> (daha uzun etkili)</td></tr>
+</tbody></table></div>
+<p class="note">Kısa etkili: nitrogliserin (gliseril trinitrat). Uzun etkili: izosorbid dinitrat, izosorbid mononitrat, pentaeritritol tetranitrat. Transmukozal kontrollü salıveren form üst dudakla dişeti arasına yerleştirilir, jel film oluşturur ve nitrogliserin yavaşça serbestleşir. Nitrogliserinin <b>dinitro metabolitlerinin de vazodilatör etkinliği vardır</b>. İzosorbid dinitrat ve mononitratın etkisi geç başlar; nöbeti önlemek için <b>kronik profilakside</b> kullanılırlar.</p>
+<h3>Kullanılışı</h3>
+<ul class="cols">
+<li>Stabil anjina pektoris krizi</li><li>Unstabil anjina pektoris krizi</li><li>Akut MI'ya dönüşmenin önlenmesi</li>
+<li>Akut MI ve sessiz MI</li><li>Varyant anjina</li><li>Akut ve kronik KKY (nitrogliserin)</li>
+</ul>
+<p>Profilaktik alındıklarında nöbet sıklığını azaltır, egzersize toleransı artırır ve efor testinde anjinal ağrı oluşmasına kadar geçen süreyi uzatırlar.</p>
+<h3>Tolerans</h3>
+<div class="two">
+<div class="mini"><h4>Gelişme mekanizmaları</h4><p>1) Uzun süre nitrata maruz kalma hücrede serbest <b>–SH (tiyol)</b> grubu içeren bileşikleri tüketir → NO salınımı azalır.<br>2) <b>Sistemik kompansasyon</b>: uzun etkili nitratlarla bir veya daha uzun süreli tedaviden sonra sempatik aktivite artışı, su ve tuz tutulumu, nitrogliserinin oluşturduğu istenen hemodinamik değişiklikleri geri döndürebilir.</p></div>
+<div class="mini"><h4>Önlenmesi</h4><p>• En küçük dozda verilmeli<br>• Günlük veriliş sıklığı uzatılmalı<br>• Dozlar arasında vücutta <b>nitratsız interval</b> bırakılmalı, yani <b>intermittent uygulama</b> yapılmalı</p></div>
+</div>
+<h3>Yan etkileri</h3>
+<ul>
+<li>Kan basıncının ileri derecede düşmesi sonucu <b>senkop</b></li>
+<li><b>Refleks taşikardi</b></li>
+<li>Yüz ve boyunda cilt damarlarında kızarıklık</li>
+<li>Menenj damarlarında genişleme → <b>zonklayıcı baş ağrısı</b> (kafa içi basıncını artırarak menenjleri genişletir ve BOS salgısını artırırlar)</li>
+<li>Aköz hümör salgısını artırarak <b>göz içi basıncını yükseltme</b></li>
+<li><b>Methemoglobinemi</b> ve siyanoz — nitrit iyonu hemoglobini methemoglobine oksitler</li>
+</ul>
+</section>
+
+<section class="blk" id="b12">
+<h2>12 · Kalsiyum Kanal Blokörleri</h2>
+<p>Anjina tedavisinde kullanılan başlıca <b>9 kalsiyum antagonisti</b>: nifedipin, nitrendipin, nikardipin, nizoldipin, amlodipin, felodipin, lasidipin, isradipin, verapamil, diltiazem. <b>Verapamil ve diltiazem</b> intravenöz yolla da kullanılabilir.</p>
+<h3>Kullanım yeri</h3>
+<ul>
+<li><b>Stabil</b> anjinada ve <b>vazospastik</b> anjinada terapötik etkinlikleri güçlüdür</li>
+<li><b>Unstabil</b> anjinada koroner tromboza ek olarak spazm varsa etkinlikleri artar; kalpte direkt depresyon yapan ve miyokardın oksijen tüketimini azaltan <b>verapamil ve diltiazem</b> tercih edilir</li>
+<li>Tek başlarına veya <b>nitratlarla kombine</b> kullanılabilirler; <b>dihidropiridin</b> türevleri β-blokörlerle kombine edilebilir</li>
+<li><b>Verapamil</b> ve daha düşük derecede <b>diltiazem</b>, AV düğüm iletimi üzerindeki depresan ve negatif inotrop etkileri nedeniyle β-blokörlerle birlikte kullanıma <b>pek uygun değildir</b></li>
+</ul>
+<h3>Antianjinal etki mekanizmaları</h3>
+<h4>1. Miyokardın oksijen tüketiminin azalması</h4>
+<ul>
+<li><b>Arka yük ↓</b>: periferik arteriyolleri gevşetip kan basıncını düşürür</li>
+<li><b>Ön yük ↓</b>: venüller daha az duyarlıdır; venöz dönüşün azalması oksijen tüketiminin azalmasına <b>daha az</b> katkıda bulunur</li>
+<li>Miyokardın kasılma gücünü azaltır (<b>negatif inotrop</b>) → oksijen tüketimi azalır</li>
+<li><b>Verapamil ve diltiazem</b> kalp hızını azaltır (<b>negatif kronotrop</b>) → miyokardın oksijen ihtiyacı azalır</li>
+<li><b>Verapamil ve diltiazem</b> AV iletimi yavaşlatır (<b>negatif dromotrop</b>)</li>
+</ul>
+<h4>2. Koroner dilatör etki</h4>
+<ul>
+<li>Vazodilatör etkileriyle koroner damarları genişletir, <b>iskemik miyokardın kanlanmasını artırır</b></li>
+<li>İskemik bölgenin çevresindeki <b>kollateralleri açarak</b> kan akımını artırırlar</li>
+</ul>
+<h4>3. Antitrombositik etki</h4>
+<p><b>Nifedipin</b>, damar endotelinde <b>prostasiklin</b> oluşumunu artırarak zayıf bir antitrombositik etki oluşturur. Ayrıca iskemik miyokard bölgesinde <b>aritmiye karşı miyokardı korurlar</b>.</p>
+<h3>Karşılaştırma</h3>
+<div class="tw"><table><thead><tr><th>Özellik</th><th>Sıralama</th></tr></thead><tbody>
+<tr><td><b>Periferik vazodilatasyon</b> (en güçlüden)</td><td>Nifedipin &gt; Diltiazem &gt; Verapamil</td></tr>
+<tr><td><b>Koroner damarlarda dilatasyon</b></td><td>Nifedipin en güçlü</td></tr>
+<tr><td><b>AV iletiyi azaltma</b> (antiaritmik etki)</td><td><b>Verapamil ve diltiazem</b> azaltır; nifedipinin etkisi zayıftır</td></tr>
+<tr><td><b>Yan etki sıklığı</b></td><td>Nifedipin %18 &gt; Verapamil %9 &gt; Diltiazem %2</td></tr>
+</tbody></table></div>
+<h3>Toksik etkileri</h3>
+<div class="two">
+<div class="mini"><h4>Ciddi kardiyak depresyon</h4><p>Kardiyak arrest, bradikardi, atriyoventriküler blok, kalp yetmezliği.<br><b>β-adrenoseptör blokörlerle</b> birlikte kullanıldığında kardiyodepresan etkilere <b>daha duyarlı</b> olurlar.</p></div>
+<div class="mini"><h4>Minör toksisite</h4><p>Yüzde kızarma, baş dönmesi, bulantı, konstipasyon, periferal ödem.</p></div>
+</div>
+</section>
+
+<section class="blk" id="b13">
+<h2>13 · β-Adrenoseptör Blokörleri ve Kombinasyonlar</h2>
+<h3>β-blokörler</h3>
+<ul>
+<li><b>Stabil</b> anjina pektoriste faydalıdırlar</li>
+<li>Dinlenme ve egzersiz sırasında miyokardın oksijen gereksinimini azaltırlar</li>
+<li><b>Kalp hızını azaltırlar</b> — ventriküllerin diyastol sonu basıncını artırarak bu etkiyi oluştururlar ve koroner perfüzyonu artırabilirler; bu etkilerini <b>nitritler önler</b></li>
+<li><b>Kan basıncını</b> düşürürler</li>
+<li><b>Miyokard kontraktilitesini</b> azaltırlar — nitritler refleks sempatik etkinliği artırarak bu etkiyi önler</li>
+</ul>
+<h3>Dikkat edilmesi gerekenler</h3>
+<div class="tw"><table><thead><tr><th>Kombinasyon</th><th>Durum</th></tr></thead><tbody>
+<tr><td><b>Nitrat + β-blokör</b></td><td><b>Sinerjistik</b> etkileşirler: her ikisi de kalbin mekanik işini azaltıp O₂ tüketimini düşürür; β-blokörler organik nitratların olası <b>refleks taşikardi</b> yapan etkisini önler</td></tr>
+<tr><td><b>Diltiazem + β-blokör</b></td><td>Hasta dikkatli izlenerek kullanılabilir</td></tr>
+<tr><td><b>Nifedipin (veya başka DHP) + β-blokör</b></td><td>Kullanılabilir (DHP'ler β-blokörle kombine edilebilir)</td></tr>
+</tbody></table></div>
+<div class="warn"><b>Not:</b> AV blok, bradikardi, hipotansiyon ve yetmezlik gibi durumlarda bu kombinasyonlar <b>yaşamsal risk</b> oluşturabilir.</div>
+<div class="key"><b>Antianjinal tedavinin özeti:</b> İlaçlar kalp hızı, kontraktilite, ön yük ve arka yükü <b>azaltarak</b> oksijen gereksinimini düşürür; koroner kan akımını ve miyokarda bölgesel kan akımını <b>artırarak</b> oksijen desteğini yükseltir. Amaç O₂ gereksinimi ile O₂ desteği arasındaki dengeyi yeniden kurmaktır.</div>
+<p class="note">O₂ gereksinimini azaltan ilaçlar: β-adrenerjik blokörler, organik nitratlar, Ca⁺⁺ kanal blokörleri. O₂ desteğini artıranlar: vazodilatörler, antitrombotikler, statinler.</p>
+</section>
+
+<section class="blk" id="b14">
+<h2>14 · Yeni Antianjinal İlaçlar</h2>
+<h3>Metabolik modülatörler — Ranolazin, Trimetazidin</h3>
+<p>Miyokard enerji kaynağı olarak daha çok <b>yağ asitlerini</b> kullanır. Yağ asidinin enerji için kullanımında, karbonhidrata göre <b>daha fazla oksijen</b> gerekir. Bu ilaçlar <b>yağ asidi oksidasyonunda inhibisyon</b> yaparak miyokardın oksijen tüketimini azaltırlar.</p>
+<h3>Bradikardik ilaçlar — İvabradin</h3>
+<p>İvabradin, <b>kalsiyum kanal blokörlerine benzer etkinlik</b> ile anjinal atakları azaltabilir.</p>
+</section>
+</div>
+  <div class="pane" id="pane-test">
+    <div class="controls">
+      <button class="btn" id="reset">&#8635; Sıfırla</button>
+      <span class="pill ok" id="sOk">Doğru: 0</span>
+      <span class="pill bad" id="sBad">Yanlış: 0</span>
+      <span class="pill" id="sLeft">Kalan: 36</span>
+    </div>
+    <div class="result" id="result">
+      <h3>Test tamamlandı</h3>
+      <div class="score" id="score"></div>
+      <p id="pct"></p>
+    </div>
+    <div id="qs"></div>
+  </div>
+</div>
+<footer>Konjestif Kalp Yetmezliği ve Antianjinal İlaçlar &middot; Dr. Öğr. Üyesi Çağlar Macit</footer>
+<script>
+var DATA=[{"q": "Konjestif kalp yetmezliğinin tanımı aşağıdakilerden hangisidir?", "o": ["Koroner arterlerde aterosklerotik plak nedeniyle geçici iskemi gelişmesi", "Sistemik arteriyel kan basıncının devamlı yükselmesi", "Kalbin dokulara, gereksindikleri oksijen ve diğer maddeleri yeterli derecede taşıyacak miktarda kan pompalayamaması", "Koroner damarlarda geçici tonus artışı sonucu vazospazm gelişmesi", "Kalp kapakçıklarının kalsifikasyonuna bağlı akut kan akımı tıkanması"], "a": 2, "e": "KKY, kalbin dokulara gereksindikleri oksijen ve diğer maddeleri yeterli miktarda taşıyacak şekilde kan pompalayamamasıdır. Diğer seçenekler anjina, hipertansiyon ve varyant anjinayı tanımlar."}, {"q": "Ön yük (preşarj) ve arka yük (postşarj) için hangisi doğrudur?", "o": ["Ön yük sistolde arterdeki basınç, arka yük ventriküle dolan kan hacmidir", "Ön yük kasılmadan önce ventriküllere dolan kan hacmi, arka yük sistolde arterdeki basınçtır", "İkisi de diyastol sonu ventrikül hacmini ifade eder", "Arka yük azalırsa kalbin kasılması da azalır", "Ön yük yalnızca arteriyel direnci yansıtır"], "a": 1, "e": "Ön yük, kalbin kasılmasından önce ventriküllere dolan kan hacmidir; arka yük ise sistol sırasında arterdeki basınçtır. Arka yük azalırsa kasılma artar."}, {"q": "Starling eğrisi (ventrikül fonksiyon eğrisi) hangi iki değişkenin ilişkisini gösterir?", "o": ["Kalp hızı ile arteriyel basınç", "Koroner kan akımı ile oksijen tüketimi", "Renin düzeyi ile kan hacmi", "Atış hacmi ile ventrikül miyokardının diyastol sonundaki gerilme derecesi", "Kalp debisi ile total periferik direnç"], "a": 3, "e": "Starling eğrisi, ventriküllerin sistolde pompaladığı kan hacmi (atış hacmi) ile ventrikül miyokardının diyastol sonundaki gerilme derecesi arasındaki doğru orantılı ilişkiyi gösterir."}, {"q": "Diyastolik disfonksiyona bağlı kalp yetmezliğinde temel bozukluk nedir?", "o": ["Kalp kasının güçsüzlüğü nedeniyle kanın tümünün pompalanamaması", "Koroner arterlerde kalıcı trombüs oluşması", "Ventrikülün diyastol sırasında uyuncunun (genişleme yeteneğinin) azalması ve çeper rijiditesinin artması", "Atriyal natriüretik peptidin salgılanamaması", "Beta reseptörlerde upregülasyon gelişmesi"], "a": 2, "e": "Diyastolik disfonksiyonda ventrikülün diyastolde uyuncu veya genişleme yeteneği azalmış, çeper rijiditesi artmıştır; kalp kası sert ve kalın olduğundan kan geriye birikir ve sol atriyum ile akciğerde konjesyon olur."}, {"q": "KKY'de sistolik fonksiyon bozulduğunda ventrikülde pompalanamadan kalan kana ne ad verilir?", "o": ["Rezidüel kan", "Atış hacmi", "Ejeksiyon fraksiyonu", "Diyastolik rezerv", "Kapasitans hacim"], "a": 0, "e": "Kalp, hipertrofi gelişmesine rağmen kanın tümünü pompalayamaz; burada kalan kana rezidüel kan denir. Atış hacmi ile kalp debisi düşer."}, {"q": "KKY'de hipervolemiyi kompanse etmek için salınan ve ödemi dengelemeye çalışan madde hangisidir?", "o": ["Antidiüretik hormon (vazopressin)", "Aldosteron", "Renin", "Endotelin", "Atriyal natriüretik peptid"], "a": 4, "e": "KKY'de hipervolemi (ödem) gelişir; ADH artar ve hipervolemi nedeniyle renin salgılanması frenlenir. Hipervolemiyi kompanse etmek için atriyal natriüretik peptid salınır."}, {"q": "KKY'de artmış sempatoadrenal etkinliğin miyokard üzerindeki uzun dönem sonucu nedir?", "o": ["Beta adrenerjik reseptörlerde upregülasyon", "Muskarinik reseptörlerde downregülasyon", "Alfa1 reseptörlerinde tam blokaj", "Beta adrenerjik reseptörlerde downregülasyon", "Kalsiyum kanallarının kalıcı açılması"], "a": 3, "e": "Kalp üzerinde artmış sempatoadrenal etkinlik, miyokarddaki beta adrenerjik reseptörlerde downregülasyona neden olur; böylece aşırı adrenerjik etkinliğin kalbe yansıması kısmen tamponlanır."}, {"q": "Digoksin hangi bitkiden elde edilir?", "o": ["Digitalis purpurea ve D. lanata", "Rauwolfia serpentina", "Atropa belladonna", "Strophanthus gratus", "Convallaria majalis"], "a": 0, "e": "Digoksin, Digitalis purpurea ve Digitalis lanata yapraklarından elde edilen bir kalp glikozididir."}, {"q": "Kalp glikozidlerinin inhibe ettiği pompa ve bu pompanın normal çalışması için hangisi doğrudur?", "o": ["Na+/K+-ATPaz; 3 Na atar, 2 K'u hücreye sokar", "Na+/K+-ATPaz; 2 Na atar, 3 K'u hücreye sokar", "Na+/Ca+2 değiştokuşçusu; 1 Na atar, 1 Ca'yı hücreye sokar", "Na+-K+-2Cl¯ taşıyıcısı; Na, K ve Cl'yi birlikte hücreye sokar", "H+/K+-ATPaz; 1 H atar, 1 K'u hücreye sokar"], "a": 0, "e": "Kalp glikozidleri Na+/K+-ATPaz pompasını inhibe eder; bu pompa normalde 3 Na atar ve 2 K'u hücreye sokar. Pompanın inhibisyonu hücre içi Na'u, dolayısıyla Ca'yı artırarak pozitif inotrop etki oluşturur."}, {"q": "Dijitallerin düşük dozdaki etkisi aşağıdakilerden hangisidir?", "o": ["Santral etkiyle sempatik tonusu artırmak", "AV düğümde iletim hızını artırmak", "Purkinje liflerinde iletimi hızlandırmak", "Kalp debisini azaltmak", "Parasempatik tonusu artırarak negatif kronotrop ve negatif dromotrop etki"], "a": 4, "e": "Dijitaller düşük dozda parasempatik tonusu artırarak negatif kronotrop ve negatif dromotrop etki yaparlar; Purkinje liflerinde, miyokard içinde ve AV düğümde iletim hızını azaltırlar. Yüksek dozda ise santral etkileriyle sempatik tonusu artırırlar."}, {"q": "Aşağıdaki durumlardan hangisi miyokardın dijitale duyarlılığını ve toksisitesini <b>artırmaz</b>?", "o": ["İleri yaş", "Hipokalemi", "Hipomagnezemi", "Hiperkalsemi", "Hiperkalemi"], "a": 4, "e": "Dijital duyarlılığını ve toksisiteyi artıran durumlar: ileri yaş, hipokalemi, hipomagnezemi, hiponatremi ve hiperkalsemi. Hiperkalemi bu listede yer almaz."}, {"q": "Digoksinin farmakokinetik özellikleri için hangisi doğrudur?", "o": ["Yarılanma ömrü 36-48 saat, 7 günde kararlı duruma ulaşır, böbreklerden itrah edilir", "Yarılanma ömrü 2-8 dakika, karaciğerden itrah edilir", "Yarılanma ömrü 6 saat, 1 günde kararlı duruma ulaşır", "Yarılanma ömrü 36-48 saat ancak tamamen safrayla atılır", "Yarılanma ömrü 12 saat, 3 günde kararlı duruma ulaşır"], "a": 0, "e": "Digoksinin yarılanma ömrü uzundur (36-48 saat), 7 günde kararlı duruma ulaşır ve böbreklerden itrah edilir. Sıvı dolgulu kapsülleri (Lanoxicaps) tabletlerinden (Lanoxin) daha yüksek biyoyararlanıma sahiptir."}, {"q": "Kalp glikozidlerinin toksik etkisi olarak nabızda iki atıştan sonra uzun süren bir ara ile kendini gösteren tablo hangisidir?", "o": ["Ekstrasistol (bigemini)", "Atriyal fibrilasyon", "Atriyoventriküler tam blok", "Ventriküler fibrilasyon", "Sinüs bradikardisi"], "a": 0, "e": "Kalp glikozidlerinin toksik etkisi olarak ekstrasistol (bigemini) meydana gelir: nabızda iki atıştan sonra uzun süren bir ara. Ayrıca CRTZ uyarımına bağlı bulantı-kusma, görme bozukluğu ve uyuklama görülür."}, {"q": "Akut dijital zehirlenmesinde kullanılan güçlü antidot hangisidir?", "o": ["İntravenöz KCl", "Lidokain", "Digoksine özgü antikor FAB segmentleri (Digibind)", "Kolestiramin", "Aktif kömür"], "a": 2, "e": "Akut dijital zehirlenmesinde i.v. KCl, antiaritmik olarak lidokain veya fenitoin, geri emilimi önlemek için kolestiramin ve aktif kömür kullanılır; güçlü antidot ise digoksine özgü antikorların FAB segmentleridir (Digibind)."}, {"q": "Aşağıdaki ilaçlardan hangisi digoksinle birlikte kullanıldığında kardiyotoksisite potansiyelini artırır?", "o": ["Asetilsistein", "Amiodaron", "Aliskiren", "Milrinon", "İvabradin"], "a": 1, "e": "Digoksinle birlikte kullanıldığında kardiyotoksisite potansiyelini artıran ilaçlar amiodaron, eritromisin, kinidin, tetrasiklin ve verapamildir. Ayrıca kortikosteroidler, tiazid ve kıvrım diüretiklerinin yaptığı düşük potasyum da riski artırır."}, {"q": "ADE inhibitörlerinin KKY tedavisindeki yararları için hangisi doğrudur?", "o": ["Yüksek dozlarda kullanılmaları zorunludur, sağkalımı etkilemezler", "Yalnızca semptomatik rahatlama sağlarlar", "Kalbe dönen kan miktarını artırırlar", "Düşük dozlarda sağkalımı artırırlar ve MI sonrası ventrikül remodelingini önlerler", "Ventrikül hipertrofisini hızlandırırlar"], "a": 3, "e": "ADE inhibitörleri KKY'de kaptopril 6,25 mg, lizinopril 5 mg gibi düşük dozlarda sağkalımı artırır; ayrıca MI sonrası ventrikül yeniden şekillenmesini (remodeling) önleyerek sol ventrikül işlev bozukluğu gelişmesini engellerler."}, {"q": "Aliskiren (Tekturna, Rasilez) hangi grup ilaçtır ve temel özelliği nedir?", "o": ["AT1 reseptör antagonisti; bradikinin aracılı yan etkileri artırır", "Fosfodiesteraz inhibitörü; pozitif inotrop etkilidir", "Kalp glikozidi; Na/K-ATPazı inhibe eder", "Renin inhibitörü; önemli refleks taşikardi gelişmeden sistemik kan basıncını azaltır", "Dopaminerjik agonist; böbrek kan akımını artırır"], "a": 3, "e": "Aliskiren bir renin inhibitörüdür; renin, anjiyotensin I ve II'yi azaltır. Önemli bir refleks taşikardi gelişmeden sistemik kan basıncı azalır ve son organ hasarını azaltabileceği düşünülmektedir."}, {"q": "Dopaminin düşük infüzyon hızındaki etkisi aşağıdakilerden hangisidir?", "o": ["Beta1 reseptörlerini aktive ederek pozitif inotrop etki", "Alfa1 reseptörlerini aktive ederek vazokonstriksiyon", "Beta2 reseptörlerini bloke ederek bronkokonstriksiyon", "Na/K-ATPazı inhibe ederek kasılma gücünde artış", "Dopaminerjik (DA1) reseptörleri aktive ederek vazodilatasyon ve böbrek kan akımında artış"], "a": 4, "e": "Dopamin düşük infüzyon hızında sadece dopaminerjik reseptörleri (DA1) aktive ederek tüm damar yataklarında vazodilatasyon yapar; böbrek kan akımını artırır ve TPR'yi düşürür. Biraz yüksek dozda β1 reseptörlerini aktive ederek pozitif inotrop etki gösterir."}, {"q": "Prazosinin KKY tedavisinde kullanılmasının gerekçesi ve sınırlılığı nedir?", "o": ["Yalnızca arteriyolleri gevşetir; tolerans gelişmez", "Pozitif inotrop etkilidir; ancak aritmi yapar", "Hem arteriyolleri hem venülleri gevşeterek preşarj ve postşarjı düşürür, ancak kronik tedavide su-tuz tutulumu nedeniyle tolerans gelişir", "Kalp hızını düşürür; ancak bradikardi yapar", "Böbrek kan akımını artırır; ancak hiperkalemi yapar"], "a": 2, "e": "Prazosin hem arteriyolleri hem venülleri gevşettiği için kalbin hem preşarjını hem postşarjını düşürür; ancak kronik tedavide su ve tuz tutulmasına ve kalp debisinde artmaya neden olduğundan etkilerine karşı zamanla tolerans gelişir."}, {"q": "KKY tedavisinde diüretik seçimi için hangisi doğrudur?", "o": ["Önce tiazidler tercih edilir, dirençli olgularda kıvrım diüretikleri eklenir", "Yalnızca potasyum tutucu diüretikler kullanılır", "Kıvrım diüretikleri (furosemid, bumetanid, torsemid) tercih edilir; dirençli olgularda tiazidler eklenir", "Osmotik diüretikler ilk tercihtir", "Karbonik anhidraz inhibitörleri ilk tercihtir"], "a": 2, "e": "KKY'de kıvrım diüretiklerinden furosemid (Lasix), bumetanid (Bumex) veya torsemid (Demadex) tercih edilir; kıvrım diüretiklerine dirençli olgularda tiazidlerin tedaviye eklenmesi etkili olur. Ayrıca tuz alımı 2-3 g/gün ile kısıtlanmalıdır."}, {"q": "KKY tedavisinde kullanılan beta blokörler ve etkileri için hangisi doğrudur?", "o": ["Propranolol ve atenolol; pozitif inotrop etkiyle kalp debisini artırırlar", "Sotalol ve nadolol; yalnızca antiaritmik etkilidirler", "Pindolol ve oksprenolol; intrinsik sempatomimetik etkileriyle tercih edilirler", "Metoprolol ve karvedilol; miyokard iskemisini önler, sistolik işlev bozukluğunun ilerlemesini geciktirirler", "Timolol ve betaksolol; aköz hümör salgısını azaltarak etki gösterirler"], "a": 3, "e": "KKY'de metoprolol (Lopressor, Beloc) ve karvedilol (Coreg) kullanılır; miyokard iskemisini önler veya miyokard sistolik işlev bozukluğunun ilerlemesini geciktirirler. Negatif kronotrop ve dromotrop etkileriyle kalp debisini azaltıp kan basıncını düşürürler."}, {"q": "Amrinon ve milrinon ile ilgili aşağıdakilerden hangisi doğrudur?", "o": ["Kalp glikozididirler ve Na/K-ATPazı inhibe ederler", "Fosfodiesteraz inhibitörüdürler; pozitif inotrop etkiyle kalp debisini artırır ve miyokard gevşemesini hızlandırırlar", "Beta blokördürler ve negatif inotrop etkilidirler", "Renin inhibitörüdürler ve anjiyotensin II'yi azaltırlar", "Kalsiyum kanal blokörüdürler ve AV iletimi yavaşlatırlar"], "a": 1, "e": "Amrinon (inamrinon) ve milrinon fosfodiesteraz inhibitörleridir; pozitif inotrop etkiyle kalp debisini artırır, miyokard kasılabilirliğini uyarır ve miyokard gevşemesini hızlandırırlar. Kalp debisinde yaptıkları artış nitroprussiatten, arter ve venlerdeki genişletici etkileri dobutaminden fazladır."}, {"q": "Anjina pektorisin tanımı aşağıdakilerden hangisidir?", "o": ["Kalbin dokulara yeterli kan pompalayamaması", "Kalp dokusunun oksijenlenmiş kana gereksinimi ile koroner arterler içinde sunulan kan miktarı arasındaki dengenin bozulması", "Koroner arterde kalıcı tam tıkanma sonucu miyokard nekrozu gelişmesi", "Sol ventrikül diyastolik uyuncunun azalması", "Kalp kapakçıklarının yetmezliğine bağlı geriye kaçak oluşması"], "a": 1, "e": "Anjina pektoris, kalp dokusunun oksijenlenmiş kana gereksinimi ile kalbe koroner arterler içinde sunulan kan miktarı arasındaki dengenin bozulmasıdır."}, {"q": "Miyokard iskemisinde görülen 'çalma olayı' nasıl açıklanır?", "o": ["İskemik bölgedeki kollaterallerin açılması ile kan akımının artması", "Nitratların diyastolik perfüzyon basıncını yükseltmesi", "Katekolaminlerin miyokardın normal kalan bölgelerinde koroner kan akımını artırarak iskemik bölgedeki kan akımını daha da azaltması", "Beta blokörlerin diyastol süresini kısaltması", "Kalsiyum kanal blokörlerinin AV iletimi yavaşlatması"], "a": 2, "e": "Çalma olayında katekolaminler, miyokardın normal kalan bölgelerinde koroner kan akımını artırmak suretiyle iskemik bölgede kan akımını daha da azaltabilirler."}, {"q": "Stabil ve unstabil anjina karşılaştırıldığında hangisi doğrudur?", "o": ["Stabil anjinada ağrı 5-30 dakika sürer ve istirahatte de görülür", "Unstabil anjina olguların %95'ini oluşturur", "Stabil anjina olgularının %30'u birkaç saat içinde MI'ya dönüşür", "Unstabil anjinada EKG olguların %50'sinde normaldir", "Stabil anjinada ağrı 2-5 dakika sürer ve istirahat ile nitratla geçer; unstabilde ağrı 5-30 dakika sürer, istirahatte de görülür ve nitratla geçmez"], "a": 4, "e": "Stabil anjinada ağrı 2-5 dakika sürer, egzersizle ortaya çıkar, istirahat ve nitratla geçer; olguların %95'ini oluşturur. Unstabil anjinada ağrı 5-30 dakika sürer, istirahatte de görülür ve istirahat ile nitratla geçmez; olguların %30'u birkaç saat içinde MI'ya dönüşebilir."}, {"q": "Varyant (Prinzmetal) anjinanın mekanizması ve tedavisi için hangisi doğrudur?", "o": ["Aterosklerotik plak yırtılması; tedavide trombolitikler", "Koroner arterde kalıcı %50 darlık; tedavide yalnızca beta blokör", "Koroner damarlarda geçici tonus artışı sonucu vazospazm; tedavide uzun etkili nitratlar ve kalsiyum kanal blokörleri", "Diyastolik perfüzyon basıncının yükselmesi; tedavide diüretik", "Miyokard oksijen gereksiniminin egzersizle artması; tedavide istirahat yeterlidir"], "a": 2, "e": "Varyant (Prinzmetal) anjina vazospastik anjinadır; koroner damarlarda geçici tonus artması sonucu vazospazm gelişir. Tedavide uzun etkili nitratlar ve kalsiyum kanal blokörleri kullanılır, gerektiğinde artere stent takılır."}, {"q": "Diyastolik perfüzyon basıncı (DPB) nasıl hesaplanır ve önemi nedir?", "o": ["Aortadaki diyastolik basınç − diyastol sonu ventrikül içi basınç; kanı aortadan koronere iten güçtür", "Aortadaki sistolik basınç − diyastol sonu ventrikül içi basınç; kanı koronerden aortaya çeker", "Sistolik basınç × kalp hızı; miyokardın oksijen tüketimini gösterir", "Ortalama arter basıncı − venöz basınç; sistemik perfüzyonu belirler", "Diyastol sonu hacim × kontraktilite; atış hacmini belirler"], "a": 0, "e": "DPB = Aortadaki diyastolik basınç − Diyastol sonu ventrikül içi basınçtır ve kanı aortadan koronere iten güçtür. Koroner damar yatağı esas olarak diyastolde perfüze edilir; sistolde mekanik sıkışma nedeniyle perfüzyon azalır."}, {"q": "Organik nitratların etki mekanizmasında doğru sıralama hangisidir?", "o": ["Nitrat → cGMP → nitrik oksit → guanilil siklaz → düz kas gevşemesi", "Nitrat → adenilil siklaz → cAMP → miyozin fosforilasyonu → gevşeme", "Nitrat → prostasiklin → cGMP → kalsiyum girişi → gevşeme", "Nitrat → kalsiyum kanal blokajı → hücre içi Ca azalması → gevşeme", "Nitrat → S-nitrozotiol → nitrik oksit → guanilil siklaz aktivasyonu → cGMP artışı → düz kas gevşemesi"], "a": 4, "e": "Organik nitratlar hücrede –SH (tiol) grubu içeren bileşiklerle etkileşerek stabil olmayan S-nitrozotiol türevlerine döner; bu da NO salıverilmesini sağlar. NO guanilil siklazı aktive eder, cGMP artar ve miyozin hafif zincirinin defosforilasyonu ile düz kas gevşer."}, {"q": "Organik nitratların anjina nöbetini geçirmesinde koroner vazodilatasyonun rolü nedir?", "o": ["Birincil derecede önemlidir, koroner kan akımını belirgin artırırlar", "İkincil derecede önemlidir; kan basıncını düşürdükleri için koroner kan akımında belirgin artma yapmazlar", "Hiçbir rolü yoktur, nitratlar koroner damarları daraltır", "Yalnızca varyant anjinada rol oynar, diğer tiplerde etkisizdir", "Diyastolik perfüzyon basıncını yükselterek etki gösterirler"], "a": 1, "e": "Nitratların anjina nöbetini geçirmesinde koroner damar yatağında vazodilatasyon yapmalarının katkısı ikincil derecede önemlidir; kan basıncını düşürdükleri için (diyastolik perfüzyon basıncını da düşürerek) koroner kan akımında belirgin artma yapmazlar. Esas etki ön ve arka yükün azaltılmasıdır."}, {"q": "Organik nitratların oral biyoyararlanımının düşük olmasının ve dilaltı yolun tercih edilmesinin nedeni nedir?", "o": ["Mide asidinde parçalanmaları", "Lipofilik yapıları nedeniyle karaciğerde nitrat redüktaz ile ilk geçiş eliminasyonuna uğramaları; dilaltında ilk geçiş etkisi oluşmaz", "Barsaktan hiç emilmemeleri", "Plazma proteinlerine çok yüksek oranda bağlanmaları", "Böbrekten çok hızlı atılmaları"], "a": 1, "e": "Organik nitratlar lipofilik yapıları nedeniyle karaciğerde ilk geçişte nitrat redüktaz enzimi ile organik nitrit iyonuna dönüşerek elimine olurlar; bu nedenle oral biyoyararlanımları düşüktür. Dilaltı uygulamada ilk geçiş etkisi oluşmadığı için terapötik kan seviyesi çabuk sağlanır."}, {"q": "Organik nitratlara tolerans gelişme mekanizmaları ve önlenmesi için hangisi doğrudur?", "o": ["Reseptör sayısının artması; dozun yükseltilmesiyle önlenir", "Karaciğerde enzim indüksiyonu; ilacın sürekli yüksek dozda verilmesiyle önlenir", "Böbrekten atılımın hızlanması; diüretik eklenerek önlenir", "Serbest tiyol (–SH) gruplarının tükenmesi ve sistemik kompansasyon; intermittent (nitratsız interval bırakılan) uygulama ile önlenir", "Nitrat redüktaz enziminin inhibisyonu; beta blokör eklenerek önlenir"], "a": 3, "e": "Tolerans iki mekanizmayla gelişir: uzun süreli maruziyet hücrede serbest –SH (tiyol) grubu içeren bileşikleri tüketir ve NO salınımı azalır; ayrıca sempatik aktivite artışı ile su-tuz tutulumu şeklinde sistemik kompansasyon olur. Önlemek için en küçük doz verilmeli, veriliş sıklığı uzatılmalı ve dozlar arasında nitratsız interval bırakılmalıdır."}, {"q": "Organik nitratların zonklayıcı baş ağrısı yapmasının mekanizması nedir?", "o": ["Kan basıncının ileri derecede düşmesi", "Menenj damarlarının genişlemesi; kafa içi basıncını artırıp BOS salgısını artırmaları", "Methemoglobinemiye bağlı doku hipoksisi", "Refleks taşikardi sonucu serebral kan akımının azalması", "Aköz hümör salgısının artması"], "a": 1, "e": "Nitratlar menenj damarlarında genişleme yaparak zonklayıcı baş ağrısına yol açar; kafa içi basıncını artırarak menenjleri genişletir ve BOS salgısını artırırlar. Diğer yan etkileri senkop, refleks taşikardi, yüz-boyunda kızarıklık, göz içi basıncı artışı ve methemoglobinemi-siyanozdur."}, {"q": "Unstabil anjinada koroner tromboza ek olarak spazm da varsa hangi kalsiyum kanal blokörleri tercih edilir ve neden?", "o": ["Nifedipin ve amlodipin; en güçlü periferik vazodilatasyon yaptıkları için", "Felodipin ve lasidipin; en uzun etkili oldukları için", "İsradipin ve nizoldipin; antitrombositik etkileri en güçlü olduğu için", "Nikardipin ve nitrendipin; koroner kollateralleri en iyi açtıkları için", "Verapamil ve diltiazem; kalpte direkt depresyon yapıp miyokardın oksijen tüketimini azalttıkları için"], "a": 4, "e": "Unstabil anjinada koroner tromboza ek olarak spazm varsa kalsiyum kanal blokörlerinin terapötik etkinliği artar; kalpte direkt depresyon yapan ve miyokardın oksijen tüketimini azaltan verapamil ve diltiazem tercih edilir."}, {"q": "Kalsiyum kanal blokörlerinin karşılaştırılmasında aşağıdakilerden hangisi <b>yanlıştır</b>?", "o": ["Periferik vazodilatasyonda en güçlü sıralama nifedipin, diltiazem, verapamil şeklindedir", "Verapamil ve diltiazem AV iletiyi azaltır ve antiaritmik etkilidir", "Nifedipin damar endotelinde prostasiklin oluşumunu artırarak zayıf antitrombositik etki gösterir", "Yan etki sıklığı en yüksek olan diltiazem, en düşük olan nifedipindir", "Nifedipinin AV ileti üzerindeki etkisi zayıftır"], "a": 3, "e": "Yan etki sıklığı tam tersidir: nifedipin %18 ile en yüksek, verapamil %9, diltiazem %2 ile en düşüktür. Diğer dört ifade doğrudur."}, {"q": "Nitrat ile beta blokörün birlikte kullanımı için hangisi doğrudur?", "o": ["Sinerjistik etkileşirler; her ikisi de kalbin mekanik işini azaltır ve beta blokörler nitratların refleks taşikardi etkisini önler", "Antagonist etkileşirler, birlikte kullanılmamalıdırlar", "Beta blokörler nitratların baş ağrısı yan etkisini artırır", "Nitratlar beta blokörlerin kan basıncı düşürücü etkisini tamamen ortadan kaldırır", "Bu kombinasyon yalnızca varyant anjinada kullanılır"], "a": 0, "e": "Nitrat + beta blokör sinerjistik etkileşir: her ikisi de kalbin mekanik işini azaltıp O2 tüketimini düşürür ve beta blokörler organik nitratların olası refleks taşikardi yapan etkisini önler. Buna karşılık nitritler, beta blokörlerin kontraktiliteyi azaltıcı etkisini refleks sempatik etkinliği artırarak dengeler."}, {"q": "Ranolazin ve trimetazidin gibi metabolik modülatörlerin antianjinal etki mekanizması nedir?", "o": ["Yağ asidi oksidasyonunu inhibe ederek miyokardın oksijen tüketimini azaltmak", "If kanallarını bloke ederek kalp hızını düşürmek", "Koroner damarlarda güçlü vazodilatasyon yapmak", "Trombosit agregasyonunu önleyerek koroner trombüsü çözmek", "AV düğümde iletimi yavaşlatarak kalbin işini azaltmak"], "a": 0, "e": "Miyokard enerji kaynağı olarak daha çok yağ asitlerini kullanır; yağ asidinin enerji için kullanımında karbonhidrata göre daha fazla oksijen gerekir. Ranolazin ve trimetazidin yağ asidi oksidasyonunu inhibe ederek miyokardın oksijen tüketimini azaltır. İvabradin ise bradikardik bir ilaçtır."}], L=['A','B','C','D','E'], st=[];
+function esc(s){return s;}
+function render(){
+ var w=document.getElementById('qs'); w.innerHTML=''; st=DATA.map(function(){return null;});
+ DATA.forEach(function(d,i){
+  var c=document.createElement('div'); c.className='mq'; c.id='q'+(i+1);
+  var h='<div class="mq-head"><span class="mq-num">'+(i+1)+'.</span><span class="mq-q">'+d.q+'</span></div><div class="opts">';
+  d.o.forEach(function(o,j){h+='<button class="opt" data-i="'+i+'" data-j="'+j+'"><span class="letter">'+L[j]+'</span><span>'+o+'</span></button>';});
+  h+='</div><div class="mexp"><b>Açıklama:</b> '+d.e+'</div>';
+  c.innerHTML=h; w.appendChild(c);
+ });
+ upd();
+}
+function upd(){
+ var ok=0,bad=0;
+ st.forEach(function(v){if(v===1)ok++;else if(v===0)bad++;});
+ document.getElementById('sOk').textContent='Doğru: '+ok;
+ document.getElementById('sBad').textContent='Yanlış: '+bad;
+ document.getElementById('sLeft').textContent='Kalan: '+(DATA.length-ok-bad);
+ var r=document.getElementById('result');
+ if(ok+bad===DATA.length){
+  r.classList.add('show');
+  document.getElementById('score').textContent=ok+' / '+DATA.length;
+  document.getElementById('pct').textContent='Başarı: %'+Math.round(ok*100/DATA.length);
+ } else { r.classList.remove('show'); }
+}
+document.addEventListener('click',function(e){
+ var b=e.target.closest('.opt'); if(!b)return;
+ var i=+b.dataset.i, j=+b.dataset.j;
+ if(st[i]!==null&&st[i]!==undefined)return;
+ var card=document.getElementById('q'+(i+1)), a=DATA[i].a;
+ card.querySelectorAll('.opt').forEach(function(o){
+  var k=+o.dataset.j; o.disabled=true;
+  if(k===a)o.classList.add('correct');
+  else if(k===j)o.classList.add('wrong');
+  else o.classList.add('dim');
+ });
+ card.classList.add('done');
+ st[i]=(j===a)?1:0; upd();
+});
+document.getElementById('reset').addEventListener('click',function(){
+ render(); window.scrollTo({top:0,behavior:'smooth'});
+});
+document.querySelectorAll('.tab').forEach(function(t){
+ t.addEventListener('click',function(){
+  document.querySelectorAll('.tab').forEach(function(x){x.classList.remove('on');});
+  document.querySelectorAll('.pane').forEach(function(x){x.classList.remove('on');});
+  t.classList.add('on');
+  document.getElementById(t.dataset.p).classList.add('on');
+  window.scrollTo({top:0,behavior:'instant'});
+ });
+});
+render();
+</script>
+</body>
+</html>

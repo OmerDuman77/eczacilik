@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hipolipidemik ve Antiaritmik İlaçlar - Özet ve Test</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+<style>*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#f7f5f0;--card-bg:#fff;--text:#2c2c2c;--text-muted:#6b6b6b;--accent:#1a6b4e;--accent-light:#e8f5ee;--border:#e2ddd5;--answer-bg:#fdf8f0;--answer-border:#e8c87a;--ok:#1f7a4d;--ok-bg:#d3eedd;--ok-bd:#2f9a63;--bad:#b5442d;--bad-bg:#f8d8cf;--bad-bd:#cf5a40}
+body{font-family:'Source Sans 3',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6}
+.hero{width:100%;padding:3rem 1.5rem 2rem;text-align:center;background:linear-gradient(135deg,#1a6b4e 0%,#0d3d2d 100%);color:#fff;position:relative}
+.hero h1{font-family:'Playfair Display',serif;font-size:2rem;font-weight:700}
+.hero p{font-size:1rem;opacity:.85;margin-top:.4rem}
+.back-link{display:inline-flex;align-items:center;gap:.4rem;color:rgba(255,255,255,.75);text-decoration:none;font-size:.9rem;margin-bottom:1rem}
+.back-link:hover{color:#fff}
+.tabbar{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:1px solid var(--border);box-shadow:0 2px 8px rgba(0,0,0,.04)}
+.tabbar-in{max-width:900px;margin:0 auto;display:flex;gap:.5rem;padding:.7rem 1rem}
+.tab{flex:1;padding:.7rem 1rem;border:2px solid var(--accent);border-radius:9px;background:#fff;color:var(--accent);font:600 .95rem 'Source Sans 3',sans-serif;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:.45rem}
+.tab:hover{background:var(--accent-light)}
+.tab.on{background:var(--accent);color:#fff}
+.container{max-width:900px;margin:0 auto;padding:2rem 1.5rem 4rem}
+.pane{display:none}.pane.on{display:block}
+.blk{background:var(--card-bg);border:1px solid var(--border);border-radius:14px;padding:1.5rem 1.6rem;margin-bottom:1.5rem}
+.blk h2{font-family:'Playfair Display',serif;font-size:1.4rem;color:var(--accent);border-bottom:2px solid var(--accent-light);padding-bottom:.5rem;margin-bottom:1rem}
+.blk h3{font-size:1.06rem;color:#14543d;margin:1.3rem 0 .55rem;font-weight:600}
+.blk h4{font-size:.96rem;color:#14543d;margin-bottom:.35rem;font-weight:600}
+.blk p{margin-bottom:.7rem}
+.blk ul,.blk ol{margin:0 0 .8rem 1.25rem}
+.blk li{margin-bottom:.35rem}
+.blk ul.check{list-style:none;margin-left:0}
+.blk ul.check li{padding-left:1.45rem;position:relative}
+.blk ul.check li::before{content:'\2713';position:absolute;left:0;color:var(--accent);font-weight:700}
+ol.cols{columns:2;column-gap:2rem}
+ol.bigol li{margin-bottom:.5rem}
+ul.cols{columns:2;column-gap:2rem;list-style:none;margin-left:0}
+ul.cols li{padding-left:1rem;position:relative;break-inside:avoid}
+ul.cols li::before{content:'\2022';position:absolute;left:0;color:var(--accent)}
+.tw{overflow-x:auto;margin-bottom:1rem;-webkit-overflow-scrolling:touch}
+table{width:100%;min-width:460px;border-collapse:collapse;font-size:.92rem}
+th{background:var(--accent);color:#fff;padding:.55rem .7rem;text-align:left;font-weight:600}
+td{padding:.55rem .7rem;border-bottom:1px solid var(--border);vertical-align:top}
+tbody tr:nth-child(even){background:#faf9f6}
+.key{background:var(--answer-bg);border-left:4px solid var(--answer-border);border-radius:0 8px 8px 0;padding:.85rem 1rem;margin:1rem 0;font-size:.95rem}
+.key h4{margin-bottom:.4rem}
+.warn{background:#fdeeea;border-left:4px solid var(--bad-bd);border-radius:0 8px 8px 0;padding:.85rem 1rem;margin:1rem 0;font-size:.95rem}
+.case{background:var(--accent-light);border:1px solid #bfe0cf;border-radius:10px;padding:1rem 1.1rem;margin:1rem 0}
+.case h4{color:var(--accent)}
+.formula{text-align:center;font-weight:700;font-size:1.05rem;letter-spacing:.02em;background:var(--accent-light);color:#0f4a33;border-radius:10px;padding:.9rem;margin:.9rem 0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin:.8rem 0}
+.mini{background:#faf9f6;border:1px solid var(--border);border-radius:10px;padding:.8rem .9rem;font-size:.93rem}
+.chain{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center;margin:.8rem 0}
+.chain span{background:var(--accent-light);color:#0f4a33;border-radius:20px;padding:.3rem .75rem;font-size:.85rem;font-weight:600}
+.chain span+span::before{content:'\2192 ';margin-right:.25rem;color:var(--accent);font-weight:400}
+.tag{display:inline-block;background:var(--accent);color:#fff;border-radius:5px;padding:.08rem .45rem;font-size:.78rem;font-weight:600;margin-right:.3rem}
+.note{font-size:.9rem;color:var(--text-muted);font-style:italic}
+.toc{background:var(--card-bg);border:1px solid var(--border);border-radius:14px;padding:1.2rem 1.4rem;margin-bottom:1.5rem}
+.toc h3{font-family:'Playfair Display',serif;color:var(--accent);margin-bottom:.6rem}
+.toc ol{columns:2;column-gap:2rem;margin-left:1.1rem;font-size:.93rem}
+.toc a{color:var(--text);text-decoration:none}
+.toc a:hover{color:var(--accent);text-decoration:underline}
+.controls{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin-bottom:1.5rem;position:sticky;top:3.9rem;z-index:20;background:var(--bg);padding:.8rem 0}
+.btn{padding:.55rem 1.1rem;border:2px solid var(--accent);border-radius:8px;font-weight:600;font-size:.88rem;cursor:pointer;font-family:inherit;background:#fff;color:var(--accent)}
+.btn:hover{background:var(--accent-light)}
+.pill{padding:.4rem .8rem;border-radius:20px;font-size:.85rem;font-weight:600;background:#fff;border:1px solid var(--border)}
+.pill.ok{color:var(--ok);border-color:var(--ok-bd)}
+.pill.bad{color:var(--bad);border-color:var(--bad-bd)}
+.mq{background:var(--card-bg);border:1px solid var(--border);border-radius:12px;padding:1.2rem 1.25rem 1.05rem;margin-bottom:1rem}
+.mq-head{display:flex;gap:.7rem;margin-bottom:.85rem}
+.mq-num{color:var(--accent);font-weight:700;min-width:2rem}
+.mq-q{font-weight:500}
+.opts{display:flex;flex-direction:column;gap:.45rem}
+.opt{display:flex;gap:.7rem;align-items:flex-start;text-align:left;width:100%;padding:.6rem .8rem;border:1.5px solid var(--border);border-radius:9px;background:#fff;font:400 .94rem 'Source Sans 3',sans-serif;color:var(--text);cursor:pointer;line-height:1.45}
+.opt:hover:not(:disabled){border-color:var(--accent);background:var(--accent-light)}
+.opt:disabled{cursor:default}
+.letter{flex-shrink:0;width:1.6rem;height:1.6rem;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.8rem;background:var(--accent-light);color:var(--accent)}
+.opt.correct{border-color:var(--ok-bd);background:var(--ok-bg);color:#14472e;font-weight:600}
+.opt.correct .letter{background:var(--ok);color:#fff}
+.opt.wrong{border-color:var(--bad-bd);background:var(--bad-bg);color:#6e2414}
+.opt.wrong .letter{background:var(--bad);color:#fff}
+.opt.dim{opacity:.5}
+.mexp{display:none;margin-top:.85rem;padding:.7rem .9rem;background:var(--answer-bg);border-left:3px solid var(--answer-border);border-radius:0 6px 6px 0;font-size:.91rem;color:#3d2f0a}
+.mq.done .mexp{display:block}
+.result{display:none;background:var(--card-bg);border:2px solid var(--accent);border-radius:14px;padding:1.5rem;text-align:center;margin-bottom:1.5rem}
+.result.show{display:block}
+.result h3{font-family:'Playfair Display',serif;color:var(--accent);font-size:1.4rem;margin-bottom:.4rem}
+.score{font-size:2rem;font-weight:700;color:var(--accent)}
+footer{text-align:center;padding:2rem 1.5rem;color:var(--text-muted);font-size:.85rem;border-top:1px solid var(--border)}
+@media(max-width:700px){
+.two{grid-template-columns:1fr}
+ol.cols,ul.cols,.toc ol{columns:1}
+.hero h1{font-size:1.55rem}
+.container{padding:1.25rem 1rem 3rem}
+.blk{padding:1.1rem 1rem}
+.tabbar-in{padding:.6rem .7rem;gap:.4rem}
+.tab{font-size:.88rem;padding:.6rem .5rem}
+.controls{top:3.6rem;gap:.35rem;padding:.6rem 0}
+.btn,.pill{font-size:.8rem;padding:.4rem .7rem}
+.opt{font-size:.9rem;padding:.55rem .65rem}
+table{font-size:.85rem}
+th,td{padding:.45rem .5rem}
+}
+td,th{overflow-wrap:break-word}
+</style>
+</head>
+<body>
+<div class="hero">
+  <a class="back-link" href="./">&larr; Farmakoloji II</a>
+  <h1>Hipolipidemik ve Antiaritmik İlaçlar</h1>
+  <p>Dr. Öğr. Üyesi Çağlar Macit &middot; Detaylı özet ve 36 soruluk test</p>
+</div>
+<div class="tabbar"><div class="tabbar-in">
+  <button class="tab on" data-p="pane-ozet">&#128214; Detaylı Özet</button>
+  <button class="tab" data-p="pane-test">&#9999;&#65039; Test (36 soru)</button>
+</div></div>
+<div class="container">
+  <div class="pane on" id="pane-ozet"><div class="toc"><h3>İçindekiler</h3><ol><li><a href="#b1">Antihiperlipidemik İlaçlar ve Ateroskleroz</a></li><li><a href="#b2">Lipoprotein Bozukluklarının Değerlendirilmesi</a></li><li><a href="#b3">Antihiperlipidemik İlaçların Sınıflandırılması</a></li><li><a href="#b4">Statinler (HMG-KoA Redüktaz İnhibitörleri)</a></li><li><a href="#b5">Fibratlar, Niasin ve Probukol</a></li><li><a href="#b6">Katabolizmayı Artıranlar ve Absorpsiyonu Azaltanlar</a></li><li><a href="#b7">Yeni Nesil İlaçlar</a></li><li><a href="#b8">Aritmi Nedir, Nasıl Gelişir?</a></li><li><a href="#b9">Aritmi Çeşitleri</a></li><li><a href="#b10">Kalbin Elektriksel Fazları</a></li><li><a href="#b11">Antiaritmik İlaçların Sınıflandırılması (Vaughan-Williams)</a></li><li><a href="#b12">Sınıf II, III ve IV Antiaritmikler</a></li><li><a href="#b13">Diğer Antiaritmikler, Bradikardi ve İlk Yardım</a></li></ol></div>
+<section class="blk" id="b1">
+<h2>1 · Antihiperlipidemik İlaçlar ve Ateroskleroz</h2>
+<div class="key"><b>Tanım:</b> Hiperlipidemili hastalarda <b>kronik olarak ağızdan</b> uygulanmak suretiyle lipidemiyi azaltan ilaçlardır. Arterlerde <b>ateroskleroz gelişmesini önlemek</b>, oluşmuşsa ilerlemesini yavaşlatmak ve <b>koroner kalp hastalığı (KKH) riskini azaltmak</b> amacıyla kullanılırlar.</div>
+<h3>Hiperlipidemi nasıl oluşur?</h3>
+<p>Plazma lipoproteinlerinin konsantrasyonu artar: lipoprotein yapımı ve dolaşıma verilen miktar <b>artar</b> veya atılımları <b>azalır</b> → kan düzeyleri yükselir. Bu değişiklikler genellikle lipoprotein metabolizması ile ilgili <b>apolipoproteinler, reseptörler, enzimler veya kofaktörlerdeki</b> değişikliklere bağlıdır.</p>
+<div class="tw"><table><thead><tr><th>Tip</th><th>Neden</th></tr></thead><tbody>
+<tr><td><b>Primer</b></td><td>Lipid metabolizmasındaki değişiklikler <b>genetik</b> faktörlere bağlı olabilir veya hem genetik hem <b>çevresel</b> faktörlerce etkilenmiştir</td></tr>
+<tr><td><b>Sekonder</b></td><td><b>Diabetes mellitus</b> veya <b>hipotiroidizm</b> gibi lipoprotein metabolizmasını değiştiren olaylara bağlı</td></tr>
+</tbody></table></div>
+<h3>Normal arter duvarının üç tabakası</h3>
+<div class="tw"><table><thead><tr><th>Tabaka</th><th>Yapı</th></tr></thead><tbody>
+<tr><td><b>Tunika intima</b> (iç)</td><td>Tek sıra endotel hücresi ile kaplıdır</td></tr>
+<tr><td><b>Tunika media</b> (orta)</td><td>Ekstrasellüler matrikse gömülü düz kas hücreleri</td></tr>
+<tr><td><b>Adventisya</b> (dış)</td><td>Mast hücreleri, sinir uçları ve mikrodamarlar (<b>vaso vasorum</b>)</td></tr>
+</tbody></table></div>
+<h3>Aterom plağının oluşumu</h3>
+<ol>
+<li>Dolaşımdaki <b>LDL</b> tanecikleri endotel tabakasını <b>endositoz</b> ile aşarak intima tabakasına gelir</li>
+<li>LDL'nin intimada tutulmasında, buranın harç maddesi olan <b>glikozaminoglikanların</b>, LDL'nin protein kısmı olan <b>Apo B-100</b>'e olan ilgisi önemli rol oynar</li>
+<li>Endotel altı bölgede <b>oksidasyonla yapısı değişen LDL</b>, normal ApoB/E reseptörleri yerine <b>çöpçü (scavenger) reseptörler</b> tarafından alınır</li>
+<li>Makrofaj ve düz kas hücrelerinde aşırı kolesterol birikimi olur → <b>köpük hücreler</b> oluşur</li>
+<li>Bu, aterosklerozun ilk lezyonu olan <b>yağlı çizgi</b> oluşumunun kaynağıdır</li>
+</ol>
+<h3>Ateroskleroz gelişiminin evreleri</h3>
+<div class="chain"><span>Endotel disfonksiyonu</span><span>Köpük hücreleri</span><span>Yağlı çizgilenme</span><span>Orta dereceli lezyon</span><span>Aterom</span><span>Fibröz plak</span><span>Komplike lezyon / rüptür</span></div>
+<p class="note">Yağlı çizgilenme <b>1. dekaddan</b>, lipid birikimine bağlı büyüme <b>3. dekaddan</b>, düz kas-kollajen artışı ile tromboz ve hematom ise <b>4. dekaddan</b> itibaren görülür.</p>
+</section>
+
+<section class="blk" id="b2">
+<h2>2 · Lipoprotein Bozukluklarının Değerlendirilmesi</h2>
+<ul>
+<li><b>10 saat açlıktan</b> sonra serumda lipitler ölçülerek saptanır</li>
+<li><b>Aterojenik</b> lipoproteinlerin konsantrasyonu arttıkça kalp hastalığı riski artar</li>
+<li>Kalp hastalığı riski <b>HDL seviyeleri ile ters</b> ilişkilidir</li>
+<li>Koroner hastalığı olanlarda HDL kolesterolün <b>60 mg/dL</b> olması en iyisidir; ideal olarak trigliseritler <b>120 mg/dL'nin altında</b> olmalıdır</li>
+</ul>
+<h3>Serum lipidlerinin sınıflandırılması</h3>
+<div class="tw"><table><thead><tr><th>Parametre</th><th>Optimal (mg/dL)</th><th>Sınırda yüksek</th><th>Yüksek</th></tr></thead><tbody>
+<tr><td>Total kolesterol</td><td>&lt;200</td><td>200–239</td><td>&gt;240</td></tr>
+<tr><td>LDL kolesterol</td><td>&lt;100 (&lt;70*)</td><td>130–159</td><td>&gt;160 (≥190 çok yüksek)</td></tr>
+<tr><td>HDL kolesterol</td><td>≥60</td><td>Erkek 40–59, kadın 50–59</td><td>Erkek &lt;40, kadın &lt;50 (düşük)</td></tr>
+<tr><td>Trigliserid</td><td>&lt;150</td><td>150–499 (hafif HTG)</td><td>500–880 (orta), ≥880 (şiddetli)</td></tr>
+<tr><td>Apo B</td><td>&lt;90 (&lt;80*)</td><td>—</td><td>—</td></tr>
+</tbody></table></div>
+<p class="note">* ASKVH veya risk eşdeğeri durumlar için. HTG = hipertrigliseridemi.</p>
+<h3>Dislipidemi tedavisinde hedefler</h3>
+<div class="tw"><table><thead><tr><th>Lipid hedefi (mg/dL)</th><th>Çok yüksek risk</th><th>Yüksek risk</th><th>Orta risk</th></tr></thead><tbody>
+<tr><td>LDL-K</td><td>&lt;70</td><td>&lt;100</td><td>&lt;115</td></tr>
+<tr><td>Non-HDL-K</td><td>&lt;100</td><td>&lt;130</td><td>&lt;145</td></tr>
+<tr><td>Apo B</td><td>&lt;80</td><td>&lt;100</td><td>—</td></tr>
+</tbody></table></div>
+<p class="note">Diğer hedefler: arteriyel kan basıncı &lt;140/90 mmHg, BKİ 20–25 kg/m², bel çevresi erkeklerde &lt;94 cm / kadınlarda &lt;80 cm, HbA1c &lt;%7.</p>
+<h3>Diyetle kontrol</h3>
+<ul>
+<li>Hastada koroner veya periferal arter hastalığı <b>yoksa</b> ilk olarak <b>diyetsel önlemlerle</b> başlanır</li>
+<li><b>Ailesel öykülü</b> hastalarda ilaç tedavisi gereklidir</li>
+<li>Diyetin yeterli olup olmadığının değerlendirilmesi, kilo <b>en az bir ay stabil kaldıktan</b> sonra yapılabilir</li>
+</ul>
+</section>
+
+<section class="blk" id="b3">
+<h2>3 · Antihiperlipidemik İlaçların Sınıflandırılması</h2>
+<p>Primer etkilerine göre üç gruba ayrılırlar:</p>
+<div class="tw"><table><thead><tr><th>Grup</th><th>İlaçlar</th></tr></thead><tbody>
+<tr><td><b>I. Lipoprotein sentezini azaltanlar</b></td><td>1) HMG-KoA redüktaz inhibitörleri (statinler), 2) Fibratlar, 3) Niasin, 4) Probukol</td></tr>
+<tr><td><b>II. Lipoprotein katabolizmasını artıranlar</b></td><td>1) Safra asidi bağlayan reçineler, 2) Neomisin</td></tr>
+<tr><td><b>III. Kolesterol absorpsiyonunu azaltanlar</b></td><td>Ezetimib</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="blk" id="b4">
+<h2>4 · Statinler (HMG-KoA Redüktaz İnhibitörleri)</h2>
+<h3>Etki mekanizması</h3>
+<p><b>HMG-KoA</b> (3-hidroksi-3-metilglutaril-koenzim A) redüktaz, insanda hepatik ve ekstrahepatik kolesterol biyosentezinde <b>hız-kısıtlayan basamağı</b> oluşturan, HMG-KoA'nın <b>mevalonata</b> dönüşmesini katalize eden enzimdir. <b>Mevastatin, lovastatin, simvastatin, pravastatin ve atorvastatin</b> bu enzimi <b>kompetitif</b> olarak inhibe ederler.</p>
+<div class="chain"><span>HMG-KoA redüktaz inhibisyonu</span><span>KC hücresinde kolesterol ve lipoprotein ↓</span><span>Hücre yüzeyinde LDL reseptör sıklığı ↑</span><span>Aterojenik LDL'nin hücreye girişi ve yıkımı ↑</span><span>Kolesterolemi ↓</span></div>
+<p>Ayrıca antiaterojenik <b>HDL düzeyinde artma</b> yaparlar.</p>
+<h3>Klinik yararları</h3>
+<ul class="check">
+<li>Yan tesirleri diğer ilaçlara göre <b>daha azdır</b></li>
+<li>Koroner arter hastalığı gelişme riskini azaltırlar</li>
+<li>Koroner arter hastalığı bulunanlarda (akut MI geçirenler dahil) <b>sekonder profilaksi</b> sağlarlar</li>
+<li>Kardiyovasküler olay insidansını ve <b>mortaliteyi</b> azaltırlar</li>
+</ul>
+<h3>Yan etkiler ve kontrendikasyonlar</h3>
+<div class="tw"><table><thead><tr><th>Sıklık</th><th>Yan etki</th></tr></thead><tbody>
+<tr><td><b>En sık</b></td><td>Bulantı, kusma, diyare gibi <b>gastrointestinal</b> bozukluklar</td></tr>
+<tr><td><b>Seyrek ama ciddi</b></td><td><b>Miyozit benzeri sendrom (miyopati)</b> ve <b>hepatotoksisite</b></td></tr>
+</tbody></table></div>
+<div class="warn"><b>Karaciğer takibi:</b> Statin verilen hastalarda karaciğer fonksiyon testleri tedaviye <b>başlarken</b>, başladıktan sonra <b>1–3 ay içinde</b> ve daha sonraki <b>bir yıl boyunca altı ayda bir</b> yapılmalıdır. Serum transaminaz düzeyi referans aralığın üst sınırının <b>3 katını</b> geçer ve devam ederse ilaç <b>kesilmelidir</b>.</div>
+<ul>
+<li><b>Karaciğer hastalığı öyküsü</b> olanlarda ya da aşırı alkol alanlarda kullanım sorun yaratabilir</li>
+<li>Açıklanamayan <b>kas ağrısı</b> olan hastalar hekime başvurmalıdır</li>
+<li><b>Teratojenik</b> etkileri nedeniyle gebelikte kontrendikedir</li>
+<li><b>Kıkırdak ve kemik gelişmesi</b> üzerindeki olumsuz etkileri nedeniyle emziren kadınlarda da kontrendikedir</li>
+</ul>
+<h3>Atorvastatin — prototip</h3>
+<p>Uzun etki süreli olması ve en fazla kullanılan statin olması nedeniyle üzerinde daha fazla durulur. Çeşitli statinler arasında lipidemiyi düşürücü etkinlik ve güvenilirlik bakımından <b>fazla bir fark yoktur</b>.</p>
+<ul>
+<li>Hipolipidemik etkinin yaklaşık <b>%70'inden metabolitleri</b> sorumludur; ana bileşik de etkilidir</li>
+<li><b>En uzun etki süreli</b> statindir</li>
+<li>Barsaktan hızlı ve fazla absorbe edilir; ancak barsak epitelinden ve karaciğerden geçerken fazla <b>presistemik eliminasyona</b> uğradığı için mutlak biyoyararlanımı <b>%15</b>'tir</li>
+<li>Kanda proteinlere <b>%98</b> oranında bağlanır</li>
+<li>Karaciğerde, diğer statinler gibi, esas olarak <b>CYP3A4</b> ile metabolize edilir</li>
+</ul>
+<div class="warn"><b>Etkileşim:</b> CYP3A4'ü inhibe eden ilaçlarla (<b>ketokonazol, eritromisin, klaritromisin, verapamil, nifedipin, diltiazem</b>) birlikte alındığında plazma düzeyi ve <b>toksisitesi artar</b>.</div>
+<div class="key"><b>Pravastatin</b>, CYP3A4 tarafından metabolize edilmediğinden — lovastatin, simvastatin ve atorvastatinin aksine — bu enzimi inhibe eden ilaçlarla <b>etkileşme potansiyeli düşüktür</b>.</div>
+</section>
+
+<section class="blk" id="b5">
+<h2>5 · Fibratlar, Niasin ve Probukol</h2>
+<h3>Fibratlar — Gemfibrozil</h3>
+<ul>
+<li>Karaciğer hücresinde <b>kolesterol sentezini azaltır</b></li>
+<li>Karaciğerden safraya <b>kolesterol salgılanmasını artırır</b></li>
+<li><b>HDL düzeyini artırır</b></li>
+<li><b>LPL (lipoprotein lipaz) aktivitesini artırarak</b> TG hidrolizine yol açar; böylece plazma <b>TG düzeyini düşürür</b></li>
+</ul>
+<h3>Nikotinik asit (niasin)</h3>
+<p>Vitamin etkinliğine ilave olarak, <b>yüksek dozda vazodilatör ve hipolipidemik</b> etki yapar. <b>Geniş spektrumlu</b> bir antilipidemik ilaçtır.</p>
+<ul>
+<li>Karaciğerde <b>apo B ve VLDL sentezini azaltır</b> → plazmada <b>IDL ve LDL</b> düzeyleri düşer</li>
+<li>VLDL sentezinin azalması sonucu plazma <b>TG düşer</b></li>
+<li><b>HDL yıkımını azaltır</b></li>
+</ul>
+<div class="warn"><b>Yan etkileri (yüksek dozda fazladır):</b> yüz ve boyunda daha belirgin olmak üzere <b>kızarma, kaşıntı ve ürtiker</b>; peptik ülserli hastalarda <b>ülserin aktivasyonu</b>; seyrek olarak <b>hepatit ve kolestatik tipte sarılık</b>; sık görülen bir yan etki olarak <b>hiperürisemi</b>.</div>
+<div class="tw"><table><thead><tr><th>Durum</th><th>Niasin</th></tr></thead><tbody>
+<tr><td>Karaciğer hastalığı</td><td><b>Kontrendike</b></td></tr>
+<tr><td>Diyabet</td><td><b>Kontrendike</b> — hiperglisemi ve glukozüri yapabilir</td></tr>
+<tr><td>Antihipertansif kullananlar</td><td>Vazodilatör etkisi nedeniyle bazı antihipertansiflerin yaptığı <b>ortostatik hipotansiyonu artırabilir</b></td></tr>
+</tbody></table></div>
+<h3>Probukol</h3>
+<ul>
+<li>Tam bilinmeyen bir mekanizmayla karaciğerde ve/veya barsakta <b>kolesterol sentezini azaltır</b></li>
+<li><b>LDL'nin katabolizmasını artırır</b></li>
+<li>Aterosklerozun gelişmesini <b>antioksidan etkisiyle</b> geciktirdiği deneysel olarak gösterilmiştir</li>
+<li><b>Kardiyotoksik etki potansiyeli</b> vardır</li>
+</ul>
+</section>
+
+<section class="blk" id="b6">
+<h2>6 · Katabolizmayı Artıranlar ve Absorpsiyonu Azaltanlar</h2>
+<h3>Safra asidi bağlayan reçineler — Kolestiramin, kolestipol, kolesevelam</h3>
+<p>Mide-barsak kanalından <b>absorbe edilmeyen</b>, yüksek molekül ağırlıklı <b>sentetik anyon değiştirici reçinelerdir</b>; parçalanmadan feçesle atılırlar. Başlıca etkileri <b>LDL</b> üzerinedir.</p>
+<ol>
+<li>Barsakta safra asitleriyle <b>kompleks yaparak</b> onları bağlar; <b>enterohepatik dolanımı keser</b> ve feçeste itrahını artırırlar</li>
+<li>Safra asidi kaybının hızlanması, karaciğerde kolesterolün büyük bir kısmının <b>LDL yapılması yerine safra asidi sentezinde</b> kullanılmasına neden olur</li>
+<li>Ayrıca karaciğer hücrelerinde <b>LDL reseptörlerinin sayısını artırarak</b> hücreye LDL girişini (klerensini) artırırlar</li>
+</ol>
+<div class="warn"><b>Yan etkiler:</b> En sık görüleni <b>konstipasyondur</b>. <b>A, D ve K vitaminleri ile folik asidin</b> absorpsiyonunu azaltarak eksikliklerine neden olur.</div>
+<h3>Neomisin</h3>
+<ul>
+<li><b>Aminoglikozid</b> yapılı geniş spektrumlu bir antibiyotiktir</li>
+<li>Gastrointestinal kanaldan <b>çok az absorbe</b> edilir</li>
+<li>Ağızdan verildiğinde plazma kolesterol düzeyini düşürür</li>
+<li><b>Primer mekanizma:</b> barsakta safra asitleriyle <b>suda çözünmeyen kompleksler</b> oluşturması</li>
+<li>Plazma kolesterolünde <b>%20–30</b> oranında belirgin düşme yapabilir; <b>trigliserid düzeyini genellikle etkilemez</b></li>
+</ul>
+<h3>Ezetimib</h3>
+<ul>
+<li>Diyetle alınan ve safra içinde barsağa salgılanan kolesterolün <b>ince barsak epitel hücresinden geçişini inhibe ederek</b> absorpsiyonunu azaltır</li>
+<li>Karaciğer hücresine <b>substrat sunumunu azaltarak</b> LDL sentezini düşürür</li>
+<li>Statinlerle kolesterol düşürme bakımından <b>sinerjistik</b> etkileşme gösterir</li>
+<li><b>Emziren kadınlarda kontrendikedir</b></li>
+</ul>
+</section>
+
+<section class="blk" id="b7">
+<h2>7 · Yeni Nesil İlaçlar</h2>
+<h3>Lomitapid — MTTP inhibitörü</h3>
+<p><b>Mikrozomal trigliserid transfer protein (MTTP)</b> barsak ve karaciğerde bulunan, hücre içi lipid transfer edici bir enzimdir ve <b>Apo B içeren lipoproteinlerin</b> oluşumu ve salınımı için gereklidir.</p>
+<ul>
+<li>Lomitapid, MTTP inhibisyonu yaparak trigliserit ve fosfolipidlerin <b>şilomikron ve VLDL'ye aktarılmasına engel olur</b></li>
+<li>LDL öncülü <b>VLDL oluşamadığı</b> için LDL düzeyi azalır</li>
+<li>MTTP inhibisyonu ile sadece LDL değil, <b>Apo B içeren tüm aterojenik lipoproteinlerde</b> azalma olur (<b>lipoprotein-a dahil</b>)</li>
+<li><b>2012</b>'de FDA onayı: <b>ailevi hiperkolesterolemi</b> tedavisi</li>
+<li><b>En önemli yan etki:</b> kronik kullanımda karaciğerde <b>reversibl yağlanma</b> (26 haftalık tedavide %9 artış) — karaciğer yağlanması, Apo B'yi azaltan tüm yeni antihiperlipidemik ilaçların <b>beklenen</b> bir yan etkisidir</li>
+</ul>
+<h3>Mipomersen — Apo B-100 sentez inhibitörü</h3>
+<ul>
+<li>Apo B sentezinde görevli <b>haberci RNA'ya bağlanarak</b> onu çift sarmallı hale getirir; mRNA yapısal özelliğini kaybeder ve <b>ribozomal Apo-B sentezi engellenir</b></li>
+<li>Apo B düzeylerinin azalması <b>tüm Apo-B içeren lipoproteinlerin</b> azalmasına yol açar</li>
+<li><b>2013</b>'te FDA onayı: aterosklerozda maksimal tedavi için ve <b>diyete ek olarak</b> kullanım</li>
+<li><b>Yan etkiler:</b> enjeksiyon yerinde kızarıklık, karaciğer fonksiyon değerlerinde yükselme (3 kat kadar)</li>
+</ul>
+<p class="note">Hem lomitapid hem mipomersen; kolesterolü, LDL'yi ve VLDL'yi etkin biçimde düşürür.</p>
+</section>
+
+<section class="blk" id="b8">
+<h2>8 · Aritmi Nedir, Nasıl Gelişir?</h2>
+<p>Sağlıklı bir kalp dakikada yaklaşık <b>5 litre</b> kanı tüm vücuda pompalar. Normal şartlarda dakikada <b>60–100</b> kez atan kalp, fiziksel aktivite veya heyecan halinde atım sayısını <b>150'ye</b> kadar yükseltebilir. Kalbin bu düzenini kaybetmesine <b>aritmi</b> (ritim düzensizliği) denir.</p>
+<ul>
+<li>Her kalp atımı, kalbin sağ üst köşesindeki <b>sino-atriyal (SA) düğümden</b> çıkan uyarı dalgasıyla tetiklenir; bu dalga kalbi yaklaşık <b>1 saniyede</b> kaplar ve kalp aynı anda kasılır</li>
+<li><b>Taşikardi:</b> dakikada 100 atımdan fazla &nbsp;·&nbsp; <b>Bradikardi:</b> dakikada 60 atımdan az</li>
+<li>Aritmiler normal, hızlı veya yavaş kalp hızındayken kendi içinde bir düzeni olabileceği gibi <b>tamamen düzensiz</b> de olabilir</li>
+</ul>
+<h3>Tanı</h3>
+<div class="tw"><table><thead><tr><th>Yöntem</th><th>Özellik</th></tr></thead><tbody>
+<tr><td><b>Fizik muayene</b></td><td>Kalbi dinleyip nabzı kontrol ederek düzensiz kalp atışı tespit edilebilir</td></tr>
+<tr><td><b>EKG</b></td><td>Kalbin uyarı sistemi incelenir; ancak <b>her zaman ritim bozukluğu yakalanamayabilir</b></td></tr>
+<tr><td><b>Holter</b></td><td><b>24 saat</b> boyunca kalp ritmini ölçer; aritmi tespit etme ihtimali daha yüksektir, şikâyetlerle ilişkisi de değerlendirilebilir</td></tr>
+<tr><td><b>Uzun süreli kayıt</b></td><td>24 saat yetmezse uzun süreli holter, <b>event-loop recorder</b> veya transtelefonik EKG gibi olay kaydedici cihazlar</td></tr>
+</tbody></table></div>
+<h3>Aritminin sebepleri</h3>
+<ul>
+<li>Koroner arter hastalığı sonucu kalp kasının zarar görmesi</li>
+<li>Hipertansiyon</li>
+<li>Miyokard enfarktüsü sonucu oluşan kalp krizi</li>
+<li>Kalp kasının enflamasyonu (miyokardit, kardiyomiyopati)</li>
+<li>Kalp kapak hastalıkları</li>
+<li><b>Elektrolit denge bozuklukları</b></li>
+<li>Kalp ameliyatı sonrası iyileşme süreci</li>
+<li>Diğer: aksesuar ileti yolları (<b>Wolff-Parkinson-White</b>), <b>hipertiroidizm</b>, bazı ilaçlar, nikotin-alkol-kahve-uyuşturucu gibi maddeler, <b>karotis sinüs sendromu</b>, <b>hipoksi</b> ve doğumsal anomaliler</li>
+</ul>
+</section>
+
+<section class="blk" id="b9">
+<h2>9 · Aritmi Çeşitleri</h2>
+<div class="tw"><table><thead><tr><th>Tip</th><th>Alt grup</th><th>Örnek</th></tr></thead><tbody>
+<tr><td rowspan="2"><b>Taşiaritmiler</b></td><td><b>Dar QRS</b></td><td>Supraventriküler taşikardiler</td></tr>
+<tr><td><b>Geniş QRS</b></td><td>Ventriküler taşikardiler ve supraventriküler taşikardiler</td></tr>
+<tr><td><b>Bradiaritmiler</b></td><td>İleti sistemi sorunları</td><td>—</td></tr>
+</tbody></table></div>
+<h3>Bradiaritmi</h3>
+<p>İki mekanizma ile meydana gelir: <b>sinüs nodu aktivitesinin baskılanması</b> ya da <b>ileti sistemindeki bloklar</b>. Her iki durumda da <b>ikincil uyarı yapan hücreler</b> devreye girer ve kalp ritmini devam ettirir. Bu hücreler <b>His demetinin ayrılma noktasının üzerindedir</b> ve hızları genellikle kardiyak outputu sürdürmek için yeterlidir.</p>
+<h3>Taşiaritmi</h3>
+<p>Taşikardi, dakikada 100 atımdan yüksek hızda <b>en az 3 ardışık atımlı</b> ritim olarak tanımlanır. Üç kabul görmüş mekanizma vardır:</p>
+<ol>
+<li>Normal veya <b>ektopik odakta artmış otomasite</b></li>
+<li>Normal veya <b>aksesuar bir yolakta reentry</b></li>
+<li><b>Depolarizasyon sonrası tetiklenmiş ritimler</b></li>
+</ol>
+<p class="note">Taşiaritmisi olan hastalar tamamen asemptomatik olabilir ya da çarpıntı, göğüste sıkışma hissi, nefes darlığı, geçici senkop gibi belirtiler gösterebilir; <b>ani ölüm</b> de görülebilir.</p>
+</section>
+
+<section class="blk" id="b10">
+<h2>10 · Kalbin Elektriksel Fazları</h2>
+<p>Purkinje lifleri boyunca kalbin aksiyon potansiyeli beş fazdan oluşur:</p>
+<div class="tw"><table><thead><tr><th>Faz</th><th>Ad</th><th>İyon hareketi</th></tr></thead><tbody>
+<tr><td><b>Faz 0</b></td><td>Hızlı yükselme fazı</td><td><b>Na⁺ kanalları açılır</b>, hücre içine hızlı Na⁺ akımı olur</td></tr>
+<tr><td><b>Faz 1</b></td><td>Parsiyel repolarizasyon</td><td>Na⁺ kanalları <b>inaktive</b> olur, K⁺ kanalları açılır; hücre dışında kısa süreli K⁺ artışı</td></tr>
+<tr><td><b>Faz 2</b></td><td>Plato fazı</td><td>Voltaja duyarlı <b>Ca²⁺ kanalları açılır</b>, hücre içine Ca²⁺ akımı başlar</td></tr>
+<tr><td><b>Faz 3</b></td><td>Repolarizasyon</td><td>Ca²⁺ kanalları kapanır, K⁺ kanalları açılır; hücre dışına K⁺ akışı ile repolarizasyon. Hücre içinde K⁺ azalır, Na⁺ artar</td></tr>
+<tr><td><b>Faz 4</b></td><td>İleri akım fazı</td><td>Na⁺'ya geçirgenlik giderek artar; dengesizlik <b>Na⁺/K⁺-ATPaz</b> ile dengelenir ve hücre bir sonraki aksiyon potansiyelinin <b>eşik voltajına</b> çıkar</td></tr>
+</tbody></table></div>
+<div class="key">Kalbin bu aksiyon potansiyeli fazlarından <b>herhangi birinde</b> oluşan bir bozukluk, kalbin ritminin bozulmasına neden olur.</div>
+<p class="note">Sınıf I antiaritmikler (Ia, Ib, Ic) esas olarak <b>Faz 0</b>'daki Na⁺ akımı üzerinde, Sınıf III antiaritmikler ise <b>Faz 3</b>'teki K⁺ akımı üzerinde etkilidir.</p>
+</section>
+
+<section class="blk" id="b11">
+<h2>11 · Antiaritmik İlaçların Sınıflandırılması (Vaughan-Williams)</h2>
+<div class="tw"><table><thead><tr><th>Sınıf</th><th>Mekanizma</th><th>Örnekler</th></tr></thead><tbody>
+<tr><td><b>I-A</b></td><td>Orta derecede Na⁺ kanal blokajı <b>ve birçok K⁺ kanal blokajı</b></td><td>Kinidin, prokainamid, dizopiramid</td></tr>
+<tr><td><b>I-B</b></td><td><b>Hafif veya orta</b> derecede Na⁺ kanal blokajı</td><td>Lidokain, meksiletin, tokainid</td></tr>
+<tr><td><b>I-C</b></td><td><b>Belirgin derecede</b> Na⁺ kanal blokajı</td><td>Flekainid, enkainid, propafenon</td></tr>
+<tr><td><b>II</b></td><td>β-adrenerjik reseptör blokörleri</td><td>Propranolol, asebutolol, metoprolol, bisoprolol, atenolol</td></tr>
+<tr><td><b>III</b></td><td><b>Belirgin derecede K⁺ kanal blokajı</b></td><td>Amiodaron, sotalol, bretilyum</td></tr>
+<tr><td><b>IV</b></td><td>Kalsiyum kanal blokörleri</td><td>Verapamil, diltiazem, bepridil</td></tr>
+</tbody></table></div>
+
+<h3>Sınıf I-A — Kinidin, prokainamid, dizopiramid</h3>
+<div class="warn"><b>Toksik etkilerinden dolayı kullanılmamaktadır</b>; bradikardi yapma olasılıkları yüksektir.</div>
+<div class="tw"><table><thead><tr><th>İlaç</th><th>Özellik</th></tr></thead><tbody>
+<tr><td><b>Kinidin</b></td><td>Üretilmiyor</td></tr>
+<tr><td><b>Prokainamid</b></td><td><b>Negatif inotrop</b> ilaç; ventriküler aritmi için uygun, <b>KKY yapabilir</b></td></tr>
+<tr><td><b>Dizopiramid</b></td><td><b>Antikolinerjik etki</b> nedeniyle ağızda kuruluk, idrar retansiyonu, bulanık görme ve konstipasyon yapabilir (Norpace kapsül 100 mg / üretilmiyor)</td></tr>
+</tbody></table></div>
+
+<h3>Sınıf I-B — Lidokain, meksiletin, tokainid</h3>
+<ul>
+<li><b>Lidokain:</b> Faz 3 repolarizasyonunu <b>kısaltır</b> ve aksiyon potansiyelinin süresini uzatır. Karaciğerde ilk geçiş eliminasyonu nedeniyle <b>oral kullanılmaz, i.v. kullanılır</b>; antiaritmik olarak tercih edilmez. Karaciğerde dealkillendiğinden <b>KC yetmezliğinde dikkat!</b><br>
+<b>Yan etkiler:</b> baş dönmesi, peltek konuşma, ajitasyon, parestezi, bilinç bulanıklığı ve kardiyak aritmi</li>
+<li><b>Meksiletin:</b> <b>Oral</b> kullanılabilir; <b>MI ile ilişkili aritmilerde</b> tercih edilir</li>
+<li><b>Tokainid:</b> Şiddetli ölümcül yan etkileri olduğu için <b>kullanılmıyor</b></li>
+</ul>
+
+<h3>Sınıf I-C — Propafenon, flekainid, enkainid</h3>
+<p>Tüm kalp dokularında iletiyi yavaşlatırlar; <b>geniş spektrumludurlar</b>.</p>
+<ul>
+<li><b>Propafenon:</b> <b>Zayıf beta blokör</b> etkisi vardır; ventriküler ve supraventriküler taşikardi ile <b>Wolff-Parkinson-White sendromunda</b> tercih edilir (Rhytmonorm)</li>
+<li><b>Flekainid:</b> Sadece <b>tedaviye dirençli ventriküler aritmilerde</b> (Tambocor / yurtdışı ilaç)</li>
+<li><b>Enkainid:</b> Kullanılmıyor</li>
+</ul>
+</section>
+
+<section class="blk" id="b12">
+<h2>12 · Sınıf II, III ve IV Antiaritmikler</h2>
+<h3>Sınıf II — β-adrenerjik reseptör blokörleri</h3>
+<div class="key"><b>Etki mekanizması:</b> cAMP'yi ve Ca²⁺ iyon miktarını azaltarak <b>SA ve AV nod aktivitesini düşürür</b>. <b>PR intervalini artırır</b> — çünkü AV nod daha duyarlıdır. Böylece <b>Faz 4'ün eğimini azaltır</b>.</div>
+<div class="tw"><table><thead><tr><th>İlaç</th><th>Özellikler</th></tr></thead><tbody>
+<tr><td><b>Propranolol</b></td><td><b>Antiaritmik olarak en sık kullanılan ilaçtır.</b> Ağızdan 6 saatte bir 10–80 mg. <b>Supraventriküler taşikardide</b>, <b>uzun QT sendromunda</b>, heyecan-stres aritmisinde ve <b>kalp glikozidi zehirlenmesine bağlı aritmide</b> etkilidir. <b>Akut MI aritmilerinde tercih edilmez.</b></td></tr>
+<tr><td><b>Atenolol</b></td><td><b>KKY, bradikardi ve astımda kontrendike</b></td></tr>
+<tr><td><b>Bisoprolol</b></td><td><b>β₁ selektif</b>; akut kalp yetmezliğinde kontrendike. Biyoyararlanım: böbrek ve böbrek dışı atılım eşit ölçüde. Pik plazma düzeyi 2–4 saat, ilacın %30'u</td></tr>
+<tr><td><b>Metoprolol</b></td><td><b>β₁ selektif</b>, bronkospazm riskini azaltır. Ağır böbrek ve orta karaciğer yetmezliğinde dikkatli kullanım. Karaciğerde ilk geçiş eliminasyonu: <b>%50'si sistemik dolaşıma girer</b>; hipotansif etki <b>1 saatte</b> başlar</td></tr>
+</tbody></table></div>
+
+<h3>Sınıf III — Potasyum kanal blokörleri</h3>
+<div class="tw"><table><thead><tr><th>İlaç</th><th>Özellikler</th></tr></thead><tbody>
+<tr><td><b>Amiodaron</b></td><td><b>İyot içerir</b>; bütün sınıflara ait <b>karışık etkiler</b> gösterir. <b>Wolff-Parkinson-White sendromuna bağlı taşikardilerde</b> kullanılır. <b>Vazodilatör etkisi güçlüdür.</b> Doğrudan miyokarda etki eder, <b>aksiyon potansiyeli süresini uzatır</b>. <b>TSH'yi yükseltebilir</b>, fakat 3 ay sonra normale döner. Yan etkileri fazladır; <b>tedaviye dirençli aritmilerde</b> düşünülür (Cordarone)</td></tr>
+<tr><td><b>Sotalol</b></td><td><b>Güçlü beta blokör</b> etkiye de sahiptir; iskemik miyokartta <b>fibrilasyonu önleyici</b> etki. QT süresini uzattığı için <b>torsade de pointes</b> yan etkisi; lipid profilinde olumsuz etki ve seksüel disfonksiyon yapabilir (Darob)</td></tr>
+<tr><td><b>Bretilyum</b></td><td>Kullanılmıyor</td></tr>
+</tbody></table></div>
+
+<h3>Sınıf IV — Kalsiyum kanal blokörleri</h3>
+<p><b>Depolarize kanallara bağlanırlar</b>, hücre dışı Ca²⁺'nin içeri girmesini engellerler, <b>repolarizasyonu önler ve geciktirirler</b>. Kalp üzerindeki etkileri damar düz kaslarına oranla daha güçlüdür (<b>verapamil &gt; diltiazem</b>).</p>
+<ul>
+<li>Kalp kasına yetersiz oksijen gitmesi durumlarında <b>koroner kan akımını hızlandırmak için (diltiazem)</b> kullanılırlar</li>
+<li><b>Supraventriküler taşikardi</b>, hızlı atriyoventriküler iletili <b>atriyal fibrilasyon</b> ve <b>flutter</b> tablolarında etkilidirler</li>
+</ul>
+<div class="tw"><table><thead><tr><th>İlaç</th><th>Özellikler</th></tr></thead><tbody>
+<tr><td><b>Verapamil</b></td><td>Günlük doz uzun dönemde <b>480 mg'ı aşmamalıdır</b>. İ.v. formu taşikardide kullanılır: <b>5–10 mg i.v.</b>, tercihen aynı anda EKG ile. <b>AV sinüs bloğu</b> yaptıkları için oral kullanım tercih edilmiyor (İsoptin; Tarka = verapamil + trandolapril)</td></tr>
+<tr><td><b>Diltiazem</b></td><td>İnsülin ve lipid profilinde olumsuz etki <b>yok</b>; daha çok <b>antihipertansif ve antianjinal</b> etkilidir. <b>Kardiyak ve karaciğer fonksiyonları bozuk hastalarda kontrendike.</b> Nadiren <b>jinjival hiperplazi</b> yapabilir</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="blk" id="b13">
+<h2>13 · Diğer Antiaritmikler, Bradikardi ve İlk Yardım</h2>
+<h3>Çeşitli (miscellaneous) antiaritmikler</h3>
+<div class="tw"><table><thead><tr><th>İlaç</th><th>Mekanizma</th><th>Endikasyon / not</th></tr></thead><tbody>
+<tr><td><b>Adenozin</b></td><td><b>K⁺ efluksunu artırır</b> ve <b>Ca²⁺ girişini inhibe eder</b> → hücreyi hiperpolarize eder (A1 reseptörü, L-tipi Ca²⁺ kanalları)</td><td><b>Paroksismal supraventriküler taşikardi</b> ve Wolff-Parkinson-White sendromu.<br><b>Yan etkiler:</b> flushing, hipotansiyon, bronkokonstriksiyon, dispne, göğüs ağrısı</td></tr>
+<tr><td><b>Digoksin</b></td><td><b>Parasempatik aktiviteyi artırır</b>; kalp hızını ve ileti hızını azaltır</td><td><b>Dar terapötik pencere</b>; aşırı dozda aritmi — <b>AV bloklu atriyal taşikardi</b></td></tr>
+<tr><td><b>Magnezyum</b> (MgSO₄, MgCl₂)</td><td>—</td><td><b>Torsades de pointes</b> (QRS komplekslerinin izoelektrik hat etrafında dönmesi) ve <b>digoksine bağlı aritmilerin</b> geri çevrilmesi</td></tr>
+</tbody></table></div>
+<h3>Bradikardi — Atropin</h3>
+<p>Sinoatriyal düğüm ve AV düğüm üzerinden <b>vagal tonusu kaldırır</b>. <b>Kalp durmasında</b> ve <b>dijital zehirlenmelerindeki ağır bradikardide</b> kullanılır. <b>İ.v. veya s.c. 0,6 mg</b> enjekte edilir.</p>
+<h3>İlk yardım — doğru akımla elektriksel konversiyon</h3>
+<p>Acil tedavide <b>defibrilatör</b> kullanıldığında, endotrakeal entübasyon ve mekanik ventilasyon eşliğinde:</p>
+<ol>
+<li>Sırayla <b>3 kez şok: 200 J, 200 J, 300 J</b></li>
+<li>Sonra <b>1 mg adrenalin i.v.</b></li>
+<li><b>360 J</b>'lük şoklar uygulanır</li>
+<li><b>100 mg lidokain i.v.</b></li>
+<li><b>360 J</b>'lük şoklar tekrarlanır</li>
+</ol>
+<h3>Aritmi tipine göre ilaç tercihi</h3>
+<div class="tw"><table><thead><tr><th>Aritmi</th><th>İlk ilaç / yöntem</th><th>İkinci ilaç</th></tr></thead><tbody>
+<tr><td>Atriyum fibrilasyonu ve atriyum flutteri</td><td>Elektriksel konversiyon</td><td>Digoksin (ventrikül atış hızını azaltır)</td></tr>
+<tr><td>Supraventriküler taşikardi</td><td>Verapamil (i.v.), adenozin (i.v.), vagotonik manevralar</td><td>Digoksin, propranolol, sotalol, kinidin, dizopiramid</td></tr>
+<tr><td>Ventriküler ektopik atışlar</td><td>Lidokain</td><td>Prokainamid</td></tr>
+<tr><td>Ventriküler taşikardi</td><td>Elektriksel konversiyon</td><td>Lidokain, prokainamid, amiodaron, sotalol, bretilyum, propafenon, magnezyum sülfat</td></tr>
+<tr><td>Ventriküler fibrilasyon</td><td>Elektriksel konversiyon (defibrilasyon)</td><td>Lidokain + kardiyoversiyon, prokainamid, amiodaron, sotalol, bretilyum</td></tr>
+<tr><td>Dijital zehirlenmesindeki taşiaritmiler</td><td>Lidokain (dijital kesilir)</td><td>Prokainamid, propranolol, fenitoin, potasyum klorür</td></tr>
+<tr><td>İkinci ve üçüncü derecede AV bloklar</td><td>Atropin</td><td>İzoproterenol, orsiprenalin, hidroksiamfetamin</td></tr>
+</tbody></table></div>
+</section>
+</div>
+  <div class="pane" id="pane-test">
+    <div class="controls">
+      <button class="btn" id="reset">&#8635; Sıfırla</button>
+      <span class="pill ok" id="sOk">Doğru: 0</span>
+      <span class="pill bad" id="sBad">Yanlış: 0</span>
+      <span class="pill" id="sLeft">Kalan: 36</span>
+    </div>
+    <div class="result" id="result">
+      <h3>Test tamamlandı</h3>
+      <div class="score" id="score"></div>
+      <p id="pct"></p>
+    </div>
+    <div id="qs"></div>
+  </div>
+</div>
+<footer>Hipolipidemik ve Antiaritmik İlaçlar &middot; Dr. Öğr. Üyesi Çağlar Macit</footer>
+<script>
+var DATA=[{"q": "LDL'nin damar intimasında tutulmasında rol oynayan etkileşim hangisidir?", "o": ["Kollajen ile GPIb reseptörü arasındaki bağ", "Glikozaminoglikanların LDL'nin protein kısmı olan Apo B-100'e olan ilgisi", "Fibrinojenin GPIIb/IIIa reseptörüne bağlanması", "HDL'nin çöpçü reseptörlere bağlanması", "Apo A-1'in endotel hücrelerine bağlanması"], "a": 1, "e": "LDL'nin intimada tutulmasında, buranın harç maddesi olan glikozaminoglikanların LDL'nin protein kısmı olan Apo B-100'e olan ilgisi önemli rol oynar."}, {"q": "Köpük hücrelerinin oluşumu nasıl gerçekleşir?", "o": ["Normal LDL'nin ApoB/E reseptörleriyle alınması sonucu", "Oksidasyonla yapısı değişen LDL'nin makrofaj ve düz kas hücrelerindeki çöpçü reseptörlerle alınması ve aşırı kolesterol birikmesi sonucu", "HDL'nin endotel hücrelerinde birikmesi sonucu", "Trombositlerin subendotelyal yapılara yapışması sonucu", "Trigliseridlerin LPL ile hidrolizi sonucu"], "a": 1, "e": "Endotel altı bölgede oksidasyonla yapısı değişen LDL, normal ApoB/E reseptörleri yerine çöpçü reseptörlerce alınır; makrofaj ve düz kas hücrelerinde aşırı kolesterol birikir ve köpük hücreler oluşur. Bu, aterosklerozun ilk lezyonu olan yağlı çizgi oluşumunun kaynağıdır."}, {"q": "Lipoprotein bozukluklarının değerlendirilmesi için hangisi doğrudur?", "o": ["2 saat açlıktan sonra ölçülür ve kalp hastalığı riski HDL ile doğru orantılıdır", "10 saat açlıktan sonra ölçülür; kalp hastalığı riski HDL seviyeleri ile ters ilişkilidir", "Açlık gerekmez; risk yalnızca total kolesterol ile belirlenir", "24 saat açlıktan sonra ölçülür ve trigliserid 200 mg/dL altında olmalıdır", "10 saat açlıktan sonra ölçülür; kalp hastalığı riski LDL ile ters ilişkilidir"], "a": 1, "e": "Lipoprotein bozuklukları 10 saat açlıktan sonra serumda lipitler ölçülerek saptanır. Aterojenik lipoproteinlerin konsantrasyonu ile kalp hastalığı riski artarken, risk HDL seviyeleri ile ters ilişkilidir."}, {"q": "HMG-KoA redüktaz enziminin kolesterol biyosentezindeki rolü nedir?", "o": ["Hız-kısıtlayan basamak olarak HMG-KoA'nın mevalonata dönüşmesini katalize eder", "Mevalonatın HMG-KoA'ya dönüşümünü katalize eder", "Kolesterolün safra asidine dönüşümünü sağlar", "Apo B-100 sentezini katalize eder", "Trigliseridlerin hidrolizini sağlar"], "a": 0, "e": "HMG-KoA (3-hidroksi-3-metilglutaril-koenzim A) redüktaz, insanda hepatik ve ekstrahepatik kolesterol biyosentezinde hız-kısıtlayan basamağı oluşturan, HMG-KoA'nın mevalonata dönüşmesi olayını katalize eden enzimdir."}, {"q": "Statinlerin kolesterolemiyi düşürme mekanizmasındaki doğru sıralama hangisidir?", "o": ["KC hücresinde kolesterol artar → LDL reseptör sayısı azalır → LDL girişi azalır", "Barsakta kolesterol absorpsiyonu azalır → safra asidi sentezi artar → LDL azalır", "LPL aktivitesi artar → TG hidrolizi artar → LDL azalır", "KC hücresinde kolesterol ve lipoprotein azalır → hücre yüzeyindeki LDL reseptör sıklığı artar → LDL'nin hücrelere girişi ve yıkımı artar → kolesterolemi azalır", "Apo B mRNA'sı bloke edilir → VLDL azalır → LDL azalır"], "a": 3, "e": "Statinler HMG-KoA redüktazı kompetitif inhibe eder; karaciğer hücrelerinde kolesterol ve lipoprotein azalır, bu hücrelerin yüzeyindeki LDL reseptör sıklığı artar, aterojenik LDL'nin hücrelere girişi ve yıkımı artar ve sonuçta kolesterolemi azalır. Ayrıca antiaterojenik HDL düzeyinde artma yaparlar."}, {"q": "Statinlerin seyrek görülen ancak ciddi sayılan yan etkileri hangileridir?", "o": ["Bulantı, kusma ve diyare", "Miyozit benzeri sendrom (miyopati) ve hepatotoksisite", "Yüz ve boyunda kızarma ile kaşıntı", "Konstipasyon ve yağda çözünen vitamin eksikliği", "Hiperürisemi ve hiperglisemi"], "a": 1, "e": "Statinlerin en sık görülen yan etkileri bulantı, kusma, diyare gibi GİS bozukluklarıdır; seyrek görülen ancak ciddi sayılan yan etkileri ise miyozit benzeri sendrom (miyopati) ve hepatotoksisitedir."}, {"q": "Statin başlanan bir hastada karaciğer fonksiyon testleri ne zaman yapılmalı ve ilaç ne zaman kesilmelidir?", "o": ["Yalnızca tedavi başında; transaminaz üst sınırın 1,5 katını geçerse kesilir", "Yalnızca yılda bir kez; transaminaz yükselmesi önemsenmez", "Her ay; transaminaz üst sınırın 2 katını geçerse kesilir", "Tedaviye başlarken, 1-3 ay içinde ve sonraki bir yıl boyunca altı ayda bir; serum transaminazı üst sınırın 3 katını geçer ve devam ederse ilaç kesilir", "Testler gerekmez, yalnızca kas ağrısı takip edilir"], "a": 3, "e": "Statin verilen hastalarda karaciğer fonksiyon testleri tedaviye başlarken, başladıktan sonra 1-3 ay içinde ve daha sonraki bir yıl boyunca altı ayda bir yapılmalıdır. Serum transaminaz düzeyi referans aralığın üst sınırının 3 katını geçer ve devam ederse ilaç kesilmelidir."}, {"q": "Atorvastatin ile ilgili aşağıdakilerden hangisi <b>yanlıştır</b>?", "o": ["En uzun etki süreli statindir", "Hipolipidemik etkinin yaklaşık %70'inden metabolitleri sorumludur", "Kanda proteinlere %98 oranında bağlanır", "CYP3A4 tarafından metabolize edilmediği için etkileşim potansiyeli düşüktür", "Mutlak biyoyararlanımı %15'tir"], "a": 3, "e": "CYP3A4 tarafından metabolize edilmediği için etkileşim potansiyeli düşük olan pravastatindir. Atorvastatin diğer statinler gibi esas olarak CYP3A4 ile metabolize edilir; bu enzimi inhibe eden ilaçlarla plazma düzeyi ve toksisitesi artar."}, {"q": "Atorvastatin kullanan bir hastada aşağıdaki ilaçlardan hangisi plazma düzeyini ve toksisitesini artırır?", "o": ["Kolestiramin", "Neomisin", "Klaritromisin", "Ezetimib", "Gemfibrozil"], "a": 2, "e": "Atorvastatin karaciğerde CYP3A4 ile metabolize edilir; ketokonazol, eritromisin, klaritromisin, verapamil, nifedipin ve diltiazem gibi bu enzimi inhibe eden ilaçlarla birlikte alındığında plazma düzeyi ve toksisitesi artar."}, {"q": "Gemfibrozilin plazma trigliserid düzeyini düşürme mekanizması nedir?", "o": ["HMG-KoA redüktazı inhibe etmesi", "Lipoprotein lipaz (LPL) aktivitesini artırarak TG hidrolizine yol açması", "Barsakta safra asitlerini bağlaması", "Apo B mRNA'sına bağlanması", "Kolesterol absorpsiyonunu inhibe etmesi"], "a": 1, "e": "Fibratlar (gemfibrozil) LPL aktivitesini artırarak TG hidrolizine yol açar ve plazma TG düzeyini düşürür. Ayrıca karaciğerde kolesterol sentezini azaltır, safraya kolesterol salgılanmasını ve HDL düzeyini artırırlar."}, {"q": "Niasinin (nikotinik asit) etkileri için aşağıdakilerden hangisi doğrudur?", "o": ["Karaciğerde apo B ve VLDL sentezini azaltır, HDL yıkımını azaltır; geniş spektrumlu bir antilipidemiktir", "Yalnızca LDL üzerine etkilidir, HDL'yi değiştirmez", "VLDL sentezini artırarak TG'yi yükseltir", "Yalnızca düşük dozda hipolipidemik etkilidir", "Safra asitlerinin enterohepatik dolanımını keser"], "a": 0, "e": "Niasin karaciğerde apo B ve VLDL sentezini azaltır; bunun sonucu plazmada IDL ve LDL düzeyleri düşer. VLDL sentezinin azalmasıyla plazma TG azalır ve HDL yıkımı da azalır. Geniş spektrumlu bir antilipidemik ilaçtır."}, {"q": "Niasin aşağıdaki hastalardan hangisinde <b>kontrendikedir</b>?", "o": ["Hipertansiyonu olanlar", "Hipotiroidili hastalar", "Astımlı hastalar", "Diyabetli hastalar", "Böbrek taşı olanlar"], "a": 3, "e": "Niasin karaciğer hastalığı olanlarda ve diyabetli hastalarda kontrendikedir (hiperglisemi ve glukozüri yapabilir). Hiperürisemi sık görülen bir yan etkidir; vazodilatör etkisi nedeniyle bazı antihipertansiflerin yaptığı ortostatik hipotansiyonu artırabilir."}, {"q": "Safra asidi bağlayan reçinelerin (kolestiramin, kolestipol, kolesevelam) etki mekanizması için hangisi <b>yanlıştır</b>?", "o": ["Barsakta safra asitleriyle kompleks yaparak enterohepatik dolanımı keserler", "Safra asidi kaybının hızlanması, kolesterolün safra asidi sentezinde kullanılmasına neden olur", "Karaciğer hücrelerinde LDL reseptörlerinin sayısını artırırlar", "Başlıca etkileri LDL üzerinedir", "Mide-barsak kanalından absorbe edilerek sistemik etki gösterirler"], "a": 4, "e": "Safra asidi bağlayan reçineler mide-barsak kanalından absorbe edilmeyen yüksek molekül ağırlıklı sentetik anyon değiştirici reçinelerdir ve parçalanmadan feçes içinde atılırlar; sistemik etki göstermezler."}, {"q": "Safra asidi bağlayan reçinelerin en sık görülen yan etkisi ve absorpsiyonunu azalttıkları maddeler hangileridir?", "o": ["Diyare; B12 vitamini ve demir", "Bulantı; kalsiyum ve magnezyum", "Hiperürisemi; C vitamini ve çinko", "Miyopati; E vitamini ve selenyum", "Konstipasyon; A, D ve K vitaminleri ile folik asit"], "a": 4, "e": "Safra asidi bağlayan reçinelerin en sık görülen yan etkisi konstipasyondur; A, D ve K vitaminleri ile folik asidin absorpsiyonunu azaltarak eksikliğine neden olurlar."}, {"q": "Neomisinin plazma kolesterolünü düşürmedeki primer etki mekanizması nedir?", "o": ["Barsak florasını değiştirerek kolesterol sentezini azaltması", "HMG-KoA redüktazı inhibe etmesi", "Barsakta safra asitleriyle suda çözünmeyen kompleksler oluşturması", "LDL reseptör sentezini doğrudan artırması", "Lipoprotein lipazı aktive etmesi"], "a": 2, "e": "Neomisin aminoglikozid yapılı geniş spektrumlu bir antibiyotiktir; primer etki mekanizması barsakta safra asitleriyle suda çözünmeyen kompleksler oluşturmasıdır. Plazma kolesterolünde %20-30 oranında düşme yapabilir, trigliserid düzeyini genellikle etkilemez."}, {"q": "Ezetimib ile ilgili aşağıdakilerden hangisi doğrudur?", "o": ["Safra asitlerini bağlayarak etki gösterir ve konstipasyon yapar", "Kolesterolün ince barsak epitel hücresinden geçişini inhibe eder ve statinlerle sinerjistik etkileşir; emziren kadınlarda kontrendikedir", "HMG-KoA redüktazı kompetitif inhibe eder", "Apo B-100 sentezini mRNA düzeyinde bloke eder", "MTTP enzimini inhibe ederek VLDL oluşumunu engeller"], "a": 1, "e": "Ezetimib, diyetle alınan ve safra içinde barsağa salgılanan kolesterolün ince barsak epitel hücresinden geçişini inhibe ederek absorpsiyonunu azaltır; böylece karaciğere substrat sunumunu azaltarak LDL sentezini düşürür. Statinlerle sinerjistik etkileşir ve emziren kadınlarda kontrendikedir."}, {"q": "Lomitapidin etki mekanizması ve en önemli yan etkisi nedir?", "o": ["Apo B mRNA'sına bağlanır; enjeksiyon yerinde kızarıklık", "Kolesterol absorpsiyonunu azaltır; konstipasyon", "LPL'yi aktive eder; miyopati", "Safra asidi sentezini artırır; hiperürisemi", "MTTP'yi inhibe ederek TG ve fosfolipidlerin şilomikron ve VLDL'ye aktarılmasını engeller; karaciğerde reversibl yağlanma"], "a": 4, "e": "Lomitapid, mikrozomal trigliserid transfer protein (MTTP) inhibisyonu yaparak trigliserit ile fosfolipidlerin şilomikron ve VLDL'ye aktarılmasına engel olur; LDL öncülü VLDL oluşamadığı için LDL düzeyi azalır. En önemli yan etkisi kronik kullanımda karaciğerde reversibl yağlanmadır."}, {"q": "Mipomersenin etki mekanizması aşağıdakilerden hangisidir?", "o": ["MTTP enzimini kompetitif olarak inhibe etmek", "LDL reseptörlerine karşı monoklonal antikor etkisi göstermek", "PCSK9 enzimini bloke etmek", "Safra asitlerini bağlayarak enterohepatik dolanımı kesmek", "Apo B sentezinde görevli haberci RNA'ya bağlanarak onu çift sarmallı hale getirmek ve ribozomal Apo-B sentezini engellemek"], "a": 4, "e": "Mipomersen, Apo B sentezinde görevli haberci RNA'ya bağlanarak onu çift sarmallı hale getirir; mRNA yapısal özelliğini kaybeder ve ribozomal Apo-B sentezi engellenir. Apo B azalması tüm Apo-B içeren lipoproteinlerin de azalmasına yol açar."}, {"q": "Bradiaritmiler hangi iki mekanizma ile meydana gelir?", "o": ["Sinüs nodu aktivitesinin baskılanması ya da ileti sistemindeki bloklar", "Artmış otomasite ve reentry", "Aksesuar yolak ve tetiklenmiş ritimler", "Elektrolit bozukluğu ve hipoksi", "Vagal tonus kaybı ve katekolamin fazlalığı"], "a": 0, "e": "Bradiaritmiler sinüs nodu aktivitesinin baskılanması ya da ileti sistemindeki bloklar ile meydana gelir. Her iki durumda da His demetinin ayrılma noktasının üzerindeki ikincil uyarı yapan hücreler devreye girer ve kalp ritmini devam ettirir."}, {"q": "Kalbin aksiyon potansiyelinde Faz 0'da ne olur?", "o": ["Na+ kanalları açılır ve hücre içine hızlı Na+ akımı olur", "Ca++ kanalları açılır ve plato oluşur", "K+ kanalları açılır ve repolarizasyon başlar", "Na+ kanalları inaktive olur", "Na+/K+-ATPaz dengeyi sağlar"], "a": 0, "e": "Faz 0 hızlı yükselme fazıdır: Na+ kanalları açılır ve hücre içine hızlı Na+ akımı olur. Faz 1 parsiyel repolarizasyon, Faz 2 plato (Ca++ girişi), Faz 3 repolarizasyon (K+ çıkışı), Faz 4 ise ileri akım fazıdır."}, {"q": "Vaughan-Williams sınıflamasına göre Sınıf I-A antiaritmikler hangi özelliği taşır ve örnekleri nelerdir?", "o": ["Belirgin Na+ kanal blokajı; flekainid, enkainid, propafenon", "Hafif veya orta derecede Na+ kanal blokajı; lidokain, meksiletin, tokainid", "Belirgin K+ kanal blokajı; amiodaron, sotalol, bretilyum", "Orta derecede Na+ kanal blokajı ve birçok K+ kanal blokajı; kinidin, prokainamid, dizopiramid", "Kalsiyum kanal blokajı; verapamil, diltiazem, bepridil"], "a": 3, "e": "Sınıf I-A orta derecede sodyum kanal blokajı ve birçok potasyum kanal blokajı yapar; örnekleri kinidin, prokainamid ve dizopiramiddir. Bu grup toksik etkilerinden dolayı günümüzde kullanılmamaktadır ve bradikardi yapma olasılığı yüksektir."}, {"q": "Lidokain ile ilgili aşağıdakilerden hangisi doğrudur?", "o": ["Karaciğerde ilk geçiş eliminasyonu nedeniyle oral kullanılmaz, i.v. kullanılır; karaciğer yetmezliğinde dikkat edilmelidir", "Oral kullanılır ve antiaritmik olarak ilk tercihtir", "Böbrekten değişmeden atıldığı için böbrek yetmezliğinde kontrendikedir", "Faz 0 depolarizasyonunu uzatır", "Potasyum kanal blokörüdür"], "a": 0, "e": "Lidokain karaciğerde ilk geçiş eliminasyonu yüzünden oral kullanılmaz, i.v. kullanılır ve antiaritmik olarak tercih edilmez. Karaciğerde dealkillendiğinden KC yetmezliğinde dikkat edilmelidir. Yan etkileri baş dönmesi, peltek konuşma, ajitasyon, parestezi, bilinç bulanıklığı ve kardiyak aritmidir."}, {"q": "Propafenon ile ilgili hangisi doğrudur?", "o": ["Potasyum kanal blokörüdür ve iyot içerir", "Sadece tedaviye dirençli ventriküler aritmilerde kullanılır", "Zayıf beta blokör etkisi vardır; ventriküler, supraventriküler taşikardi ve Wolff-Parkinson-White sendromunda tercih edilir", "Antikolinerjik etkisiyle idrar retansiyonu yapar", "Yalnızca intravenöz kullanılır ve karaciğerde dealkillenir"], "a": 2, "e": "Propafenon Sınıf I-C'dir; tüm kalp dokularında iletiyi yavaşlatır, geniş spektrumludur, zayıf beta blokör etkisi vardır ve ventriküler-supraventriküler taşikardi ile Wolff-Parkinson-White sendromunda tercih edilir. Sadece tedaviye dirençli ventriküler aritmilerde kullanılan ise flekainiddir."}, {"q": "Sınıf II antiaritmiklerin (beta blokörler) etki mekanizması için hangisi doğrudur?", "o": ["Na+ kanallarını belirgin derecede bloke ederek Faz 0'ı yavaşlatır", "K+ kanallarını bloke ederek aksiyon potansiyeli süresini uzatır", "cAMP'yi ve Ca++ iyon miktarını azaltarak SA ve AV nod aktivitesini düşürür, PR intervalini artırır ve Faz 4'ün eğimini azaltır", "Depolarize Ca++ kanallarına bağlanarak repolarizasyonu geciktirir", "Vagal tonusu kaldırarak kalp hızını artırır"], "a": 2, "e": "Sınıf II antiaritmikler cAMP'yi ve Ca++ iyon miktarını azaltarak SA ve AV nod aktivitesini düşürür; AV nod daha duyarlı olduğu için PR intervalini artırır ve böylece Faz 4'ün eğimini azaltır."}, {"q": "Antiaritmik olarak en sık kullanılan beta blokör ve kullanım alanları için hangisi doğrudur?", "o": ["Propranolol; supraventriküler taşikardi, uzun QT sendromu, heyecan-stres aritmisi ve kalp glikozidi zehirlenmesine bağlı aritmide etkilidir, akut MI aritmilerinde tercih edilmez", "Atenolol; akut MI aritmilerinde ilk tercihtir", "Bisoprolol; yalnızca akut kalp yetmezliğinde kullanılır", "Metoprolol; astımlılarda ilk tercihtir", "Sotalol; yalnızca bradikardide kullanılır"], "a": 0, "e": "Propranolol antiaritmik olarak en sık kullanılan ilaçtır; ağızdan 6 saatte bir 10-80 mg alınabilir. Supraventriküler taşikardide, uzun QT sendromunda, heyecan-stres aritmisinde ve kalp glikozidi zehirlenmesi ile oluşmuş aritmide etkilidir; akut MI aritmilerinde ise tercih edilmez."}, {"q": "Amiodaron ile ilgili aşağıdakilerden hangisi <b>yanlıştır</b>?", "o": ["İyot içerir ve bütün sınıflara ait karışık etkiler gösterir", "Wolff-Parkinson-White sendromuna bağlı taşikardilerde kullanılır", "Doğrudan miyokarda etki eder ve aksiyon potansiyeli süresini uzatır", "TSH'yi yükseltebilir fakat 3 ay sonra normale döner", "Vazokonstriktör etkisi güçlüdür ve yan etkisi azdır"], "a": 4, "e": "Amiodaronun vazodilatör etkisi güçlüdür ve yan etkileri fazladır; bu nedenle tedaviye dirençli aritmilerde düşünülür. Diğer dört ifade doğrudur."}, {"q": "Sotalolün QT süresini uzatmasına bağlı görülen karakteristik yan etkisi hangisidir?", "o": ["Torsade de pointes", "Jinjival hiperplazi", "Hipertrikoz", "Tiroid fonksiyon bozukluğu", "İdrar retansiyonu"], "a": 0, "e": "Sotalol güçlü beta blokör etkiye de sahiptir ve iskemik miyokartta fibrilasyonu önler; QT süresini uzattığı için torsade de pointes yan etkisi görülür. Ayrıca lipid profilinde olumsuz etki ve seksüel disfonksiyon yapabilir."}, {"q": "Sınıf IV antiaritmiklerin (verapamil, diltiazem) etki mekanizması nedir?", "o": ["Na+ kanallarını belirgin derecede bloke ederler", "K+ efluksunu artırarak hücreyi hiperpolarize ederler", "Depolarize kanallara bağlanıp hücre dışı Ca++'nin içeri girmesini engellerler, repolarizasyonu önler ve geciktirirler", "Parasempatik aktiviteyi artırırlar", "Vagal tonusu kaldırırlar"], "a": 2, "e": "Sınıf IV antiaritmikler depolarize kanallara bağlanırlar, hücre dışı Ca++'nin içeri girmesini engellerler, repolarizasyonu önler ve geciktirirler. Kalp üzerindeki etkileri damar düz kaslarına oranla daha güçlüdür (verapamil > diltiazem)."}, {"q": "Verapamilin kullanımı ile ilgili aşağıdakilerden hangisi doğrudur?", "o": ["Günlük doz sınırı yoktur ve oral kullanım tercih edilir", "Yalnızca bradikardi tedavisinde kullanılır", "Günlük doz uzun dönemde 480 mg'ı aşmamalıdır; AV sinüs bloğu yaptığı için oral kullanım tercih edilmez", "İnsülin ve lipid profilinde olumsuz etki yapmadığı için diyabetlilerde ilk tercihtir", "Jinjival hiperplazi en sık görülen yan etkisidir"], "a": 2, "e": "Verapamilin günlük dozu uzun dönemde 480 mg'ı aşmamalıdır. İ.v. formu taşikardide kullanılır (5-10 mg i.v., tercihen aynı anda EKG ile); AV sinüs bloğu yaptıkları için oral kullanım tercih edilmiyor. İnsülin ve lipid profilinde olumsuz etki yapmayan ve nadiren jinjival hiperplazi yapan ise diltiazemdir."}, {"q": "Diltiazem hangi hastalarda kontrendikedir?", "o": ["Astımlı hastalarda", "Diyabetli hastalarda", "Hipertansiyonu olan hastalarda", "Gebelerde", "Kardiyak ve karaciğer fonksiyonları bozuk hastalarda"], "a": 4, "e": "Diltiazem kardiyak ve karaciğer fonksiyonları bozuk hastalarda kontrendikedir. İnsülin ve lipid profilinde olumsuz etkisi yoktur, daha çok antihipertansif ve antianjinal etkilidir ve nadiren jinjival hiperplazi yapabilir."}, {"q": "Adenozinin antiaritmik etki mekanizması ve başlıca endikasyonu hangisidir?", "o": ["Parasempatik aktiviteyi artırır; atriyal fibrilasyonda ventrikül hızını azaltır", "Na+ kanallarını bloke eder; ventriküler ektopik atışlar", "K+ kanallarını bloke eder; torsade de pointes", "K+ efluksunu artırır ve Ca++ girişini inhibe ederek hücreyi hiperpolarize eder; paroksismal supraventriküler taşikardi ve Wolff-Parkinson-White sendromu", "Vagal tonusu kaldırır; ağır bradikardi"], "a": 3, "e": "Adenozin K+ efluksunu artırır ve Ca++ girişini inhibe ederek pacemaker hücrelerini hiperpolarize eder; paroksismal supraventriküler taşikardi ve Wolff-Parkinson-White sendromunda kullanılır. Yan etkileri flushing, hipotansiyon, bronkokonstriksiyon, dispne ve göğüs ağrısıdır."}, {"q": "Torsade de pointes ve digoksine bağlı aritmilerin geri çevrilmesinde kullanılan madde hangisidir?", "o": ["Magnezyum (MgSO4, MgCl2)", "Adenozin", "Atropin", "Lidokain", "İzoproterenol"], "a": 0, "e": "Magnezyum (MgSO4 ve MgCl2) şiddetli aritmilerde, özellikle torsade de pointes'te (QRS komplekslerinin izoelektrik hat etrafında dönmesi) ve digoksinin neden olduğu aritmilerin geri çevrilmesinde kullanılır."}, {"q": "Dijital zehirlenmesindeki ağır bradikardide ve kalp durmasında kullanılan ilaç ve dozu hangisidir?", "o": ["Adenozin, 6 mg i.v.", "Lidokain, 100 mg i.v.", "Adrenalin, 1 mg i.v.", "Propranolol, 10 mg oral", "Atropin, i.v. veya s.c. 0,6 mg"], "a": 4, "e": "Atropin sinoatriyal düğüm ve AV düğüm üzerinden vagal tonusu kaldırır; kalp durmasında ve dijital zehirlenmelerindeki ağır bradikardide kullanılır. İ.v. veya s.c. 0,6 mg enjekte edilir."}, {"q": "Supraventriküler taşikardide ilk tercih edilen ilaç veya yöntemler hangileridir?", "o": ["Lidokain ve prokainamid", "Verapamil (i.v.), adenozin (i.v.) ve vagotonik manevralar", "Elektriksel konversiyon ve bretilyum", "Atropin ve izoproterenol", "Digoksin ve magnezyum sülfat"], "a": 1, "e": "Supraventriküler taşikardide ilk ilaç veya yöntem olarak verapamil (i.v.), adenozin (i.v.) ve vagotonik manevralar kullanılır; ikinci sırada digoksin, propranolol, sotalol, kinidin ve dizopiramid yer alır."}, {"q": "İkinci ve üçüncü derece AV bloklarda ilk tercih edilen ilaç hangisidir?", "o": ["Propranolol", "Verapamil", "Amiodaron", "Atropin", "Lidokain"], "a": 3, "e": "İkinci ve üçüncü derecede AV bloklarda ilk ilaç atropindir; ikinci sırada izoproterenol, orsiprenalin ve hidroksiamfetamin yer alır."}, {"q": "Digoksinin antiaritmik kullanımında dikkat edilmesi gereken en önemli özellik nedir?", "o": ["Güçlü vazodilatör etkisi", "İyot içermesi", "Dar terapötik penceresi; aşırı dozda AV bloklu atriyal taşikardi yapması", "QT süresini uzatması", "Bronkokonstriksiyon yapması"], "a": 2, "e": "Digoksin parasempatik aktiviteyi artırarak kalp hızını ve ileti hızını azaltır; ancak dar terapötik penceresi vardır ve aşırı dozda aritmiye, özellikle AV bloklu atriyal taşikardiye neden olur."}], L=['A','B','C','D','E'], st=[];
+function esc(s){return s;}
+function render(){
+ var w=document.getElementById('qs'); w.innerHTML=''; st=DATA.map(function(){return null;});
+ DATA.forEach(function(d,i){
+  var c=document.createElement('div'); c.className='mq'; c.id='q'+(i+1);
+  var h='<div class="mq-head"><span class="mq-num">'+(i+1)+'.</span><span class="mq-q">'+d.q+'</span></div><div class="opts">';
+  d.o.forEach(function(o,j){h+='<button class="opt" data-i="'+i+'" data-j="'+j+'"><span class="letter">'+L[j]+'</span><span>'+o+'</span></button>';});
+  h+='</div><div class="mexp"><b>Açıklama:</b> '+d.e+'</div>';
+  c.innerHTML=h; w.appendChild(c);
+ });
+ upd();
+}
+function upd(){
+ var ok=0,bad=0;
+ st.forEach(function(v){if(v===1)ok++;else if(v===0)bad++;});
+ document.getElementById('sOk').textContent='Doğru: '+ok;
+ document.getElementById('sBad').textContent='Yanlış: '+bad;
+ document.getElementById('sLeft').textContent='Kalan: '+(DATA.length-ok-bad);
+ var r=document.getElementById('result');
+ if(ok+bad===DATA.length){
+  r.classList.add('show');
+  document.getElementById('score').textContent=ok+' / '+DATA.length;
+  document.getElementById('pct').textContent='Başarı: %'+Math.round(ok*100/DATA.length);
+ } else { r.classList.remove('show'); }
+}
+document.addEventListener('click',function(e){
+ var b=e.target.closest('.opt'); if(!b)return;
+ var i=+b.dataset.i, j=+b.dataset.j;
+ if(st[i]!==null&&st[i]!==undefined)return;
+ var card=document.getElementById('q'+(i+1)), a=DATA[i].a;
+ card.querySelectorAll('.opt').forEach(function(o){
+  var k=+o.dataset.j; o.disabled=true;
+  if(k===a)o.classList.add('correct');
+  else if(k===j)o.classList.add('wrong');
+  else o.classList.add('dim');
+ });
+ card.classList.add('done');
+ st[i]=(j===a)?1:0; upd();
+});
+document.getElementById('reset').addEventListener('click',function(){
+ render(); window.scrollTo({top:0,behavior:'smooth'});
+});
+document.querySelectorAll('.tab').forEach(function(t){
+ t.addEventListener('click',function(){
+  document.querySelectorAll('.tab').forEach(function(x){x.classList.remove('on');});
+  document.querySelectorAll('.pane').forEach(function(x){x.classList.remove('on');});
+  t.classList.add('on');
+  document.getElementById(t.dataset.p).classList.add('on');
+  window.scrollTo({top:0,behavior:'instant'});
+ });
+});
+render();
+</script>
+</body>
+</html>

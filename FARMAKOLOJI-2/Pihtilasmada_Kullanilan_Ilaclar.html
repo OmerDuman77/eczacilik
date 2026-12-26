@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pıhtılaşmada Kullanılan İlaçlar - Özet ve Test</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+<style>*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#f7f5f0;--card-bg:#fff;--text:#2c2c2c;--text-muted:#6b6b6b;--accent:#1a6b4e;--accent-light:#e8f5ee;--border:#e2ddd5;--answer-bg:#fdf8f0;--answer-border:#e8c87a;--ok:#1f7a4d;--ok-bg:#d3eedd;--ok-bd:#2f9a63;--bad:#b5442d;--bad-bg:#f8d8cf;--bad-bd:#cf5a40}
+body{font-family:'Source Sans 3',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6}
+.hero{width:100%;padding:3rem 1.5rem 2rem;text-align:center;background:linear-gradient(135deg,#1a6b4e 0%,#0d3d2d 100%);color:#fff;position:relative}
+.hero h1{font-family:'Playfair Display',serif;font-size:2rem;font-weight:700}
+.hero p{font-size:1rem;opacity:.85;margin-top:.4rem}
+.back-link{display:inline-flex;align-items:center;gap:.4rem;color:rgba(255,255,255,.75);text-decoration:none;font-size:.9rem;margin-bottom:1rem}
+.back-link:hover{color:#fff}
+.tabbar{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:1px solid var(--border);box-shadow:0 2px 8px rgba(0,0,0,.04)}
+.tabbar-in{max-width:900px;margin:0 auto;display:flex;gap:.5rem;padding:.7rem 1rem}
+.tab{flex:1;padding:.7rem 1rem;border:2px solid var(--accent);border-radius:9px;background:#fff;color:var(--accent);font:600 .95rem 'Source Sans 3',sans-serif;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:.45rem}
+.tab:hover{background:var(--accent-light)}
+.tab.on{background:var(--accent);color:#fff}
+.container{max-width:900px;margin:0 auto;padding:2rem 1.5rem 4rem}
+.pane{display:none}.pane.on{display:block}
+.blk{background:var(--card-bg);border:1px solid var(--border);border-radius:14px;padding:1.5rem 1.6rem;margin-bottom:1.5rem}
+.blk h2{font-family:'Playfair Display',serif;font-size:1.4rem;color:var(--accent);border-bottom:2px solid var(--accent-light);padding-bottom:.5rem;margin-bottom:1rem}
+.blk h3{font-size:1.06rem;color:#14543d;margin:1.3rem 0 .55rem;font-weight:600}
+.blk h4{font-size:.96rem;color:#14543d;margin-bottom:.35rem;font-weight:600}
+.blk p{margin-bottom:.7rem}
+.blk ul,.blk ol{margin:0 0 .8rem 1.25rem}
+.blk li{margin-bottom:.35rem}
+.blk ul.check{list-style:none;margin-left:0}
+.blk ul.check li{padding-left:1.45rem;position:relative}
+.blk ul.check li::before{content:'\2713';position:absolute;left:0;color:var(--accent);font-weight:700}
+ol.cols{columns:2;column-gap:2rem}
+ol.bigol li{margin-bottom:.5rem}
+ul.cols{columns:2;column-gap:2rem;list-style:none;margin-left:0}
+ul.cols li{padding-left:1rem;position:relative;break-inside:avoid}
+ul.cols li::before{content:'\2022';position:absolute;left:0;color:var(--accent)}
+.tw{overflow-x:auto;margin-bottom:1rem;-webkit-overflow-scrolling:touch}
+table{width:100%;min-width:460px;border-collapse:collapse;font-size:.92rem}
+th{background:var(--accent);color:#fff;padding:.55rem .7rem;text-align:left;font-weight:600}
+td{padding:.55rem .7rem;border-bottom:1px solid var(--border);vertical-align:top}
+tbody tr:nth-child(even){background:#faf9f6}
+.key{background:var(--answer-bg);border-left:4px solid var(--answer-border);border-radius:0 8px 8px 0;padding:.85rem 1rem;margin:1rem 0;font-size:.95rem}
+.key h4{margin-bottom:.4rem}
+.warn{background:#fdeeea;border-left:4px solid var(--bad-bd);border-radius:0 8px 8px 0;padding:.85rem 1rem;margin:1rem 0;font-size:.95rem}
+.case{background:var(--accent-light);border:1px solid #bfe0cf;border-radius:10px;padding:1rem 1.1rem;margin:1rem 0}
+.case h4{color:var(--accent)}
+.formula{text-align:center;font-weight:700;font-size:1.05rem;letter-spacing:.02em;background:var(--accent-light);color:#0f4a33;border-radius:10px;padding:.9rem;margin:.9rem 0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin:.8rem 0}
+.mini{background:#faf9f6;border:1px solid var(--border);border-radius:10px;padding:.8rem .9rem;font-size:.93rem}
+.chain{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center;margin:.8rem 0}
+.chain span{background:var(--accent-light);color:#0f4a33;border-radius:20px;padding:.3rem .75rem;font-size:.85rem;font-weight:600}
+.chain span+span::before{content:'\2192 ';margin-right:.25rem;color:var(--accent);font-weight:400}
+.tag{display:inline-block;background:var(--accent);color:#fff;border-radius:5px;padding:.08rem .45rem;font-size:.78rem;font-weight:600;margin-right:.3rem}
+.note{font-size:.9rem;color:var(--text-muted);font-style:italic}
+.toc{background:var(--card-bg);border:1px solid var(--border);border-radius:14px;padding:1.2rem 1.4rem;margin-bottom:1.5rem}
+.toc h3{font-family:'Playfair Display',serif;color:var(--accent);margin-bottom:.6rem}
+.toc ol{columns:2;column-gap:2rem;margin-left:1.1rem;font-size:.93rem}
+.toc a{color:var(--text);text-decoration:none}
+.toc a:hover{color:var(--accent);text-decoration:underline}
+.controls{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin-bottom:1.5rem;position:sticky;top:3.9rem;z-index:20;background:var(--bg);padding:.8rem 0}
+.btn{padding:.55rem 1.1rem;border:2px solid var(--accent);border-radius:8px;font-weight:600;font-size:.88rem;cursor:pointer;font-family:inherit;background:#fff;color:var(--accent)}
+.btn:hover{background:var(--accent-light)}
+.pill{padding:.4rem .8rem;border-radius:20px;font-size:.85rem;font-weight:600;background:#fff;border:1px solid var(--border)}
+.pill.ok{color:var(--ok);border-color:var(--ok-bd)}
+.pill.bad{color:var(--bad);border-color:var(--bad-bd)}
+.mq{background:var(--card-bg);border:1px solid var(--border);border-radius:12px;padding:1.2rem 1.25rem 1.05rem;margin-bottom:1rem}
+.mq-head{display:flex;gap:.7rem;margin-bottom:.85rem}
+.mq-num{color:var(--accent);font-weight:700;min-width:2rem}
+.mq-q{font-weight:500}
+.opts{display:flex;flex-direction:column;gap:.45rem}
+.opt{display:flex;gap:.7rem;align-items:flex-start;text-align:left;width:100%;padding:.6rem .8rem;border:1.5px solid var(--border);border-radius:9px;background:#fff;font:400 .94rem 'Source Sans 3',sans-serif;color:var(--text);cursor:pointer;line-height:1.45}
+.opt:hover:not(:disabled){border-color:var(--accent);background:var(--accent-light)}
+.opt:disabled{cursor:default}
+.letter{flex-shrink:0;width:1.6rem;height:1.6rem;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.8rem;background:var(--accent-light);color:var(--accent)}
+.opt.correct{border-color:var(--ok-bd);background:var(--ok-bg);color:#14472e;font-weight:600}
+.opt.correct .letter{background:var(--ok);color:#fff}
+.opt.wrong{border-color:var(--bad-bd);background:var(--bad-bg);color:#6e2414}
+.opt.wrong .letter{background:var(--bad);color:#fff}
+.opt.dim{opacity:.5}
+.mexp{display:none;margin-top:.85rem;padding:.7rem .9rem;background:var(--answer-bg);border-left:3px solid var(--answer-border);border-radius:0 6px 6px 0;font-size:.91rem;color:#3d2f0a}
+.mq.done .mexp{display:block}
+.result{display:none;background:var(--card-bg);border:2px solid var(--accent);border-radius:14px;padding:1.5rem;text-align:center;margin-bottom:1.5rem}
+.result.show{display:block}
+.result h3{font-family:'Playfair Display',serif;color:var(--accent);font-size:1.4rem;margin-bottom:.4rem}
+.score{font-size:2rem;font-weight:700;color:var(--accent)}
+footer{text-align:center;padding:2rem 1.5rem;color:var(--text-muted);font-size:.85rem;border-top:1px solid var(--border)}
+@media(max-width:700px){
+.two{grid-template-columns:1fr}
+ol.cols,ul.cols,.toc ol{columns:1}
+.hero h1{font-size:1.55rem}
+.container{padding:1.25rem 1rem 3rem}
+.blk{padding:1.1rem 1rem}
+.tabbar-in{padding:.6rem .7rem;gap:.4rem}
+.tab{font-size:.88rem;padding:.6rem .5rem}
+.controls{top:3.6rem;gap:.35rem;padding:.6rem 0}
+.btn,.pill{font-size:.8rem;padding:.4rem .7rem}
+.opt{font-size:.9rem;padding:.55rem .65rem}
+table{font-size:.85rem}
+th,td{padding:.45rem .5rem}
+}
+td,th{overflow-wrap:break-word}
+</style>
+</head>
+<body>
+<div class="hero">
+  <a class="back-link" href="./">&larr; Farmakoloji II</a>
+  <h1>Pıhtılaşmada Kullanılan İlaçlar</h1>
+  <p>Antikoagülan, Trombolitik ve Antitrombositik İlaçlar &middot; Dr. Öğr. Üye. Çağlar Macit &middot; Detaylı özet ve 20 soruluk test</p>
+</div>
+<div class="tabbar"><div class="tabbar-in">
+  <button class="tab on" data-p="pane-ozet">&#128214; Detaylı Özet</button>
+  <button class="tab" data-p="pane-test">&#9999;&#65039; Test (20 soru)</button>
+</div></div>
+<div class="container">
+  <div class="pane on" id="pane-ozet"><div class="toc"><h3>İçindekiler</h3><ol><li><a href="#b1">Hemostaz ve Tromboz</a></li><li><a href="#b2">Hemostazda Trombositlerin Rolü</a></li><li><a href="#b3">İlaçların Sınıflandırılması</a></li><li><a href="#b4">Antikoagülan İlaçlar — Heparin</a></li><li><a href="#b5">Heparin Benzeri İlaçlar ve Trombin İnhibitörleri</a></li><li><a href="#b6">Oral Antikoagülanlar (Varfarin)</a></li><li><a href="#b7">Heparin ve Varfarinin Karşılaştırılması</a></li><li><a href="#b8">Trombolitik (Fibrinolitik) İlaçlar</a></li><li><a href="#b9">Antiplatelet İlaçlar</a></li><li><a href="#b10">Fibrinoliz İnhibitörleri ve DİK</a></li></ol></div>
+<section class="blk" id="b1">
+<h2>1 · Hemostaz ve Tromboz</h2>
+<div class="key"><b>Hemostaz:</b> Ameliyat sırasında veya travma-yaralanma ardından damar endotelinin zedelenmesi ve fonksiyon bozukluğu (damar bütünlüğünün bozulması) sonucu <b>kan damarları, doku faktörleri, plazma faktörleri ve trombositlerin</b> kanamanın durdurulmasında birlikte görev yapmasıdır. <b>Fizyolojik</b> bir durumdur.</div>
+<div class="warn">Damar içinde <b>pıhtı veya trombüs oluşumu</b> ise <b>patolojik</b> bir durumdur.</div>
+<h3>Hemostaz fazları</h3>
+<div class="chain"><span>Plak parçalanması, kollajen salınımı</span><span>Adezyon ve agregasyon (trombosit tıkacı)</span><span>Koagülasyon (sağlam fibrin)</span><span>Fibrinoliz (plazmin ve t-PA aracılı)</span></div>
+<p class="note">Hemostazda <b>sadece pıhtılaşma faktörleri</b> aktive olur; trombozda ise <b>pıhtılaşma faktörleri ve trombositler birlikte</b> aktive olur.</p>
+<h3>Arteriyel ve venöz tromboz</h3>
+<div class="tw"><table><thead><tr><th></th><th>Arteriyel tromboz</th><th>Venöz tromboz</th></tr></thead><tbody>
+<tr><td><b>Mekanizma</b></td><td>Ateroskleroza bağlı plaklarla damar çeperinin bozulması ve doku-trombosit etkileşimine bağlı <b>trombosit aktivasyonu</b></td><td><b>Pıhtılaşma faktörlerinin aktivasyonu</b></td></tr>
+<tr><td><b>Yer</b></td><td>Kan akımının nispeten <b>fazla</b> olduğu büyük arterler</td><td>Kan akımının nispeten <b>yavaş</b> olduğu venler</td></tr>
+<tr><td><b>Renk</b></td><td><b>Beyaz</b></td><td>—</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="blk" id="b2">
+<h2>2 · Hemostazda Trombositlerin Rolü</h2>
+<ol>
+<li>Damar hasarında açığa çıkan <b>kollajen</b>, trombosit ile karşılaşır.</li>
+<li>Kollajen ile trombosit arasındaki köprüyü <b>von Willebrand faktörü (vWF)</b>, <b>GPIb</b> reseptörü aracılığıyla kurar → trombosit yapışması (<b>ADEZYON</b>).</li>
+<li>Trombosit üzerindeki <b>GPIIb/IIIa</b> reseptörleri yeni trombositleri çeker (<b>AGREGASYON</b>); bu bağlanmada <b>fibrinojen</b> de kullanılır.</li>
+<li>Aktive olan trombositlerden salınan <b>ADP, serotonin (5-HT) ve TXA₂</b> agregasyonu artırır ve pıhtılaşma faktörleri aktive olur (<b>KOAGÜLASYON</b>). Ekstrensek yolakta <b>F3 (doku faktörü)</b>, intrensek yolakta <b>F12 (Hageman faktörü)</b> rol alır; fibrin oluşumu ile gevşek bağ kuvvetlenir.</li>
+<li>Bu arada <b>fibrinolitik sistem</b> derhal devreye girerek oluşan plağın aşırıya kaçmasını önler (<b>FİBRİNOLİZ</b>).</li>
+</ol>
+<h3>Koagülasyon kaskadı</h3>
+<div class="two">
+<div class="mini"><h4>İntrensek yolak (plazma)</h4><p>Kininojen, kallikrein, <b>Hageman faktörü (XII)</b> → XIIa → XIa → IXa (F8–vWF ile)</p></div>
+<div class="mini"><h4>Ekstrensek yolak (doku)</h4><p><b>Tromboplastin (FIII)</b> → Ca²⁺ ve VIIa</p></div>
+</div>
+<div class="chain"><span>Xa</span><span>Protrombin → Trombin (IIa)</span><span>Fibrinojen → Fibrin</span></div>
+<h3>Doğal antikoagülanlar</h3>
+<div class="tw"><table><thead><tr><th>Madde</th><th>İnhibe ettiği faktörler</th><th>Not</th></tr></thead><tbody>
+<tr><td><b>Antitrombin III (AIII)</b></td><td>Trombin (IIa), FXa, FIXa, FXIIa ve kallikrein</td><td>Özellikle <b>trombin ve Xa</b>'yı inaktive eder</td></tr>
+<tr><td><b>Protein S ve C</b></td><td>FVIII</td><td>—</td></tr>
+<tr><td><b>Protein C</b></td><td>Ayrıca <b>FV</b></td><td>Eksikliğinde <b>venöz tromboz riski artar</b></td></tr>
+</tbody></table></div>
+</section>
+
+<section class="blk" id="b3">
+<h2>3 · İlaçların Sınıflandırılması</h2>
+<div class="tw"><table><thead><tr><th>Amaç</th><th>Grup</th><th>Örnekler</th></tr></thead><tbody>
+<tr><td rowspan="3"><b>Pıhtılaşmayı önleyenler</b><br>(kanın akışkanlığını sağlama)</td><td>1 – Antikoagülanlar</td><td>Varfarin, heparin, enoksaparin, fondaparinuks, dabigatran, trombin inhibitörleri (hirudinler)</td></tr>
+<tr><td>2 – Trombolitikler</td><td>t-PA, ürokinaz, streptokinaz</td></tr>
+<tr><td>3 – Antiplateletler</td><td>Aspirin, GPIIb/IIIa inhibitörleri, ADP inhibitörleri, PDE/adenozin gerialım inhibitörleri</td></tr>
+<tr><td><b>Pıhtılaşmayı kolaylaştıran</b></td><td>Antiplazmin (fibrinoliz inhibitörü) ilaçlar</td><td>Aminokaproik asit, traneksamik asit, α₂-antiplazmin</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="blk" id="b4">
+<h2>4 · Antikoagülan İlaçlar — Heparin</h2>
+<div class="key"><b>Antikoagülanlar:</b> Trombüs (damar içi pıhtı) oluşmasını ve gelişmesini inhibe eden, yani pıhtılaşma faktörlerinin <b>etkinliğini veya sentezini bozarak</b> pıhtılaşma olayını inhibe eden ilaçlardır.</div>
+<h3>Heparin nedir?</h3>
+<ul>
+<li>Kesilen sığırların <b>akciğerinden</b> ve domuzların <b>ince barsak mukozasından</b> elde edilen, lineer zincir yapısında kompleks bir <b>sülfatlanmış polisakkariddir</b> (glukozaminoglikan)</li>
+<li>İlaç olarak hazırlanan heparin <b>5.000–30.000 (ortalama 12.000) dalton</b> arasında değişen heparin fragmentlerinin heterojen bir karışımıdır</li>
+<li>Preparatların etkinliği elde edildiği <b>kaynağa</b> ve karışımdaki öğelerin <b>molekül ağırlığına</b> göre değişiklik gösterir</li>
+</ul>
+<h3>Etki mekanizması</h3>
+<p>Heparin <b>antitrombin III (AIII)</b>'ü aktive eder; aktive edilmiş AIII bir yandan <b>trombin oluşumunu azaltır</b>, bir yandan da trombinin <b>fibrinojen üzerindeki etkilerini inhibe eder</b>. Antikoagülan etkisine <b>en fazla katkıda bulunan, trombin ve faktör Xa'nın inhibisyonudur</b>. AIII normal düzeyde olursa pıhtılaşma faktörlerini inaktive eder ve kanın akışkanlığını sağlar.</p>
+<p class="note">Heparin kendisi <b>zayıf koagülan</b> etkilidir; PGI₂'yi nötralize eder ve trombositlerden ADP salınımını artırır.</p>
+<h3>Heparin preparatları</h3>
+<div class="tw"><table><thead><tr><th>Preparat</th><th>Kaynak / özellik</th></tr></thead><tbody>
+<tr><td><b>Heparin Na</b> (Liquemin sodyum)</td><td>Sığır akciğeri ve domuz barsak mukozasından çıkarılan <b>bayağı heparin</b></td></tr>
+<tr><td><b>Heparin kalsiyum</b> (Calciparine)</td><td>Domuz barsak mukozasından çıkarılan heparinin kalsiyum tuzu</td></tr>
+<tr><td><b>Düşük molekül ağırlıklı heparin (DMAH)</b></td><td>Antitrombin etkileri <b>düşük</b>, fakat <b>anti-faktör Xa</b> etkinlikleri daha güçlü; cilt altından ve i.v. daha güçlü etki; <b>trombositopeni ve osteopeni riski daha az</b></td></tr>
+</tbody></table></div>
+<p class="note">DMAH preparatları (molekül ağırlığı 4150–6500 dalton; anti-Xa:IIa oranı 1,8:1 ile 3,5:1 arası): reviparin (Clivarin), nadroparin (Fraxiparine), <b>enoksaparin (Clexane)</b>, parnaparin (Fluxum), sertoparin (Sandoparin), dalteparin (Fragmin), ardeparin (Normiflo), tinzaparin (Innohep). Standart heparinde molekül ağırlığı 12.000–15.000 ve anti-Xa:IIa oranı <b>1:1</b>'dir.</p>
+<h3>Heparinin yan etkileri</h3>
+<ul>
+<li><b>Aşırı dozda:</b> spontan kanamalar</li>
+<li><b>Mutad dozlarda da:</b> purpura, ekimoz, melena, hematüri</li>
+<li>Beyin kanaması ve çeşitli yaralarda kanamalar</li>
+<li>Ciltte <b>nekroz</b></li>
+<li>Yüksek dozda (<b>2000 IU/gün</b>) uzun süre uygulama → <b>osteoporoz</b></li>
+<li>Kısa süreli hafif <b>trombositopeni</b></li>
+</ul>
+<p class="note">Hemorajik yan etkiler özellikle <b>yaşlı kadınlarda, fazla alkol içenlerde ve aspirin kullananlarda</b> sıklıkla görülebilir.</p>
+</section>
+
+<section class="blk" id="b5">
+<h2>5 · Heparin Benzeri İlaçlar ve Trombin İnhibitörleri</h2>
+<div class="tw"><table><thead><tr><th>Grup</th><th>Yol</th><th>İlaçlar</th><th>Kullanım</th></tr></thead><tbody>
+<tr><td rowspan="2"><b>FXa inhibitörleri</b></td><td>Parenteral</td><td><b>Fondaparinuks (Arixtra®)</b>, idraparinuks, idrabiyoparinuks</td><td>Bacak, karın ve derin ven trombozu, akciğer embolisi</td></tr>
+<tr><td>Oral</td><td><b>Rivaroksaban (Xarelto®)</b>, <b>apiksaban (Eliquis®)</b>, edoksaban</td><td>—</td></tr>
+<tr><td rowspan="2"><b>Trombin inhibitörleri</b></td><td>Parenteral</td><td><b>Hirudin</b>, bivalirudin, argatroban (lepirudin)</td><td>—</td></tr>
+<tr><td>Oral</td><td><b>Dabigatran (Pradax®)</b>, sofigatran</td><td>Kalça ve diz cerrahisi sonrasında venöz tromboembolinin önlenmesi</td></tr>
+</tbody></table></div>
+<p class="note"><b>Danaparoid sodyum:</b> ortopedik cerrahide derin ven trombozu profilaksisinde kullanılır.</p>
+<h3>Hirudin</h3>
+<p><b>Sülüğün (<i>Hirudo medicinalis</i>) tükürük bezinden</b> elde edilir; sülük uzun süre kan emerek ısırdığı yerde kanın pıhtılaşmasını önler. Rekombinant DNA teknolojisi ile elde edilen hirudin analogları (<b>lepirudin, desirudin, bivalirudin</b>) trombinin <b>katalitik, substrat tanıyıcı veya fibrin bağlayıcı</b> bölgesine bağlanarak <b>trombin inhibitörü</b> etki gösterirler (<b>3–5 kat güçlü</b> etki).</p>
+<div class="key"><b>Hirudin analoglarının üstünlükleri:</b> İnflamatuvar ve neoplastik hastalıklarda <b>heparinden daha etkilidir</b> (bu durumlarda antiheparin proteinler artar ve heparine rezistans gelişirken hirudine gelişmez). Yan etkileri daha azdır, <b>antidota gerek yoktur</b>, <b>trombositopeni yapmaz</b> ve infüzyon kesilince etkisi kısa sürede sonlanır.</div>
+</section>
+
+<section class="blk" id="b6">
+<h2>6 · Oral Antikoagülanlar (Varfarin)</h2>
+<h3>Etki mekanizması</h3>
+<p>Oral antikoagülanlar, <b>K vitamini epoksidinin</b> indirgenmiş K vitaminine dönüşmesini katalizleyen <b>epoksid redüktaz</b> enzimini inhibe ederler. Böylece K vitaminine bağımlı pıhtılaşma faktörlerinin (<b>II, VII, IX ve X</b>) kandaki düzeyini azaltırlar. Antikoagülan proteinler <b>protein C ve protein S</b> de bu yolla etkilenir.</p>
+<h3>Türevleri</h3>
+<div class="tw"><table><thead><tr><th>Grup</th><th>İlaçlar</th><th>Hipotrombinemi (başlangıç / süre)</th></tr></thead><tbody>
+<tr><td><b>Kumarin türevleri</b></td><td>Dikumarol (bishidroksikumarin)</td><td>48–72 saat / 5–6 gün</td></tr>
+<tr><td></td><td>Sodyum varfarin</td><td>36–72 saat / 4–5 gün</td></tr>
+<tr><td><b>İndandion türevleri</b></td><td>Fenindion (fenilindandion), difenadion</td><td>—</td></tr>
+</tbody></table></div>
+<h3>Protein bağlanması ve etkileşim</h3>
+<p>Kumarin türevi oral antikoagülanlar plazma albüminlerine <b>%97–98</b> oranında bağlanan <b>asidik</b> ilaçlardır. <b>Aspirin, fenilbutazon, sülfonilüreler ve uzun etkili sülfonamidler</b> gibi asidik ilaçlar, albümine bağlanmalarını engelleyerek <b>antikoagülan etki şiddetlerini artırır</b> ve etki sürelerini kısaltır.</p>
+<div class="warn">Bu nedenle varfarin kullanan hastada ağrı kesici olarak <b>parasetamol</b> tercih edilmelidir.</div>
+<h3>Varfarinde ilaç etkileşimleri</h3>
+<div class="two">
+<div class="mini"><h4>Etkisini artıranlar</h4><p>Klorpromazin, kloral hidrat, geniş spektrumlu antibiyotikler, allopurinol, simetidin, trisiklik antidepresanlar, disülfiram, laksatifler, yüksek doz salisilatlar, tiroksin, klofibrat, flukonazol, izoniazid, metronidazol</p></div>
+<div class="mini"><h4>Etkisini azaltanlar</h4><p>K vitamini, barbitüratlar, rifampin, kolestiramin, oral kontraseptifler, tiazidler, sukralfat, kortikosteroidler, nafsilin</p></div>
+</div>
+<h3>Yan etkileri</h3>
+<div class="tw"><table><thead><tr><th>İlaç</th><th>Yan etkiler</th></tr></thead><tbody>
+<tr><td><b>Ortak</b></td><td>Kanama, purpura, ekimoz, böbrek ve GİS kanamaları</td></tr>
+<tr><td><b>Varfarin</b></td><td>Alopesi, dermatit, ürtiker</td></tr>
+<tr><td><b>Fenindion</b></td><td>Ağızda ülser, lökopeni, agranülositoz, hepatit, akomodasyon felci, nefropati</td></tr>
+<tr><td><b>Dikumarol</b></td><td>Bulantı, kusma, GİS etkileri</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="blk" id="b7">
+<h2>7 · Heparin ve Varfarinin Karşılaştırılması</h2>
+<div class="tw"><table><thead><tr><th></th><th>Heparin</th><th>Varfarin</th></tr></thead><tbody>
+<tr><td><b>Uygulama yolu</b></td><td><b>Parenteral (i.v.)</b></td><td><b>Oral</b></td></tr>
+<tr><td><b>Etki</b></td><td>Etki <b>hemen</b> oluşur; AIII aktivasyonu</td><td>Etki <b>geç</b> oluşur; II, VII, IX ve X faktörlerinin modifikasyonunu bozar</td></tr>
+<tr><td><b>Hamilelik</b></td><td><b>Hamilelikte tercih edilir</b></td><td><b>TERATOJEN</b></td></tr>
+<tr><td><b>Antidotu</b></td><td><b>Protamin sülfat</b></td><td><b>Fitomenadion (K₁ vitamini)</b></td></tr>
+<tr><td><b>Etkinliğin değerlendirilmesi</b></td><td><b>aPTZ</b> (aktive edilmiş parsiyel tromboplastin zamanı); normalde 24–36 sn, tedavide <b>1,5–2,5 misli</b> uzar</td><td><b>Protrombin zamanı (PZ)</b>, <b>Quick testi</b> ile değerlendirilir; 11–12 sn</td></tr>
+</tbody></table></div>
+<h3>Antikoagülanların kullanılışı</h3>
+<ul class="cols">
+<li>Derin ven trombozu</li>
+<li>Romatizmal kalp kapakçığı hastalıkları</li>
+<li>Akut miyokard enfarktüsü</li>
+<li>Uzun süren atriyum fibrilasyonu</li>
+<li>Kalp kapakçık protez cerrahisi veya koroner arter baypas ameliyatı sonrası</li>
+<li>Serebrovasküler hastalıklar</li>
+<li>Riskli gebelerde tromboembolizmin önlenmesi</li>
+</ul>
+<p class="note">Heparin özellikle <b>venöz tromboz ve pulmoner emboli başlangıcında</b> kullanılır.</p>
+</section>
+
+<section class="blk" id="b8">
+<h2>8 · Trombolitik (Fibrinolitik) İlaçlar</h2>
+<div class="key"><b>Tromboliz (fibrinoliz):</b> Pıhtının (trombüs) erimesi ve böylece trombüsle tıkanmış damarın açılmasıdır.</div>
+<p>Endotelde hasar geliştiğinde endojen plazminojen aktivatörleri (<b>ürokinaz, streptokinaz</b> ve <b>doku plazminojen aktivatörü, t-PA</b> gibi) salınır; bunlar <b>plazminojenin plazmine</b> dönüşümünü aktive eder, fibrinin parçalanması sağlanır ve pıhtı erir.</p>
+<div class="chain"><span>Plazminojen</span><span>+ Streptokinaz</span><span>Aktivatör kompleks</span><span>Plazmin</span><span>Fibrin → çözünür yıkım ürünleri</span></div>
+<h3>Endojen plazminojen aktivatörleri</h3>
+<div class="tw"><table><thead><tr><th>Madde</th><th>Kaynak / etki</th></tr></thead><tbody>
+<tr><td><b>Ürokinaz</b></td><td><b>Böbrek tübüluslarından</b> salgılanır; <b>idrar yolunda</b> fibrinolitik (pıhtı çözücü) etki yapar</td></tr>
+<tr><td><b>t-PA</b></td><td><b>Damar endotel hücrelerinde</b> sentez edilir; <b>fibrin ve fibrinojeni yıkar</b></td></tr>
+</tbody></table></div>
+<p><b>Trombolitik ilaçlar:</b> ürokinaz, streptokinaz (Streptase), antistreplaz, alteplaz (Activase), reteplaz (Retevase), tenekteplaz (TNKase).</p>
+</section>
+
+<section class="blk" id="b9">
+<h2>9 · Antiplatelet İlaçlar</h2>
+<p>Trombositler, arter çeperinde endotel zedelendiği veya aterom plağı yırtıldığı zaman subendotelyal yapılara yapışır ve aktive edilir. Antiplatelet ilaçlar <b>adezyon ve agregasyonu engelleyerek</b> etki gösterirler.</p>
+<h3>Etki mekanizmalarına göre gruplar</h3>
+<div class="tw"><table><thead><tr><th>Grup</th><th>İlaçlar</th><th>Hedef</th></tr></thead><tbody>
+<tr><td>Siklooksijenaz inhibitörü</td><td><b>Aspirin</b></td><td>COX-1 → TXA₂ sentezi ↓</td></tr>
+<tr><td>ADP reseptör blokörleri</td><td><b>Klopidogrel, tiklopidin, prasugrel, tikagrelor</b></td><td>ADP yolağı</td></tr>
+<tr><td>GPIIb/IIIa reseptör antagonistleri</td><td><b>Absiksimab, tirofiban, eptifibatid</b></td><td>GPIIb/IIIa reseptör aktivasyonu</td></tr>
+<tr><td>PDE / adenozin gerialım inhibitörleri</td><td><b>Dipiridamol, silostazol</b></td><td>PDE (cAMP ↑), eritrosit ve endotel hücresinden adenozin alımı</td></tr>
+</tbody></table></div>
+
+<h3>Aspirin</h3>
+<ul>
+<li><b>Düşük dozda (75–320 mg/gün)</b> trombositlerde <b>siklooksijenaz</b> enzimini inhibe eder → <b>TXA₂ sentezi azalır</b></li>
+<li>Tek doz aspirinin yaptığı <b>irreversibl</b> inhibisyon yaklaşık <b>7 gün</b> sürer — çünkü yeni trombositler 7 günde sentez edilir</li>
+<li>Trombosit aktivasyonunu ve agregasyonunu inhibe eder</li>
+</ul>
+<div class="warn"><b>Yan etkiler:</b> En sık görülenler <b>gastrointestinal sistemle</b> ilgili olanlardır. Agregasyonun inhibisyonu sonucu <b>kanama süresinde uzama</b> olabilir. Predispozisyon varsa aspirin <b>spontan kanama</b> yapabilir; bunun durdurulması için <b>trombosit transfüzyonu</b> tavsiye edilir.</div>
+
+<h3>ADP reseptör blokörleri</h3>
+<p><b>Tiklopidin (Ticlid®), klopidogrel (Plavix®), prasugrel (Effient)</b> — platelet agregasyonunu inhibe ederek etki süresini uzatırlar. <b>Sekonder inme profilaksisi</b> ve <b>stabil olmayan (unstabil) anjina</b> tedavisinde yararlıdırlar.</p>
+<p><b>Tikagrelor (Brilinta®)</b> en yeni olanıdır ve <b>akut koroner sendromlularda</b> faydalı bulunmuştur.</p>
+
+<h3>GPIIb/IIIa reseptör antagonistleri</h3>
+<p>Fibrinojen, iki ayrı trombositteki <b>GPIIb/IIIa</b> reseptörlerine bağlanır; böylece trombositlerin çapraz bağlanması ve agregasyonu gerçekleşir. <b>Absiksimab (Reopro®), tirofiban (Aggrastat®)</b> ve <b>eptifibatid (Integrilin®)</b> bu reseptörleri bloke ederek <b>trombosit agregasyonunun son basamağını</b> inhibe ederler; etkileri <b>irreversibl</b> ve <b>15 gün</b> sürelidir.</p>
+<div class="key">Anjina ve akut miyokard enfarktüsünde, özellikle <b>yüksek riskli hastalarda ilk 12 saat içinde</b> aspirin ve heparinle birlikte <b>tirofiban</b> kullanılır.</div>
+
+<h3>PDE / adenozin gerialım inhibitörleri — Dipiridamol</h3>
+<p>Kalp kapakçığı protezi takılan hastalarda kapakçık üzerinde trombüs oluşumuna bağlı <b>tromboembolik olayların önlenmesi</b> amacıyla oral antikoagülanlarla veya aspirinle birlikte kullanılır.</p>
+<ul>
+<li>Doz: günde <b>3 kez 75–80 mg dipiridamol</b> + günde <b>1 kez 100–300 mg aspirin</b></li>
+<li>Tek başına <b>400 mg</b> dozunda kullanıldığında sıklıkla <b>baş ağrısına</b> neden olur</li>
+</ul>
+
+<h3>Antitrombositlerin klinik kullanılışları</h3>
+<ul class="cols">
+<li>Akut MI sırasında ve profilakside</li>
+<li>Aortokoroner greftlerin açıklığının korunması</li>
+<li>Geçici iskemik nöbetlerin sekonder profilaksisi</li>
+<li>Unstabil anjinada MI'nın önlenmesi</li>
+<li>Gebelikte preeklampsinin önlenmesi ve tedavisi</li>
+<li>Kalp kapakçığı protezi takılanlarda tromboembolik komplikasyonların önlenmesi</li>
+</ul>
+</section>
+
+<section class="blk" id="b10">
+<h2>10 · Fibrinoliz İnhibitörleri ve DİK</h2>
+<h3>Fibrinoliz inhibitörleri (antiplazmin ilaçlar)</h3>
+<div class="tw"><table><thead><tr><th>İlaç</th><th>Yol</th><th>Kullanım</th></tr></thead><tbody>
+<tr><td><b>Aminokaproik asit (Amicar®)</b></td><td>Oral ve parenteral</td><td>Prostatik cerrahide, cerrahide veya <b>hemofilili hastalarda diş çekimi</b> esnasında kanamanın azaltılması</td></tr>
+<tr><td><b>Traneksamik asit</b></td><td>—</td><td><b>Menstrüel kanamalarda</b> onaylanmıştır</td></tr>
+<tr><td><b>α₂-antiplazmin</b></td><td>—</td><td>Endojen fibrinoliz inhibitörü</td></tr>
+</tbody></table></div>
+<h3>Dissemine intravasküler koagülasyon (DİK)</h3>
+<div class="warn">Koagülasyon ve fibrinolitik dengenin <b>patolojik olarak bozulması</b> ile jeneralize intravasküler <b>kanamalar ve pıhtılaşmalar</b> birlikte başlar. Bu duruma DİK denir ve <b>öncül hastalığın tedavisi</b> ile önlem alınmış olur.</div>
+</section>
+</div>
+  <div class="pane" id="pane-test">
+    <div class="controls">
+      <button class="btn" id="reset">&#8635; Sıfırla</button>
+      <span class="pill ok" id="sOk">Doğru: 0</span>
+      <span class="pill bad" id="sBad">Yanlış: 0</span>
+      <span class="pill" id="sLeft">Kalan: 20</span>
+    </div>
+    <div class="result" id="result">
+      <h3>Test tamamlandı</h3>
+      <div class="score" id="score"></div>
+      <p id="pct"></p>
+    </div>
+    <div id="qs"></div>
+  </div>
+</div>
+<footer>Pıhtılaşmada Kullanılan İlaçlar &middot; Antikoagülan, Trombolitik ve Antitrombositik İlaçlar &middot; Dr. Öğr. Üye. Çağlar Macit</footer>
+<script>
+var DATA=[{"q": "Hemostaz ve tromboz karşılaştırıldığında aşağıdakilerden hangisi doğrudur?", "o": ["Her ikisi de patolojik durumlardır", "Hemostaz fizyolojik bir durumdur ve sadece pıhtılaşma faktörleri aktive olur; trombozda pıhtılaşma faktörleri ve trombositler birlikte aktive olur", "Hemostazda yalnızca trombositler, trombozda yalnızca pıhtılaşma faktörleri aktive olur", "Tromboz fizyolojik, hemostaz patolojik bir durumdur", "İkisinde de fibrinolitik sistem devreye girmez"], "a": 1, "e": "Hemostaz kanamanın durması, yani fizyolojik bir durumdur ve sadece pıhtılaşma faktörleri aktive olur. Damar içinde pıhtı/trombüs oluşumu ise patolojiktir; trombozda pıhtılaşma faktörleri ve trombositler birlikte aktive olur."}, {"q": "Arteriyel ve venöz tromboz için hangisi doğrudur?", "o": ["Arteriyel tromboz kan akımının yavaş olduğu venlerde oluşur", "Venöz tromboz ateroskleroza bağlı plaklarla gelişir ve beyaz renklidir", "İkisi de yalnızca trombosit aktivasyonu ile gelişir", "Arteriyel tromboz yalnızca pıhtılaşma faktörlerinin aktivasyonuna bağlıdır", "Arteriyel tromboz trombosit aktivasyonuna bağlı olarak büyük arterlerde oluşur ve beyaz renklidir; venöz tromboz pıhtılaşma faktörlerinin aktivasyonuna bağlıdır"], "a": 4, "e": "Arteriyel tromboz, aterosklerotik plaklarla damar çeperinin bozulması ve doku-trombosit etkileşimine bağlı trombosit aktivasyonu sonucu kan akımının fazla olduğu büyük arterlerde oluşur ve beyaz renklidir. Venöz tromboz ise kan akımının yavaş olduğu venlerde, pıhtılaşma faktörlerinin aktivasyonuna bağlı gelişir."}, {"q": "Trombosit adezyonunda kollajen ile trombosit arasındaki köprüyü kuran faktör ve reseptör hangisidir?", "o": ["Fibrinojen – GPIIb/IIIa reseptörü", "Trombin – PAR-1 reseptörü", "ADP – P2Y12 reseptörü", "von Willebrand faktörü (vWF) – GPIb reseptörü", "TXA2 – tromboksan reseptörü"], "a": 3, "e": "Damar hasarında açığa çıkan kollajen ile trombosit arasındaki köprüyü von Willebrand faktörü (vWF), GPIb reseptörü aracılığıyla kurar ve trombosit yapışması (adezyon) oluşur. GPIIb/IIIa ve fibrinojen ise agregasyon basamağında rol oynar."}, {"q": "Aktive olan trombositlerden salınarak agregasyonu artıran maddeler hangileridir?", "o": ["Heparin, protein C ve protein S", "Plazmin, ürokinaz ve t-PA", "ADP, serotonin (5-HT) ve TXA2", "Bradikinin, histamin ve prostasiklin", "Antitrombin III, kallikrein ve kininojen"], "a": 2, "e": "Aktive olan trombositlerden salınan ADP, serotonin (5-HT) ve TXA2 agregasyonu artırır ve pıhtılaşma faktörleri aktive olur. Diğer seçeneklerdeki maddeler antikoagülan veya fibrinolitik sistemin öğeleridir."}, {"q": "Antitrombin III (AIII) özellikle hangi pıhtılaşma faktörlerini inaktive eder?", "o": ["Faktör V ve faktör VIII", "Trombin (IIa) ve faktör Xa", "Faktör VII ve faktör IX", "Yalnızca kallikrein", "Faktör XIII ve fibrinojen"], "a": 1, "e": "Antitrombin III trombin (IIa), FXa, FIXa, FXIIa ve kallikrein gibi pıhtılaşma faktörlerini inhibe eder; özellikle trombin ve Xa'yı inaktive eder. Protein S ve C ise FVIII'i, protein C ayrıca FV'i inhibe eder."}, {"q": "Protein C eksikliğinde hangi risk artar?", "o": ["Venöz tromboz riski", "Arteriyel tromboz riski", "Hemofili riski", "Trombositopeni riski", "Osteoporoz riski"], "a": 0, "e": "Protein C, FVIII'in yanı sıra FV'i de inhibe eder; eksikliğinde venöz tromboz riski artar."}, {"q": "Heparinin kaynağı ve kimyasal yapısı için hangisi doğrudur?", "o": ["Sığır akciğeri ve domuz barsak mukozasından elde edilen, sülfatlanmış bir polisakkariddir (glukozaminoglikan)", "Sülüğün tükürük bezinden elde edilen bir peptittir", "Böbrek tübüluslarından salgılanan bir enzimdir", "Rekombinant DNA teknolojisi ile üretilen bir monoklonal antikordur", "Bitkisel kaynaklı bir kumarin türevidir"], "a": 0, "e": "Heparin, kesilen sığırların akciğerinden ve domuzların ince barsak mukozasından elde edilen, lineer zincir yapısında kompleks bir sülfatlanmış polisakkariddir (glukozaminoglikan). Sülük tükürük bezinden elde edilen ise hirudindir."}, {"q": "Heparinin antikoagülan etkisine en fazla katkıda bulunan mekanizma hangisidir?", "o": ["K vitamini epoksid redüktaz enziminin inhibisyonu", "Trombositlerde siklooksijenaz enziminin irreversibl inhibisyonu", "Plazminojenin plazmine dönüşümünün aktive edilmesi", "GPIIb/IIIa reseptörlerinin bloke edilmesi", "Antitrombin III aktivasyonu yoluyla trombin ve faktör Xa'nın inhibisyonu"], "a": 4, "e": "Heparin antitrombin III'ü aktive eder; antikoagülan etkisine en fazla katkıda bulunan, trombin ve faktör Xa'nın inhibisyonudur. Aktive AIII hem trombin oluşumunu azaltır hem de trombinin fibrinojen üzerindeki etkilerini inhibe eder."}, {"q": "Düşük molekül ağırlıklı heparinlerin (DMAH) standart heparine göre özellikleri için hangisi doğrudur?", "o": ["Antitrombin etkileri daha güçlü, anti-faktör Xa etkinlikleri daha zayıftır", "Yalnızca oral yolla kullanılırlar", "Antitrombin etkileri düşük, anti-faktör Xa etkinlikleri daha güçlüdür; trombositopeni ve osteopeni riski daha azdır", "Trombositopeni ve osteopeni riski daha fazladır", "Antidotları fitomenadiondur"], "a": 2, "e": "DMAH'ların antitrombin etkileri düşük, fakat anti-faktör Xa etkinlikleri daha güçlüdür; cilt altından ve i.v. daha güçlü etki gösterirler ve trombositopeni ile osteopeni riski daha azdır."}, {"q": "Heparinin yan etkileri arasında aşağıdakilerden hangisi <b>yer almaz</b>?", "o": ["Teratojenik etki", "Purpura, ekimoz, melena ve hematüri", "Ciltte nekroz", "Yüksek dozda uzun süreli kullanımda osteoporoz", "Kısa süreli hafif trombositopeni"], "a": 0, "e": "Heparin hamilelikte tercih edilen antikoagülandır; teratojen olan varfarindir. Heparinin yan etkileri spontan kanamalar, purpura, ekimoz, melena, hematüri, ciltte nekroz, yüksek dozda (2000 IU/gün) uzun süreli kullanımda osteoporoz ve kısa süreli hafif trombositopenidir."}, {"q": "Hirudin ile ilgili aşağıdakilerden hangisi doğrudur?", "o": ["Böbrek tübüluslarından salgılanır ve fibrinolitik etkilidir", "K vitaminine bağımlı faktörlerin sentezini bozar", "Sülüğün tükürük bezinden elde edilir ve trombin inhibitörü etki gösterir", "Trombositlerde siklooksijenazı inhibe eder", "Antitrombin III'ü aktive ederek etki gösterir"], "a": 2, "e": "Hirudin, sülüğün (Hirudo medicinalis) tükürük bezinden elde edilir. Rekombinant analogları (lepirudin, desirudin, bivalirudin) trombinin katalitik, substrat tanıyıcı veya fibrin bağlayıcı bölgesine bağlanarak trombin inhibitörü etki gösterirler (3-5 kat güçlü etki)."}, {"q": "Hirudin analoglarının heparine üstünlükleri arasında aşağıdakilerden hangisi <b>yanlıştır</b>?", "o": ["İnflamatuvar ve neoplastik hastalıklarda daha etkilidirler", "Trombositopeni yapmazlar", "Antidota gerek yoktur", "İnfüzyon kesilince etkileri kısa sürede sonlanır", "Heparine göre daha sık rezistans gelişir"], "a": 4, "e": "Tam tersine: inflamatuvar ve neoplastik hastalıklarda antiheparin proteinler artar ve heparine rezistans geliştiği halde hirudine gelişmez. Diğer dört ifade hirudin analoglarının üstünlükleridir."}, {"q": "Oral antikoagülanların (varfarin) etki mekanizması aşağıdakilerden hangisidir?", "o": ["Antitrombin III'ü aktive etmek", "K vitamini epoksidinin indirgenmiş K vitaminine dönüşümünü katalizleyen epoksid redüktaz enzimini inhibe etmek", "Trombinin katalitik bölgesine doğrudan bağlanmak", "Plazminojeni plazmine çevirmek", "Faktör Xa'yı doğrudan ve seçici olarak bloke etmek"], "a": 1, "e": "Oral antikoagülanlar K vitamini epoksidinin indirgenmiş K vitaminine dönüşmesini katalizleyen epoksid redüktaz enzimini inhibe ederler; böylece K vitaminine bağımlı pıhtılaşma faktörlerinin (II, VII, IX ve X) kandaki düzeyini azaltırlar."}, {"q": "Varfarin kullanan bir hastada ağrı kesici olarak neden parasetamol tercih edilmelidir?", "o": ["Parasetamol varfarinin emilimini artırır", "Aspirin gibi asidik ilaçlar varfarinin plazma albüminine bağlanmasını engelleyerek antikoagülan etkisini artırır", "Parasetamol K vitamini sentezini artırır", "Aspirin varfarinin etkisini tamamen ortadan kaldırır", "Parasetamol epoksid redüktazı aktive eder"], "a": 1, "e": "Kumarin türevleri plazma albüminlerine %97-98 bağlanan asidik ilaçlardır. Aspirin, fenilbutazon, sülfonilüreler ve uzun etkili sülfonamidler gibi asidik ilaçlar albümine bağlanmalarını engelleyerek antikoagülan etki şiddetlerini artırır; bu nedenle ağrı kesici olarak parasetamol tercih edilmelidir."}, {"q": "Heparin ve varfarinin karşılaştırılmasında aşağıdakilerden hangisi <b>yanlıştır</b>?", "o": ["Heparin parenteral, varfarin oral kullanılır", "Heparinin etkisi hemen, varfarinin etkisi geç başlar", "Heparinin etkinliği protrombin zamanı, varfarininki aPTZ ile değerlendirilir", "Heparin hamilelikte tercih edilir, varfarin teratojendir", "Heparinin antidotu protamin sülfat, varfarinin antidotu fitomenadiondur"], "a": 2, "e": "Tam tersidir: heparinin etkinliği aPTZ (aktive edilmiş parsiyel tromboplastin zamanı; normalde 24-36 sn, tedavide 1,5-2,5 misli uzar) ile, varfarinin etkinliği ise protrombin zamanı (Quick testi, 11-12 sn) ile değerlendirilir."}, {"q": "Ürokinaz ve t-PA için hangisi doğrudur?", "o": ["Ürokinaz damar endotel hücrelerinde, t-PA böbrek tübüluslarında sentezlenir", "Her ikisi de plazmini plazminojene çevirir", "Her ikisi de fibrinoliz inhibitörüdür", "Ürokinaz böbrek tübüluslarından salgılanıp idrar yolunda fibrinolitik etki yapar; t-PA damar endotel hücrelerinde sentezlenip fibrin ve fibrinojeni yıkar", "Her ikisi de karaciğerde sentezlenen pıhtılaşma faktörleridir"], "a": 3, "e": "Ürokinaz böbrek tübüluslarından salgılanır ve idrar yolunda fibrinolitik (pıhtı çözücü) etki yapar; t-PA ise damar endotel hücrelerinde sentez edilir ve fibrin ile fibrinojeni yıkar. Her ikisi de plazminojenin plazmine dönüşümünü aktive eder."}, {"q": "Aspirinin antiplatelet etkisi ile ilgili hangisi doğrudur?", "o": ["Düşük dozda (75-320 mg/gün) trombositlerde siklooksijenazı irreversibl inhibe eder; tek dozun etkisi yaklaşık 7 gün sürer", "Yüksek dozda (1-3 g/gün) etkilidir ve etkisi reversibldir", "ADP reseptörlerini bloke ederek agregasyonu önler", "GPIIb/IIIa reseptörlerini bloke eder ve etkisi 15 gün sürer", "Fosfodiesterazı inhibe ederek cAMP düzeyini artırır"], "a": 0, "e": "Aspirin düşük dozda (75-320 mg/gün) trombositlerde siklooksijenaz enzimini inhibe eder ve TXA2 sentezi azalır. Tek doz aspirinin yaptığı irreversibl inhibisyon yaklaşık 7 gün sürer, çünkü yeni trombositler 7 günde sentez edilir."}, {"q": "Aspirine bağlı spontan kanamanın durdurulması için ne tavsiye edilir?", "o": ["K vitamini (fitomenadion) uygulaması", "Protamin sülfat uygulaması", "Aminokaproik asit infüzyonu", "Taze donmuş plazma verilmesi", "Trombosit transfüzyonu"], "a": 4, "e": "Predispozisyon varsa aspirin spontan kanama yapabilir; bunun durdurulması için trombosit transfüzyonu tavsiye edilir. Protamin sülfat heparinin, fitomenadion ise varfarinin antidotudur."}, {"q": "Absiksimab, tirofiban ve eptifibatid ile ilgili aşağıdakilerden hangisi doğrudur?", "o": ["ADP reseptör blokörüdürler ve etkileri reversibldir", "Siklooksijenaz inhibitörüdürler, etkileri 7 gün sürer", "Fosfodiesteraz inhibitörüdürler ve baş ağrısı yaparlar", "GPIIb/IIIa reseptör antagonistidirler; trombosit agregasyonunun son basamağını irreversibl olarak inhibe ederler ve 15 gün etkilidirler", "Trombin inhibitörüdürler ve sülükten elde edilirler"], "a": 3, "e": "Fibrinojen iki ayrı trombositte GPIIb/IIIa reseptörlerine bağlanarak çapraz bağlanma ve agregasyonu sağlar. Absiksimab (Reopro), tirofiban (Aggrastat) ve eptifibatid (Integrilin) bu reseptörleri bloke ederek trombosit agregasyonunun son basamağını irreversibl olarak inhibe ederler; etkileri 15 gün sürer."}, {"q": "Aminokaproik asit ve traneksamik asit hangi grup ilaçlardır ve nerede kullanılırlar?", "o": ["Trombolitikler; akut MI tedavisinde", "Antikoagülanlar; derin ven trombozunda", "Antiplateletler; sekonder inme profilaksisinde", "Fibrinoliz inhibitörleri; aminokaproik asit hemofilili hastalarda diş çekimi ve prostatik cerrahide, traneksamik asit menstrüel kanamalarda", "Trombin inhibitörleri; kalça ve diz cerrahisi sonrasında"], "a": 3, "e": "Aminokaproik asit (Amicar) ve traneksamik asit fibrinoliz inhibitörleridir (antiplazmin ilaçlar). Aminokaproik asit oral ve parenteral olarak prostatik cerrahide, cerrahide veya hemofilili hastalarda diş çekimi esnasında kanamanın azaltılması için; traneksamik asit ise menstrüel kanamalarda kullanılır."}], L=['A','B','C','D','E'], st=[];
+function esc(s){return s;}
+function render(){
+ var w=document.getElementById('qs'); w.innerHTML=''; st=DATA.map(function(){return null;});
+ DATA.forEach(function(d,i){
+  var c=document.createElement('div'); c.className='mq'; c.id='q'+(i+1);
+  var h='<div class="mq-head"><span class="mq-num">'+(i+1)+'.</span><span class="mq-q">'+d.q+'</span></div><div class="opts">';
+  d.o.forEach(function(o,j){h+='<button class="opt" data-i="'+i+'" data-j="'+j+'"><span class="letter">'+L[j]+'</span><span>'+o+'</span></button>';});
+  h+='</div><div class="mexp"><b>Açıklama:</b> '+d.e+'</div>';
+  c.innerHTML=h; w.appendChild(c);
+ });
+ upd();
+}
+function upd(){
+ var ok=0,bad=0;
+ st.forEach(function(v){if(v===1)ok++;else if(v===0)bad++;});
+ document.getElementById('sOk').textContent='Doğru: '+ok;
+ document.getElementById('sBad').textContent='Yanlış: '+bad;
+ document.getElementById('sLeft').textContent='Kalan: '+(DATA.length-ok-bad);
+ var r=document.getElementById('result');
+ if(ok+bad===DATA.length){
+  r.classList.add('show');
+  document.getElementById('score').textContent=ok+' / '+DATA.length;
+  document.getElementById('pct').textContent='Başarı: %'+Math.round(ok*100/DATA.length);
+ } else { r.classList.remove('show'); }
+}
+document.addEventListener('click',function(e){
+ var b=e.target.closest('.opt'); if(!b)return;
+ var i=+b.dataset.i, j=+b.dataset.j;
+ if(st[i]!==null&&st[i]!==undefined)return;
+ var card=document.getElementById('q'+(i+1)), a=DATA[i].a;
+ card.querySelectorAll('.opt').forEach(function(o){
+  var k=+o.dataset.j; o.disabled=true;
+  if(k===a)o.classList.add('correct');
+  else if(k===j)o.classList.add('wrong');
+  else o.classList.add('dim');
+ });
+ card.classList.add('done');
+ st[i]=(j===a)?1:0; upd();
+});
+document.getElementById('reset').addEventListener('click',function(){
+ render(); window.scrollTo({top:0,behavior:'smooth'});
+});
+document.querySelectorAll('.tab').forEach(function(t){
+ t.addEventListener('click',function(){
+  document.querySelectorAll('.tab').forEach(function(x){x.classList.remove('on');});
+  document.querySelectorAll('.pane').forEach(function(x){x.classList.remove('on');});
+  t.classList.add('on');
+  document.getElementById(t.dataset.p).classList.add('on');
+  window.scrollTo({top:0,behavior:'instant'});
+ });
+});
+render();
+</script>
+</body>
+</html>
