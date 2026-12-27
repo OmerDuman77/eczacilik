@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Farmasötik Biyoteknoloji 5 · Monoklonal Antikorlar ve Protein Formülasyonu - Özet ve Test</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+<style>*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#f7f5f0;--card-bg:#fff;--text:#2c2c2c;--text-muted:#6b6b6b;--accent:#1a6b4e;--accent-light:#e8f5ee;--border:#e2ddd5;--answer-bg:#fdf8f0;--answer-border:#e8c87a;--ok:#1f7a4d;--ok-bg:#d3eedd;--ok-bd:#2f9a63;--bad:#b5442d;--bad-bg:#f8d8cf;--bad-bd:#cf5a40}
+body{font-family:'Source Sans 3',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6}
+.hero{width:100%;padding:3rem 1.5rem 2rem;text-align:center;background:linear-gradient(135deg,#1a6b4e 0%,#0d3d2d 100%);color:#fff;position:relative}
+.hero h1{font-family:'Playfair Display',serif;font-size:2rem;font-weight:700}
+.hero p{font-size:1rem;opacity:.85;margin-top:.4rem}
+.back-link{display:inline-flex;align-items:center;gap:.4rem;color:rgba(255,255,255,.75);text-decoration:none;font-size:.9rem;margin-bottom:1rem}
+.back-link:hover{color:#fff}
+.tabbar{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:1px solid var(--border);box-shadow:0 2px 8px rgba(0,0,0,.04)}
+.tabbar-in{max-width:900px;margin:0 auto;display:flex;gap:.5rem;padding:.7rem 1rem}
+.tab{flex:1;padding:.7rem 1rem;border:2px solid var(--accent);border-radius:9px;background:#fff;color:var(--accent);font:600 .95rem 'Source Sans 3',sans-serif;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:.45rem}
+.tab:hover{background:var(--accent-light)}
+.tab.on{background:var(--accent);color:#fff}
+.container{max-width:900px;margin:0 auto;padding:2rem 1.5rem 4rem}
+.pane{display:none}.pane.on{display:block}
+.blk{background:var(--card-bg);border:1px solid var(--border);border-radius:14px;padding:1.5rem 1.6rem;margin-bottom:1.5rem}
+.blk h2{font-family:'Playfair Display',serif;font-size:1.4rem;color:var(--accent);border-bottom:2px solid var(--accent-light);padding-bottom:.5rem;margin-bottom:1rem}
+.blk h3{font-size:1.06rem;color:#14543d;margin:1.3rem 0 .55rem;font-weight:600}
+.blk h4{font-size:.96rem;color:#14543d;margin-bottom:.35rem;font-weight:600}
+.blk p{margin-bottom:.7rem}
+.blk ul,.blk ol{margin:0 0 .8rem 1.25rem}
+.blk li{margin-bottom:.35rem}
+.blk ul.check{list-style:none;margin-left:0}
+.blk ul.check li{padding-left:1.45rem;position:relative}
+.blk ul.check li::before{content:'\2713';position:absolute;left:0;color:var(--accent);font-weight:700}
+ol.cols{columns:2;column-gap:2rem}
+ol.bigol li{margin-bottom:.5rem}
+ul.cols{columns:2;column-gap:2rem;list-style:none;margin-left:0}
+ul.cols li{padding-left:1rem;position:relative;break-inside:avoid}
+ul.cols li::before{content:'\2022';position:absolute;left:0;color:var(--accent)}
+.tw{overflow-x:auto;margin-bottom:1rem;-webkit-overflow-scrolling:touch}
+table{width:100%;min-width:460px;border-collapse:collapse;font-size:.92rem}
+th{background:var(--accent);color:#fff;padding:.55rem .7rem;text-align:left;font-weight:600}
+td{padding:.55rem .7rem;border-bottom:1px solid var(--border);vertical-align:top}
+tbody tr:nth-child(even){background:#faf9f6}
+.key{background:var(--answer-bg);border-left:4px solid var(--answer-border);border-radius:0 8px 8px 0;padding:.85rem 1rem;margin:1rem 0;font-size:.95rem}
+.key h4{margin-bottom:.4rem}
+.warn{background:#fdeeea;border-left:4px solid var(--bad-bd);border-radius:0 8px 8px 0;padding:.85rem 1rem;margin:1rem 0;font-size:.95rem}
+.case{background:var(--accent-light);border:1px solid #bfe0cf;border-radius:10px;padding:1rem 1.1rem;margin:1rem 0}
+.case h4{color:var(--accent)}
+.formula{text-align:center;font-weight:700;font-size:1.05rem;letter-spacing:.02em;background:var(--accent-light);color:#0f4a33;border-radius:10px;padding:.9rem;margin:.9rem 0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin:.8rem 0}
+.mini{background:#faf9f6;border:1px solid var(--border);border-radius:10px;padding:.8rem .9rem;font-size:.93rem}
+.chain{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center;margin:.8rem 0}
+.chain span{background:var(--accent-light);color:#0f4a33;border-radius:20px;padding:.3rem .75rem;font-size:.85rem;font-weight:600}
+.chain span+span::before{content:'\2192 ';margin-right:.25rem;color:var(--accent);font-weight:400}
+.tag{display:inline-block;background:var(--accent);color:#fff;border-radius:5px;padding:.08rem .45rem;font-size:.78rem;font-weight:600;margin-right:.3rem}
+.note{font-size:.9rem;color:var(--text-muted);font-style:italic}
+.toc{background:var(--card-bg);border:1px solid var(--border);border-radius:14px;padding:1.2rem 1.4rem;margin-bottom:1.5rem}
+.toc h3{font-family:'Playfair Display',serif;color:var(--accent);margin-bottom:.6rem}
+.toc ol{columns:2;column-gap:2rem;margin-left:1.1rem;font-size:.93rem}
+.toc a{color:var(--text);text-decoration:none}
+.toc a:hover{color:var(--accent);text-decoration:underline}
+.controls{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin-bottom:1.5rem;position:sticky;top:3.9rem;z-index:20;background:var(--bg);padding:.8rem 0}
+.btn{padding:.55rem 1.1rem;border:2px solid var(--accent);border-radius:8px;font-weight:600;font-size:.88rem;cursor:pointer;font-family:inherit;background:#fff;color:var(--accent)}
+.btn:hover{background:var(--accent-light)}
+.pill{padding:.4rem .8rem;border-radius:20px;font-size:.85rem;font-weight:600;background:#fff;border:1px solid var(--border)}
+.pill.ok{color:var(--ok);border-color:var(--ok-bd)}
+.pill.bad{color:var(--bad);border-color:var(--bad-bd)}
+.mq{background:var(--card-bg);border:1px solid var(--border);border-radius:12px;padding:1.2rem 1.25rem 1.05rem;margin-bottom:1rem}
+.mq-head{display:flex;gap:.7rem;margin-bottom:.85rem}
+.mq-num{color:var(--accent);font-weight:700;min-width:2rem}
+.mq-q{font-weight:500}
+.opts{display:flex;flex-direction:column;gap:.45rem}
+.opt{display:flex;gap:.7rem;align-items:flex-start;text-align:left;width:100%;padding:.6rem .8rem;border:1.5px solid var(--border);border-radius:9px;background:#fff;font:400 .94rem 'Source Sans 3',sans-serif;color:var(--text);cursor:pointer;line-height:1.45}
+.opt:hover:not(:disabled){border-color:var(--accent);background:var(--accent-light)}
+.opt:disabled{cursor:default}
+.letter{flex-shrink:0;width:1.6rem;height:1.6rem;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.8rem;background:var(--accent-light);color:var(--accent)}
+.opt.correct{border-color:var(--ok-bd);background:var(--ok-bg);color:#14472e;font-weight:600}
+.opt.correct .letter{background:var(--ok);color:#fff}
+.opt.wrong{border-color:var(--bad-bd);background:var(--bad-bg);color:#6e2414}
+.opt.wrong .letter{background:var(--bad);color:#fff}
+.opt.dim{opacity:.5}
+.mexp{display:none;margin-top:.85rem;padding:.7rem .9rem;background:var(--answer-bg);border-left:3px solid var(--answer-border);border-radius:0 6px 6px 0;font-size:.91rem;color:#3d2f0a}
+.mq.done .mexp{display:block}
+.klasik-card{background:var(--card-bg);border:1px solid var(--border);border-radius:12px;margin-bottom:.85rem;overflow:hidden}
+.klasik-header{display:flex;align-items:flex-start;gap:.75rem;padding:1.05rem 1.2rem}
+.klasik-num{color:var(--accent);font-weight:700;min-width:2rem;flex-shrink:0}
+.klasik-q{flex:1;font-weight:500;line-height:1.55}
+.klasik-toggle{flex-shrink:0;padding:.35rem .75rem;border:1.5px solid #c8951a;border-radius:7px;background:#fff;color:#a07415;font:600 .78rem 'Source Sans 3',sans-serif;cursor:pointer;white-space:nowrap}
+.klasik-toggle:hover{background:#fdf3dc}
+.klasik-card.open .klasik-toggle{background:#c8951a;color:#fff}
+.klasik-answer{display:none;padding:0 1.2rem 1.1rem}
+.klasik-card.open .klasik-answer{display:block}
+.klasik-answer-inner{background:var(--answer-bg);border-left:3px solid var(--answer-border);border-radius:0 7px 7px 0;padding:.85rem 1rem;font-size:.93rem;color:#3d2f0a;line-height:1.6}
+.klasik-answer-inner ul,.klasik-answer-inner ol{margin:.4rem 0 .4rem 1.15rem}
+.klasik-answer-inner li{margin-bottom:.28rem}
+.klasik-answer-inner p{margin-bottom:.5rem}
+.klasik-answer-inner table{min-width:0}
+.klasik-answer-inner td,.klasik-answer-inner th{overflow-wrap:normal;word-break:normal;hyphens:manual}
+.result{display:none;background:var(--card-bg);border:2px solid var(--accent);border-radius:14px;padding:1.5rem;text-align:center;margin-bottom:1.5rem}
+.result.show{display:block}
+.result h3{font-family:'Playfair Display',serif;color:var(--accent);font-size:1.4rem;margin-bottom:.4rem}
+.score{font-size:2rem;font-weight:700;color:var(--accent)}
+footer{text-align:center;padding:2rem 1.5rem;color:var(--text-muted);font-size:.85rem;border-top:1px solid var(--border)}
+@media(max-width:700px){
+.klasik-header{flex-wrap:wrap;padding:.9rem 1rem}
+.klasik-q{flex:1 1 100%}
+.klasik-toggle{margin-top:.6rem}
+.klasik-toggle{margin-left:2.75rem}
+.klasik-answer{padding:0 1rem 1rem}
+.two{grid-template-columns:1fr}
+ol.cols,ul.cols,.toc ol{columns:1}
+.hero h1{font-size:1.55rem}
+.container{padding:1.25rem 1rem 3rem}
+.blk{padding:1.1rem 1rem}
+.tabbar-in{padding:.6rem .7rem;gap:.4rem}
+.tab{font-size:.88rem;padding:.6rem .5rem}
+.controls{top:3.6rem;gap:.35rem;padding:.6rem 0}
+.btn,.pill{font-size:.8rem;padding:.4rem .7rem}
+.opt{font-size:.9rem;padding:.55rem .65rem}
+table{font-size:.85rem}
+th,td{padding:.45rem .5rem}
+}
+td,th{overflow-wrap:break-word}
+</style>
+</head>
+<body>
+<div class="hero">
+  <a class="back-link" href="./">&larr; Biyoteknoloji</a>
+  <h1>Farmasötik Biyoteknoloji 5 · Monoklonal Antikorlar ve Protein Formülasyonu</h1>
+  <p>Assist. Prof. Dr. Meliha Negin &middot; Detaylı özet · 20 klasik · 40 test sorusu</p>
+</div>
+<div class="tabbar"><div class="tabbar-in">
+  <button class="tab on" data-p="pane-ozet">&#128214; Detaylı Özet</button>
+  <button class="tab" data-p="pane-klasik">&#128221; Klasik (20 soru)</button>
+  <button class="tab" data-p="pane-test">&#9999;&#65039; Test (40 soru)</button>
+</div></div>
+<div class="container">
+  <div class="pane on" id="pane-ozet"><div class="toc"><h3>İçindekiler</h3><ol><li><a href="#b1">Antikorun Yapısı ve İşlevsel Bölgeleri</a></li><li><a href="#b2">Monoklonal Antikor Nedir?</a></li><li><a href="#b3">Hibridoma Teknolojisi</a></li><li><a href="#b4">Faj Display ve Tek B Hücre Teknolojisi</a></li><li><a href="#b5">mAb Tipleri ve Uygulama Alanları</a></li><li><a href="#b6">Onaylı Monoklonal Antikorlar</a></li><li><a href="#b7">İleri mAb Formatları ve Antikor Mühendisliği</a></li><li><a href="#b8">Peptit ve Protein İlaçların Zorlukları</a></li><li><a href="#b9">Ön-Formülasyon Çalışmaları</a></li><li><a href="#b10">Formülasyon ve Yardımcı Maddeler</a></li><li><a href="#b11">Uygulama Yolları ve Protein Modifikasyonu</a></li></ol></div>
+<section class="blk" id="b1">
+<h2>1 · Antikorun Yapısı ve İşlevsel Bölgeleri</h2>
+<h3>Antikorun bölümleri</h3>
+<div class="tw"><table><thead><tr><th>Bölge</th><th>Yapı</th><th>İşlev</th></tr></thead><tbody>
+<tr><td><b>Fab</b><br>(Fragment Antigen Binding)</td><td>Hafif zincir + ağır zincirden oluşan <b>değişken bölge</b> içerir; antijen ile etkileşen <b>paratop</b> buradadır</td><td>Antijen bağlanan uçtur; <b>yüksek spesifite</b> sağlar → terapötik antikorların <b>hedef özgünlüğünü</b> belirler</td></tr>
+<tr><td><b>Fc</b><br>(Fragment Crystallizable)</td><td>Ağır zincirin <b>sabit (constant)</b> bölgesinden oluşur</td><td>Hücre yüzeyindeki reseptörlere bağlanma (<b>FcγR</b> vb.), <b>kompleman sistemini aktive etme</b>, antikorun <b>yarılanma ömrünü belirleme</b> (<b>FcRn</b> aracılığıyla)</td></tr>
+</tbody></table></div>
+<h3>İşlevsel bölgeler</h3>
+<div class="tw"><table><thead><tr><th>Bölge</th><th>Özellik</th></tr></thead><tbody>
+<tr><td><b>Değişken bölge</b></td><td>Antijen tanıma için özelleşmiştir; <b>somatik hipermutasyon ve rekombinasyon</b> ile çeşitlilik kazanır</td></tr>
+<tr><td><b>Sabit bölge</b></td><td>Antikorun <b>izotipini</b> belirler (IgG, IgM, IgA, IgE, IgD); efektör fonksiyonları yönetir (<b>ADCC, CDC, fagositoz</b>)</td></tr>
+<tr><td><b>Hinge (menteşe) bölgesi</b></td><td>Antikorun <b>"Y" kollarının esnekliğini</b> sağlar; Fab bölgelerinin antijene uyum sağlamasına izin verir</td></tr>
+</tbody></table></div>
+<h3>Terapötik kullanılan antikor parçaları</h3>
+<p>Terapötik uygulamalarda tam antikor yerine bazen <b>parçalar</b> kullanılır:</p>
+<div class="tw"><table><thead><tr><th>Parça</th><th>Açıklama</th><th>Avantaj</th></tr></thead><tbody>
+<tr><td><b>Fab</b></td><td>Tek antijen bağlama bölgesi</td><td>Daha küçük yapı, <b>doku penetrasyonu iyi</b></td></tr>
+<tr><td><b>F(ab')₂</b></td><td>İki bağlanma bölgesi içerir</td><td><b>Yarılanma ömrü daha uzun</b></td></tr>
+<tr><td><b>scFv</b></td><td>Tek zincirde değişken bölgeler</td><td>Gen terapisi, <b>CAR-T hücrelerinde</b> kullanılır</td></tr>
+<tr><td><b>Nanobody</b></td><td><b>Tek domainli</b> antikor</td><td>Çok küçük, <b>yüksek stabilite</b></td></tr>
+</tbody></table></div>
+</section>
+
+<section class="blk" id="b2">
+<h2>2 · Monoklonal Antikor Nedir?</h2>
+<div class="key"><b>Tanım:</b> Bir antijenin <b>tek bir epitopuna</b> karşı, <b>tek bir B lenfositinin</b> oluşturduğu, kimyasal olarak aynı yapıda olan antikorlardır. Monoklonal antikorlar <b>homojen</b> bir antikor topluluğudur ve her biri tek bir antijenik epitopa karşı yüksek spesifite gösterir.</div>
+<div class="two">
+<div class="mini"><h4>Avantajları</h4><p>• Yüksek özgüllük<br>• Düşük yan etki<br>• Tutarlı üretim (reprodüksiyon kolaylığı)<br>• Terapötik uygulamalara uygunluk</p></div>
+<div class="mini"><h4>Üretim temelleri</h4><p><b>Geleneksel:</b> hibridoma teknolojisi<br><b>Yeni nesil:</b> rekombinant DNA teknolojisi, transgenik hayvanlar, phage (faj) display, humanized / fully human antikor tasarımı</p></div>
+</div>
+</section>
+
+<section class="blk" id="b3">
+<h2>3 · Hibridoma Teknolojisi</h2>
+<ol>
+<li>İlgili antijenle <b>immünize edilen fare</b> öldürülür ve <b>dalağı</b> çıkarılır (dalak B lenfositleri açısından zengin bir organdır). Bu lenfositlerin büyük kısmı, antijen üzerindeki farklı <b>epitopları</b> tanıyan antikor üretme kapasitesine sahiptir</li>
+<li>İzole edilen B lenfositleri, <b>fare myeloma hücreleri</b> ile <b>polietilen glikol (PEG)</b> varlığında füzyona sokulur</li>
+<li>Oluşan <b>ölümsüz ve antikor üreten hibridoma</b> hücreleri, spesifik bir seleksiyon ortamında (<b>HAT medyası</b>) kültüre edilerek uygun hücreler seçilir</li>
+<li>Her bir hibridoma, <b>limit dilüsyon</b> ve uygun çoğaltma yöntemleriyle ayrılarak <b>tek bir klon</b> oluşturacak şekilde izole edilir</li>
+<li>Uygun klonlar seçildikten sonra biyoteknolojik yöntemlerle <b>büyük ölçekli üretime</b> alınır</li>
+</ol>
+<h3>Hibridoma kültürünün iki yolu</h3>
+<div class="tw"><table><thead><tr><th></th><th>Ascites yöntemi</th><th>Doğrudan hayvan hücre kültürü</th></tr></thead><tbody>
+<tr><td><b>Nasıl</b></td><td>Hibridomalar farenin <b>peritoneal boşluğuna</b> enjekte edilir (fare bir <b>biyoreaktör</b> gibi davranır); hücreler burada büyür ve yüksek konsantrasyonda antikor içeren <b>asitik sıvı</b> oluşur, bu sıvı toplanarak antikor elde edilir</td><td>Örnek ölçek: <b>1000 L → 100 g hücre kitlesi</b></td></tr>
+<tr><td><b>Basamaklar</b></td><td>—</td><td>Hücrelerin <b>santrifügasyonu → ultrafiltrasyon → saflaştırma → 2–4 kolonluk kromatografi</b> (iyon değiştirici, hidrofobik, <b>protein A/G</b>, jel filtrasyonu)</td></tr>
+<tr><td><b>Değerlendirme</b></td><td><b>Pahalıdır</b>; ürün <b>fare proteinleriyle kontamine</b> olur, downstream (arıtım) süreci daha karmaşıktır. <b>OKT-3</b> gibi bazı erken dönem antikorlar bu yöntemle üretilmiştir</td><td>Günümüzde endüstriyel üretim için <b>standart ve en güvenli</b> yöntemdir</td></tr>
+</tbody></table></div>
+<h3>mAb üretimini etkileyen parametreler</h3>
+<ul>
+<li><b>Hücre hattı tipi</b> (CHO, NS0, HEK293 vb.)</li>
+<li>Hücre boyutu ve <b>hücre döngüsü</b>; ürün özellikleri</li>
+<li><b>Transfeksiyon vektörü ve promoter</b> seçimi</li>
+<li>Transfeksiyon sonrası <b>klon seçimi</b> yöntemleri</li>
+<li><b>Transkripsiyon sonrası düzenlemeler (PTM):</b> glikozilasyon, disülfit bağ oluşumu, proteolitik stabilite</li>
+<li>Üretim sırasında kullanılan <b>büyüme ortamı</b>: batch, fed-batch, perfusion</li>
+</ul>
+<p class="note">Memeli hücrelerinde yüksek ekspresyon için <b>güçlü promoter/enhancer kombinasyonları</b> kullanılır; stabil klonlama ve yüksek üretim verimliliği için yaygın olarak tercih edilirler.</p>
+</section>
+
+<section class="blk" id="b4">
+<h2>4 · Faj Display ve Tek B Hücre Teknolojisi</h2>
+<h3>Faj (phage) display tekniği</h3>
+<ol>
+<li>Belirli bir antikoru kodlayan <b>gen dizisi</b>, <b>filamentli bakteriyofajın DNA'sına</b> entegre edilir</li>
+<li>Bu sayede antikor parçaları <b>faj kapsidinin yüzeyinde</b> eksprese edilir</li>
+<li>Faj, <b>E. coli</b> hücresini <b>öldürmeden</b> enfekte olur ve kendi replikasyon sistemini kullanarak çoğalır</li>
+<li>Böylece çok büyük sayıda <b>faj kitaplığı (10¹⁰'a kadar)</b> oluşturulur</li>
+<li><b>Tarama (screening)</b> yöntemleri ile antijene en iyi bağlanan fajlar seçilir</li>
+<li>Seçilen fajlardan ilgili <b>rekombinant antikor</b> elde edilir</li>
+</ol>
+<div class="key"><b>Avantajları:</b> Hibridomaya göre <b>çok daha hızlı</b> ve çok sayıda antikor üretir; yüksek özgüllükte mAb'lerin <b>in vitro</b> seçimine imkân verir; araştırma, tanı ve tedavi amaçlı rekombinant mAb üretimini kolaylaştırır. İnsan terapötiklerinde kullanılan birçok mAb (<b>adalimumab, raksibakumab, belimumab</b>) faj display ile geliştirilmiştir.</div>
+<div class="two">
+<div class="mini"><h4>3 ana antikor formatı</h4><p>Fab · scFv · <b>VHH (nanobody)</b></p></div>
+<div class="mini"><h4>4 tür antikor kütüphanesi</h4><p>Naive · Immune · Semi-synthetic · Fully synthetic</p></div>
+</div>
+<h3>Tek B hücre antikor teknolojisi</h3>
+<p>Tek bir B hücresinden <b>VH ve VL genlerinin doğrudan amplifiye edilerek</b> antikor elde edilmesine dayanır. İnsanlardan veya hayvanlardan alınan kan/lenfoid dokulardan spesifik B hücreleri izole edilir. Yöntem <b>hızlıdır</b> ve yüksek özgüllükte antikor üretmeye imkân verir.</p>
+<ol>
+<li>Spesifik B hücrelerinin periferik kandan veya lenfoid dokudan izolasyonu (<b>FACS</b> ile)</li>
+<li>Ig genleri için uygun primerlerle <b>RT-PCR</b> yapılması</li>
+<li>Ağır (<b>VH</b>) ve hafif (<b>VL</b>) zincir genlerinin amplifikasyonu ve dizilenmesi</li>
+<li>Ig genlerinin <b>ekspresyon vektörlerine</b> klonlanması</li>
+<li>Genlerin bakteriyel (<b>E. coli</b>) veya memeli sistemlerinde (<b>CHO, HEK293</b>) eksprese edilmesi</li>
+<li>Üretilen antikorların saflaştırılması ve <b>ELISA</b> gibi testlerle doğrulanması</li>
+</ol>
+</section>
+
+<section class="blk" id="b5">
+<h2>5 · mAb Tipleri ve Uygulama Alanları</h2>
+<h3>Uygulama alanları</h3>
+<ul>
+<li><b>Pasif immünizasyon</b></li>
+<li><b>Diagnostik görüntüleme:</b> kanser, enfeksiyon, kardiyovasküler hastalıklar</li>
+<li><b>Tedavi:</b> kanser, transplantasyon, otoimmün hastalıklar</li>
+<li><b>Serbest mAb</b> (mürin mAb, insan mAb) ve <b>konjuge mAb</b> (ilaç, toksin veya radyoaktif madde bağlı)</li>
+</ul>
+<h3>İnsanlaştırma derecesine göre mAb tipleri</h3>
+<div class="tw"><table><thead><tr><th>Tip</th><th>Yapı</th><th>Özellikler</th></tr></thead><tbody>
+<tr><td><b>Murine (fare)</b><br><i>-momab</i></td><td><b>%100 fare</b> proteini</td><td>Terapide sınırlı kullanılır; <b>t½ kısa</b>; insan immün sistemi tarafından hızla temizlenir; yüksek oranda <b>HAMA</b> (Human Anti-Mouse Antibody) yapar → hipersensitivite, anafilaksi</td></tr>
+<tr><td><b>Kimerik</b><br><i>-ximab</i></td><td><b>Fv bölgesi fare, Fc bölgesi insan</b>; genetik mühendislikle oluşturulur</td><td><b>Avantaj:</b> yüksek spesifite. <b>Dezavantaj:</b> <b>HACA</b> (Human Anti-Chimeric Antibody) yanıtı. Örnek: <b>infliksimab</b></td></tr>
+<tr><td><b>Humanize</b><br><i>-zumab</i></td><td>Fare antikorunun <b>yalnızca değişken bölgesindeki küçük kısımlar</b> korunur, gerisi insana çevrilir; <b>≈%90 insan</b> dizisi</td><td><b>Minimal veya hiç immünojenik cevap</b> oluşturmaz</td></tr>
+<tr><td><b>Tam insan (transgenik)</b><br><i>-umab</i></td><td>Fare immün sistemi genetik olarak modifiye edilir → <b>%100 insan</b> antikor proteini üretir</td><td><b>Çok düşük doz</b> yeterlidir; <b>yan etkisi en az</b> olan mAb tipidir</td></tr>
+</tbody></table></div>
+<h3>Konjuge mAb</h3>
+<p>Daha <b>spesifik</b> ve daha az <b>immünojeniktir</b>. Yapıda çeşitli kombinasyonlar yapılmıştır: <b>ön ilaç (ADEPT)</b>, radyoaktif izotop, immünositokin, immünotoksin, immünolipozom, hücresel immünokonjugatlar, hedefleyici molekül.</p>
+</section>
+
+<section class="blk" id="b6">
+<h2>6 · Onaylı Monoklonal Antikorlar</h2>
+<div class="tw"><table><thead><tr><th>Ürün (etken madde)</th><th>Firma</th><th>Endikasyon</th></tr></thead><tbody>
+<tr><td><b>Humira</b> (adalimumab)</td><td>Cambridge Antibody Technology / Abbott</td><td>Romatoid artrit</td></tr>
+<tr><td><b>Bexxar</b> (tositumomab)</td><td>Corixa / GlaxoSmithKline</td><td>Non-Hodgkin lenfoma</td></tr>
+<tr><td><b>Erbitux</b> (setuksimab)</td><td>ImClone / BMS / Merck</td><td>Metastatik kolorektal kanser (<b>EGFR pozitif</b>)</td></tr>
+<tr><td><b>Xolair</b> (omalizumab)</td><td>Genentech / Novartis / Tanox</td><td>Orta-ağır persistan astım</td></tr>
+<tr><td><b>Raptiva</b> (efalizumab)</td><td>Genentech / Serono</td><td>Ciddi plak psoriazis</td></tr>
+<tr><td><b>Avastin</b> (bevasizumab)</td><td>Genentech / Roche</td><td>Kolon-rektum kanseri</td></tr>
+<tr><td><b>Tysabri</b> (natalizumab)</td><td>Biogen Idec / Elan</td><td>Relapsing MS</td></tr>
+<tr><td><b>NeutroSpec</b></td><td>Palatin / Mallinckrodt</td><td>Şüpheli apandisit <b>görüntüleme</b></td></tr>
+</tbody></table></div>
+
+<h3>Transplantasyon ve kardiyoloji</h3>
+<div class="tw"><table><thead><tr><th>İlaç</th><th>Tip</th><th>Hedef</th><th>Mekanizma / kullanım</th></tr></thead><tbody>
+<tr><td><b>Muromonab-CD3 (OKT3)</b></td><td>Murine</td><td><b>CD3</b></td><td>T-hücre aktivasyonunu bloke eder, T-hücrelerini hızla azaltır → akut allograft rejeksiyonu, steroid-rezistan rejeksiyon (kullanımdan kaldırıldı)</td></tr>
+<tr><td><b>Basiliksimab (Simulect)</b></td><td>Kimerik</td><td><b>CD25 (IL-2Rα)</b></td><td>IL-2 bağlanmasını engeller → T-hücre proliferasyonu durur; rejeksiyon profilaksisi; <b>yarı ömrü 7,5 gün</b></td></tr>
+<tr><td><b>Daklizumab (Zenapax)</b></td><td>Humanize IgG1</td><td><b>CD25 (IL-2Rα)</b></td><td>Aynı mekanizma, <b>daha düşük immünojenisite</b>; <b>144 kDa</b>; (MS endikasyonu geri çekildi)</td></tr>
+<tr><td><b>Absiksimab (ReoPro)</b></td><td>Kimerik <b>Fab</b></td><td><b>GP IIb/IIIa</b></td><td>Trombosit agregasyonunu engeller; anjiyoplasti, stent — <b>çok güçlü antiplatelet</b></td></tr>
+</tbody></table></div>
+
+<h3>Onkoloji, immünoloji ve diğerleri</h3>
+<div class="tw"><table><thead><tr><th>İlaç</th><th>Tip</th><th>Hedef</th><th>Etki / kullanım</th></tr></thead><tbody>
+<tr><td><b>Bevasizumab (Avastin)</b></td><td>Humanize</td><td><b>VEGF</b></td><td>Anjiyogenezi inhibe eder; kolon-rektum, akciğer, böbrek kanseri, glioblastoma</td></tr>
+<tr><td><b>Rituksimab (Rituxan)</b></td><td>Kimerik</td><td><b>CD20</b></td><td>B-hücrelerini yok eder (<b>ADCC + CDC</b>); non-Hodgkin lenfoma, RA</td></tr>
+<tr><td><b>Efalizumab (Raptiva)</b></td><td>Humanize</td><td><b>CD11a</b></td><td>LFA-1'i bloklar → T-hücre adezyonu/aktivasyonu azalır; kronik psöriazis</td></tr>
+<tr><td><b>Omalizumab (Xolair)</b></td><td>Humanize</td><td><b>IgE</b></td><td>Serbest IgE'yi bağlar → alerjik yanıt azalır; alerjik astım</td></tr>
+<tr><td><b>Adalimumab (Humira)</b></td><td><b>Tam insan</b></td><td><b>TNF-α</b></td><td>TNF-α'yı nötralize eder, inflamasyonu azaltır; RA, psöriazis, Crohn</td></tr>
+<tr><td><b>Sertolizumab pegol</b></td><td><b>Fab–PEG (Fc yok)</b></td><td><b>TNF-α</b></td><td>TNF-α inhibisyonu; PEG ile yarı ömür uzatılmış; Crohn, RA</td></tr>
+<tr><td><b>Ranibizumab (Lucentis)</b></td><td>Humanize <b>Fab</b></td><td><b>VEGF-A</b></td><td>Neovaskülarizasyonu ve sızıntıyı azaltır; <b>maküla dejenerasyonu (AMD)</b></td></tr>
+<tr><td><b>Kaplasizumab</b></td><td><b>Nanobody</b>/Fab benzeri</td><td><b>vWF</b></td><td>vWF–trombosit etkileşimini bloklar; <b>TTP</b></td></tr>
+</tbody></table></div>
+
+<h3>Trastuzumab (Herceptin)</h3>
+<ul>
+<li>Rekombinant insan mAb; <b>HER2'nin ekstrasellüler domainine</b> bağlanır</li>
+<li><b>148 kDa</b> glikoprotein; <b>CHO hücrelerinde</b> üretilir</li>
+<li>HER2 ekspresyonu <b>meme kanserinde</b> yüksektir</li>
+<li><b>Etkileri:</b> <b>ADCC</b> ile sitotoksisite + HER2 blokajı ile <b>sitostatik</b> etki</li>
+<li><b>Farmakokinetik:</b> 10 mg → t½ <b>1–7 gün</b>; 500 mg → t½ <b>12 gün</b></li>
+<li><b>Form:</b> steril, <b>liyofilize toz</b>; <b>i.v.</b> verilir, <b>2–8 °C</b>'de saklanır; doz <b>4 mg/kg</b></li>
+</ul>
+
+<h3>Güncel kullanım alanları</h3>
+<div class="tw"><table><thead><tr><th>Monoklonal antikor</th><th>Endikasyon</th></tr></thead><tbody>
+<tr><td><b>Lekanemab (Leqembi)</b></td><td><b>Alzheimer hastalığı</b> — amiloid-β protofibrillerini hedefler, humanize mAb, i.v. uygulanır; en önemli yan etkisi <b>amiloid ilişkili görüntüleme anormallikleri (ARIA)</b>, yakın izlem gerektirir</td></tr>
+<tr><td><b>Okrelizumab</b></td><td>Multipl skleroz</td></tr>
+<tr><td><b>Atezolizumab</b></td><td>Akciğer kanseri, mesane kanseri, TNBC</td></tr>
+<tr><td><b>Nivolumab · Pembrolizumab</b></td><td>Çok sayıda kanser (melanom, akciğer, böbrek, gastro, lenfoma, endometriyal vb.)</td></tr>
+<tr><td><b>Trastuzumab · Pertuzumab · T-DM1 (Kadcyla)</b></td><td>HER2+ meme (ve mide) kanseri</td></tr>
+<tr><td><b>Rituksimab</b></td><td>CD20+ lenfomalar, lösemi, RA</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="blk" id="b7">
+<h2>7 · İleri mAb Formatları ve Antikor Mühendisliği</h2>
+<h3>Bifonksiyonel (bispesifik) antikorlar</h3>
+<p>Aynı antikor molekülünde <b>iki farklı antijen bağlanma bölgesi</b> bulunan antikorlardır; bu yapı antikorun <b>iki farklı hücreyi veya iki farklı hedefi aynı anda</b> bağlamasına izin verir.</p>
+<ul>
+<li><b>T-hücreleri ile tümör hücrelerini fiziksel olarak yakınlaştırarak</b> sitotoksik yanıt oluştururlar</li>
+<li>Sitokin salınımı artar → hedef hücrede <b>lizis</b> meydana gelir</li>
+<li><b>ADCC</b> ve ek immün hücre aktivasyonunu tetikler</li>
+<li>Örnekler: <b>emisizumab, blinatumomab, katumaksomab</b></li>
+</ul>
+<div class="key"><b>Katumaksomab</b>, klinik kullanım için onaylanan <b>ilk</b> bispesifik antikordur (<b>2009</b>, kanser hastalarında <b>malign asit</b> tedavisi).</div>
+<h3>Antikor-ilaç konjugatları (ADC)</h3>
+<p>Bir antikora <b>güçlü bir toksik ilacın bağlanmasıyla</b> oluşturulan hedefli tedavilerdir.</p>
+<div class="chain"><span>Antikor tümöre bağlanır</span><span>Hücre içine alınır</span><span>Linker parçalanır</span><span>Toksin serbestleşir</span><span>Tümör hücresi ölür</span></div>
+<p><b>Mikrotübül inhibitörü (MMAE)</b> veya <b>DNA hasarlayıcı</b> ajan içerir. Örnekler: <b>moksetumomab pasudotoks, polatuzumab vedotin, brentuksimab vedotin</b> (ayrıca T-DM1).</p>
+<h3>ADEPT — antikor yönlendirmeli enzim–ön ilaç tedavisi</h3>
+<ul>
+<li>Tümöre özgü antikora <b>kemoterapötik ilaç veya ön-ilacı aktive eden enzim</b> bağlanır</li>
+<li>Antikor–enzim kompleksi <b>birden fazla ön-ilacı katalitik olarak</b> aktive eder</li>
+<li>Aktif sitotoksik ilaç tümör hücresine <b>difüzyon veya taşıyıcılarla</b> alınır</li>
+<li>Örnek sistemler: <b>doksorubisin türevleri</b> (penisilin amidaz ile aktive), <b>5-florositozin</b> (sitozin deaminaz ile aktive), etoposid</li>
+</ul>
+<h3>Antikor geliştirme yaklaşımları</h3>
+<h4>1. Antijenleştirilmiş antikorlar</h4>
+<p>Bir mAb'nin <b>antijen gibi davranacak şekilde</b> tasarlanmasıdır (aşı benzeri yaklaşım). Antikorun <b>Fab bölgesi üzerine mikrobiyal antijen parçaları</b> eklenir. Amaç, antikorun bir kısmını "aşı" gibi davranan antijen yapısına çevirmek ve bağışıklık sisteminin daha iyi tanıyacağı antijenler üretmektir. <b>Kullanım:</b> aşı geliştirme, immün sistem eğitimi.</p>
+<h4>2. Fc bölge mühendisliği</h4>
+<p><b>Amaç:</b> ADCC'yi artırmak, kompleman aktivasyonunu artırmak veya azaltmak, <b>yarı ömrü uzatmak</b>, immün yanıtı modüle etmek. <b>Kullanım:</b> tedavi edici antikor geliştirme (mAb, ADC, immünoterapi).</p>
+<div class="tw"><table><thead><tr><th>Modifikasyon türü</th><th>Ne yapılır?</th><th>Örnek</th></tr></thead><tbody>
+<tr><td>1. Amino asit mutasyonları</td><td>Fc üzerinde <b>nokta mutasyonları</b></td><td>Obinutuzumab, atezolizumab</td></tr>
+<tr><td>2. Glikozilasyon değişiklikleri</td><td>Fc'nin <b>N-glikan yapısı</b> modifiye edilir</td><td><b>Afukozile</b> antikorlar</td></tr>
+<tr><td>3. İzotip değiştirme</td><td>Fc'nin izotipi değiştirilir (IgG1 ↔ IgG4)</td><td>IgG1: okrelizumab / IgG4: pembrolizumab</td></tr>
+<tr><td>4. Fc'ye füzyon protein ekleme</td><td>Fc'ye reseptör veya ligand füzyonu</td><td><b>Etanersept</b></td></tr>
+<tr><td>5. Fc'nin çıkarılması</td><td>Antikor <b>Fab veya scFv</b> formatına dönüştürülür</td><td>Sertolizumab pegol</td></tr>
+<tr><td>6. Kimyasal modifikasyon</td><td><b>PEG</b> veya benzeri polimer eklenir</td><td>PEG-modifiye antikorlar</td></tr>
+</tbody></table></div>
+<h3>Stereo-spesifik antikorlar</h3>
+<p>Antijenleri <b>üç boyutlu (3D) uzaysal yapısına göre</b> tanıyan yüksek özgüllüklü monoklonal antikorlardır.</p>
+<ul class="check">
+<li>Yan hedeflere bağlanma riski düşüktür (yüksek özgüllük)</li>
+<li><b>Mutasyona uğramış</b> hedeflerin 3D yapısını daha iyi tanıyabilir</li>
+<li>Kanser ve immünoterapide <b>daha az yan etki</b> potansiyeli</li>
+</ul>
+<p>Örnekler: <b>trastuzumab, omalizumab, rituksimab, adalimumab</b>.</p>
+<div class="key"><b>Geleceğin terapötikleri:</b> Stereospesifik hedefleme yeni nesil mAb geliştirilmesini mümkün kılar; hedef antijenlerin 3D yapısını tanıyan antikorlar daha seçici tedaviler sağlayabilir. Bu yaklaşım yeni tip <b>bispesifik</b> ve <b>katalitik</b> antikorların geliştirilmesinde de kullanılabilir.</div>
+</section>
+
+<section class="blk" id="b8">
+<h2>8 · Peptit ve Protein İlaçların Zorlukları</h2>
+<div class="warn"><b>Proteinlerin zorlukları:</b> Yapıları <b>büyük ve komplekstir</b>; in vitro/in vivo <b>stabiliteleri düşüktür</b>; <b>yarılanma ömürleri kısadır</b>; <b>absorpsiyonları zayıftır</b>; <b>mikrobiyal üremeye açıktırlar</b>; <b>gelişmiş analitik yöntem</b> isterler.</div>
+<h3>Formülasyon tasarımında dikkat edilecekler</h3>
+<ul>
+<li>Tüm maddeler <b>güvenli/onaylı</b> olmalıdır</li>
+<li><b>Global kullanım</b> gözetilmelidir</li>
+<li><b>İmmün yanıt ve saflık</b> kritiktir; <b>impürite yüküne</b> dikkat edilmelidir</li>
+<li>Stabilite <b>üretim + ambalajlama</b> ile belirlenir</li>
+</ul>
+</section>
+
+<section class="blk" id="b9">
+<h2>9 · Ön-Formülasyon Çalışmaları</h2>
+<div class="key"><b>Tanım:</b> Proteinlerin <b>eksipiyan varlığında veya yokluğunda</b> fiziksel ve kimyasal özelliklerinin değerlendirilmesidir. Çalışmalar sırasında proteinin <b>kimyasal bütünlüğü, konformasyonel yapısı ve stabilitesi</b> incelenir. <b>Sıcaklık, pH, iyonik kuvvet</b> gibi çevresel faktörlerin etkisi analiz edilerek protein için bir <b>stabilite haritası</b> oluşturulur.</div>
+<p>Bu veriler şunlara temel oluşturur: final farmasötik şeklin belirlenmesi, <b>eksipiyan kompozisyonunun seçimi</b>, uygun <b>kap–kapak sisteminin</b> tayini, <b>stabilite koşullarının</b> oluşturulması.</p>
+<h3>Değerlendirilen fizikokimyasal özellikler</h3>
+<ul class="cols">
+<li>Çözünürlük</li><li>Stabilite</li><li>Polimorfizm</li><li>Partikül boyutu</li>
+<li>Erime noktası</li><li>Yoğunluk</li><li>Aktif madde–eksipiyan uyumu</li><li>Akış özellikleri</li>
+</ul>
+<h3>Yapısal analizler</h3>
+<p>Proteinlerin kompleks yapıları (<b>primer, sekonder, tersiyer, kuaterner</b>) ve yüksek molekül ağırlıkları nedeniyle çok sayıda analitik teknik kullanılır:</p>
+<div class="tw"><table><thead><tr><th>Teknik</th><th>Ne için</th></tr></thead><tbody>
+<tr><td><b>UV spektroskopisi, CD, FT-IR</b></td><td><b>Sekonder</b> yapı analizi</td></tr>
+<tr><td><b>Yakın UV, floresans spektroskopisi</b></td><td><b>Tersiyer</b> yapı analizi</td></tr>
+<tr><td><b>SEC, analitik santrifüj, DLS</b> (ışık saçılımı)</td><td><b>Oligomerler ve potansiyel agregasyonun</b> belirlenmesi</td></tr>
+</tbody></table></div>
+<h3>Molekülün zayıf noktalarının belirlenmesi</h3>
+<ul>
+<li>Molekülün <b>stres koşullarında</b> fiziksel ve kimyasal parçalanmaya duyarlılığı değerlendirilir</li>
+<li><b>Konformasyonel değişikliklerin</b> tespiti daha zordur</li>
+<li>Proteinlerin <b>katlanmış/katlanmamış (folding–unfolding)</b> durumlarının belirlenmesinde <b>termodinamik analizler</b> yararlıdır</li>
+</ul>
+<h3>En sık görülen kimyasal parçalanma tipleri</h3>
+<ul class="cols">
+<li><b>Deamidasyon</b></li><li>Peptit bağının yarılması</li><li>Tiol–disülfit değişimleri</li>
+<li><b>Metiyonin ve sistein oksidasyonu</b></li><li>Triptofan, tirozin, sistein fotodegradasyonu</li><li>Amino gruplarından <b>glikasyon</b></li>
+</ul>
+<h3>Karar noktaları</h3>
+<ul>
+<li>Proteinde <b>dayanıksız bir rezidü</b> varsa mutasyonel değişim düşünülebilir; ancak <b>immün yanıt artma riski</b> vardır</li>
+<li>Proteinin <b>spesifik bağlanma bölgeleri</b> varsa bunların hızla karakterize edilmesi gerekir</li>
+<li>Stabilite veya biyoyararlanım amacıyla <b>yapısal modifikasyon</b> yapılırsa, tüm ön-formülasyon çalışmaları <b>yeni aday protein için yeniden</b> yapılır</li>
+<li>Sorulacak sorular: Protein stabilitesi artırılmalı mı? <b>Liyofilizasyon</b> gerekli mi? Yeni bir <b>taşıyıcı sistem</b> gerekir mi?</li>
+</ul>
+<h3>Agregasyon</h3>
+<div class="warn">Formülasyon sırasında (özellikle <b>liyofilizasyonda</b>) artabilir; <b>biyolojik aktiviteyi düşürür, immünojenisiteyi artırır</b>.<br>
+Endüstriyel ölçekte fermentasyon ve saflaştırma uygulanırken proteinin <b>folding durumunu koruması</b> kritiktir. Özellikle <b>unfolded / kısmen folded → refolding</b> geçişi sırasında <b>agregasyon ile doğru katlanma arasında ciddi bir yarış</b> vardır.</div>
+<div class="two">
+<div class="mini"><h4>Formülasyon öncesi bilinmesi gerekenler</h4><p>Boyut · kuaterner yapı · asosiyasyon/agregasyon davranışı · konformasyonel stabilite · kimyasal bütünlük</p></div>
+<div class="mini"><h4>Ön-formülasyonda değerlendirilenler</h4><p>Stabiliteyi izlemek için <b>basit, güvenilir analitik yöntemler</b>; çözelti formu için optimum <b>sıcaklık, pH, tampon, tuz ve surfaktan</b>; protein konsantrasyonunun stabiliteye etkisi; katı formülasyonda <b>dondurma ve kurutma</b> koşulları; son olarak <b>uygulama yolu</b></p></div>
+</div>
+</section>
+
+<section class="blk" id="b10">
+<h2>10 · Formülasyon ve Yardımcı Maddeler</h2>
+<h3>Formülasyon geliştirme</h3>
+<ul>
+<li>Geliştirme sırasında <b>impürite, stabilite, çözünürlük ve viskozite</b> sorunları değerlendirilir</li>
+<li>Protein ürünler <b>parenteral</b> ve diğer yollarla (oral, nazal, oküler) uygulanan formlara ayrılır</li>
+<li>Yardımcı maddeler; <b>stabiliteyi artırmak</b>, dozaj şeklinin üretimine yardımcı olmak ve <b>uygulama sırasındaki ağrıyı azaltmak</b> için seçilir</li>
+<li><b>Yüksek verimli tarama (HTS)</b> ile çok sayıda formülasyon hızla test edilir</li>
+<li>Analitik yöntemlerle (<b>DLS, DSC, ITC, UV-vis, floresans, CD</b>) fizikokimyasal karakterizasyon yapılır</li>
+</ul>
+<p class="note">Formülasyon geliştirmede üç eksen izlenir: <b>fiziksel stabilite</b> (agregasyon, adsorpsiyon, konformasyonel değişiklikler), <b>kimyasal stabilite</b> (oksidasyon, deamidasyon, glikasyon, disülfit karışması, hidroliz, peptit fragmentasyonu, asetilasyon) ve <b>biyolojik aktivite</b> (immünojenisite, etkinlik, toksisite, güvenlilik).</p>
+<h3>Eksipiyan, çözünebilirlik ve ambalaj</h3>
+<ul>
+<li>Eksipiyanlar <b>stabiliteyi, saflığı ve biyolojik etkiyi doğrudan</b> etkiler; <b>bazıları toksik</b> olabilir</li>
+<li><b>Parenteral</b> formlarda kullanılabilecek eksipiyan sayısı <b>sınırlıdır</b>; protein–eksipiyan etkileşimi dikkate alınmalıdır</li>
+<li>Protein çözünebilirliği <b>pH, tuz, eksipiyan tipi</b> gibi faktörlerden etkilenir; <b>raf ömrü boyunca değişmemeli</b> ve agregasyona yol açmamalıdır</li>
+<li>Çözücü olarak genellikle <b>polihidrik alkoller</b> (gliserol, sorbitol, eritritol) kullanılır</li>
+<li>Ambalajda <b>Tip I cam</b> tercih edilmeli; <b>elastomer kapak</b> seçimi önemlidir</li>
+<li>Tamponlar pH'yı stabilize eder: <b>asetat, sitrat, histidin, fosfat, Tris, glisin</b> geniş pH aralığında etkindir</li>
+</ul>
+<h3>Tipik sorunlar</h3>
+<p>Monoklonal antikorlar, <b>IFN, PEG-GCSF</b> gibi ürünlerde <b>jel oluşumu, kristallenme ve pH değişimleri</b> görülebilir; saklama ve dondurma sırasında <b>degradasyon ve agregasyon</b> gelişebilir.</p>
+<h3>Yardımcı madde grupları</h3>
+<div class="tw"><table><thead><tr><th>Grup</th><th>Örnekler</th><th>İşlev / dikkat</th></tr></thead><tbody>
+<tr><td><b>Amino asitler</b></td><td>Histidin, arginin, glisin</td><td>Stabiliteyi artırır; <b>adsorpsiyonu ve sıcaklık-bağımlı denatürasyonu azaltır</b>. <b>Histidin ve metiyonin</b> antioksidan ve tamponlayıcı etki gösterir</td></tr>
+<tr><td><b>Osmolitler ve şekerler</b></td><td>Trehaloz, sorbitol, mannitol, glukoz, laktoz</td><td>Çözünürlük ve stabiliteyi artırır; <b>yüksek konsantrasyonda dikkat gerektirir</b></td></tr>
+<tr><td><b>Proteinler ve polimerler</b></td><td>HSA, jelatin, PVP, PEG</td><td><b>Adsorpsiyonu azaltır</b></td></tr>
+<tr><td><b>Tuzlar</b></td><td>—</td><td><b>Tonisiteyi</b> ayarlar; stabiliteye göre seçilir. Konsantrasyona bağlı <b>korozif veya destabilizan</b> olabilir; liyofilizasyonda <b>Tg'yi düşürebilir</b></td></tr>
+<tr><td><b>Yüzey etken maddeler</b></td><td><b>Polisorbat 20 / 80</b></td><td>Adsorpsiyonu ve <b>yüzeyde denatürasyonu</b> azaltır; konsantrasyona bağlı etkiler gösterir, bekleme ve filtrasyon sırasında <b>degradasyon/misel oluşumu</b> olabilir</td></tr>
+<tr><td><b>Kelat oluşturucular ve antioksidanlar</b></td><td>EDTA, DTPA, amino asitler (His, Met)</td><td><b>Metal iyonlarını bağlayarak oksidasyonu azaltır</b>. <b>Askorbik asit ve glutatyon protein stabilitesini olumsuz etkileyebilir</b></td></tr>
+<tr><td><b>Koruyucular</b></td><td><b>Benzil alkol, m-krezol, fenol</b></td><td>Mikroorganizma üremesini engeller; ancak <b>agregasyon ve stabilite sorunlarına</b> yol açabilir. Bu nedenle <b>liyofilize ürünlerde koruyucu, rekonstitüsyon çözeltisine eklenir</b></td></tr>
+</tbody></table></div>
+<p class="note">Tipik bir protein formülasyonunun bileşenleri — <b>sıvı formülasyonda:</b> tamponlayıcı ajan, tonisite düzenleyici, noniyonik surfaktan, antioksidan, antimikrobiyal ajan; <b>liyofilize formülasyonda:</b> ayrıca <b>bulking agent, krioprotektan ve liyoprotektan</b>.</p>
+</section>
+
+<section class="blk" id="b11">
+<h2>11 · Uygulama Yolları ve Protein Modifikasyonu</h2>
+<h3>Neden parenteral form?</h3>
+<div class="two">
+<div class="mini"><h4>Üstünlükler</h4><p>• <b>Hızlı ve tam etki</b><br>• Küçük dozlarla etkinlik<br>• <b>İlk geçiş etkisinden korunma</b></p></div>
+<div class="mini"><h4>Sakıncalar</h4><p>• Doz aşımı riski / <b>doku nekrozu</b><br>• Lokal doku reaksiyonları ve hipersensitivite<br>• Enjeksiyonla ilgili <b>uyumsuzluk ve konfor sorunu</b></p></div>
+</div>
+<p><b>Parenteral süspansiyonlar neden tercih edilir?</b> Peptit ve proteinlerin <b>çözünürlüğü yetersiz</b> ise veya çözelti formülasyonunda sorun çıkıyorsa; <b>stabiliteyi artırmak</b> amacıyla; <b>salımı kontrol etmek veya geciktirmek</b> için.</p>
+<h3>Oral formülasyon</h3>
+<ul>
+<li><b>Mide asidinde</b> hızla parçalanırlar</li>
+<li><b>Sindirim enzimleri</b> (pepsin, tripsin, kimotripsin) proteini tamamen degradasyona uğratır</li>
+<li>Bağırsak epitelinden geçişleri zayıftır → <b>büyük molekül, düşük permeabilite</b></li>
+<li>Biyoyararlanım çok düşüktür (genelde <b>%1'in altında</b>)</li>
+</ul>
+<p><b>Emilimi artırmak için:</b> koruyucu kaplama sistemleri, <b>enzim inhibitörleri</b>, <b>permeabilite artırıcılar</b>, nanopartiküller / lipit taşıyıcılar.</p>
+<h3>Neden pulmoner uygulama?</h3>
+<ul class="check">
+<li>Geniş emilim yüzeyi (<b>≈100 m²</b>)</li>
+<li><b>İnce epitel bariyeri</b> → hızlı absorpsiyon</li>
+<li><b>İlk geçiş etkisi yok</b></li>
+<li>Enjeksiyona alternatif, <b>non-invaziv</b> bir yol</li>
+<li>Protein/peptit ilaçlar için <b>yüksek biyoyararlanım potansiyeli</b></li>
+</ul>
+<p class="note">Protein ilaçlar için non-invaziv taşıyıcı sistemler: <b>nanopartiküller, lipozomlar, niyozomlar, diskozomlar, dendrimerler, nanowafer ve hidrojeller</b>; yollar: oküler, nazal, oral, pulmoner, transdermal ve rektal.</p>
+<h3>Peptit/protein özelliklerinin modifiye edilmesi</h3>
+<p><b>Amaçlar:</b> stabiliteyi artırmak, <b>membran permeabilitesini</b> yükseltmek, <b>immün yanıtı azaltmak</b>.<br>
+<b>Yöntemler:</b> fonksiyonel grup ekleme, <b>polimer konjugasyonu</b> (ör. PEG).</p>
+<div class="key"><b>PEGilasyon:</b> Proteine PEG'in <b>kovalent</b> bağlanmasıdır. Sonuçları: <b>immün yanıt azalır</b>, <b>enzimatik stabilite artar</b>, <b>t½ uzar</b>, <b>emilim ve biyoyararlanım yükselir</b>.</div>
+<h3>Beyne protein uygulama — hastalık alanları</h3>
+<div class="tw"><table><thead><tr><th>Alan</th><th>Ajanlar</th></tr></thead><tbody>
+<tr><td><b>Beyin kanserleri</b></td><td>IL-18 inhibitörleri, <b>TGF-β antagonistleri</b>, MIP</td></tr>
+<tr><td><b>Nörodejeneratif hastalıklar</b></td><td><b>Alzheimer → NGF</b>; vazoaktif intestinal peptit; <b>Parkinson → glial kaynaklı nörotrofik faktör (GDNF)</b>; BDNF, IGF, SOD</td></tr>
+</tbody></table></div>
+</section>
+</div>
+  <div class="pane" id="pane-klasik">
+    <div class="controls"><button class="btn" id="kAll">&#9660; Tümünü Aç</button><span class="pill">20 açık uçlu soru</span></div>
+    <div class="klasik-card"><div class="klasik-header"><span class="klasik-num">1.</span><span class="klasik-q">Antikorun Fab ve Fc bölgelerini yapı ve işlev yönünden karşılaştırınız.</span><button class="klasik-toggle">Cevabı Gör</button></div><div class="klasik-answer"><div class="klasik-answer-inner"><p><b>Fab (Fragment Antigen Binding):</b> Antijen bağlanan uçtur. Hafif zincir + ağır zincirden oluşan <b>değişken bölge</b> içerir; antijenle etkileşen <b>paratop</b> buradadır. Yüksek spesifite sağlar ve terapötik antikorların <b>hedef özgünlüğünü</b> belirler.</p>
+<p><b>Fc (Fragment Crystallizable):</b> Ağır zincirin <b>sabit (constant)</b> bölgesinden oluşur. Üç temel işlevi vardır:</p>
+<ul><li>Hücre yüzeyindeki reseptörlere bağlanma (FcγR vb.)</li>
+<li>Kompleman sistemini aktive etme</li>
+<li>Antikorun <b>yarılanma ömrünü belirleme</b> (FcRn aracılığıyla)</li></ul>
+<p>Ayrıca <b>hinge (menteşe)</b> bölgesi antikorun "Y" kollarının esnekliğini sağlar ve Fab bölgelerinin antijene uyum sağlamasına izin verir.</p></div></div></div>
+    <div class="klasik-card"><div class="klasik-header"><span class="klasik-num">2.</span><span class="klasik-q">Antikorun değişken ve sabit bölgelerinin işlevleri nelerdir?</span><button class="klasik-toggle">Cevabı Gör</button></div><div class="klasik-answer"><div class="klasik-answer-inner"><p><b>Değişken bölge:</b> Antijen tanıma için özelleşmiştir. <b>Somatik hipermutasyon ve rekombinasyon</b> ile çeşitlilik kazanır.</p>
+<p><b>Sabit bölge:</b> Antikorun <b>izotipini</b> belirler (IgG, IgM, IgA, IgE, IgD) ve <b>efektör fonksiyonları</b> yönetir: ADCC, CDC ve fagositoz.</p></div></div></div>
+    <div class="klasik-card"><div class="klasik-header"><span class="klasik-num">3.</span><span class="klasik-q">Terapötik uygulamalarda tam antikor yerine kullanılan antikor parçalarını ve avantajlarını yazınız.</span><button class="klasik-toggle">Cevabı Gör</button></div><div class="klasik-answer"><div class="klasik-answer-inner"><div class="tw"><table><thead><tr><th>Parça</th><th>Açıklama</th><th>Avantaj</th></tr></thead><tbody>
+<tr><td>Fab</td><td>Tek antijen bağlama bölgesi</td><td>Daha küçük yapı, doku penetrasyonu iyi</td></tr>
+<tr><td>F(ab')₂</td><td>İki bağlanma bölgesi içerir</td><td>Yarılanma ömrü daha uzun</td></tr>
+<tr><td>scFv</td><td>Tek zincirde değişken bölgeler</td><td>Gen terapisi ve CAR-T hücrelerinde kullanılır</td></tr>
+<tr><td>Nanobody</td><td>Tek domainli antikor</td><td>Çok küçük, yüksek stabilite</td></tr>
+</tbody></table></div></div></div></div>
+    <div class="klasik-card"><div class="klasik-header"><span class="klasik-num">4.</span><span class="klasik-q">Monoklonal antikoru tanımlayınız ve avantajlarını sıralayınız.</span><button class="klasik-toggle">Cevabı Gör</button></div><div class="klasik-answer"><div class="klasik-answer-inner"><p><b>Tanım:</b> Bir antijenin <b>tek bir epitopuna</b> karşı, <b>tek bir B lenfositinin</b> oluşturduğu, kimyasal olarak aynı yapıda olan antikorlardır. Tek bir B-hücresi klonundan türerler ve <b>homojen</b> bir antikor topluluğu oluştururlar.</p>
+<p><b>Avantajları:</b></p>
+<ul><li>Yüksek özgüllük</li><li>Düşük yan etki</li><li>Tutarlı üretim (reprodüksiyon kolaylığı)</li><li>Terapötik uygulamalara uygunluk</li></ul>
+<p><b>Üretim yöntemleri:</b> geleneksel olarak hibridoma teknolojisi; yeni nesil olarak rekombinant DNA teknolojisi, transgenik hayvanlar, faj display ve humanized/fully human antikor tasarımı.</p></div></div></div>
+    <div class="klasik-card"><div class="klasik-header"><span class="klasik-num">5.</span><span class="klasik-q">Hibridoma teknolojisinin basamaklarını sırasıyla açıklayınız.</span><button class="klasik-toggle">Cevabı Gör</button></div><div class="klasik-answer"><div class="klasik-answer-inner"><ol>
+<li>İlgili antijenle <b>immünize edilen fare</b> öldürülür ve <b>dalağı</b> çıkarılır; dalak B lenfositleri açısından zengin bir organdır ve bu lenfositlerin büyük kısmı antijenin farklı epitoplarını tanıyan antikor üretme kapasitesine sahiptir.</li>
+<li>İzole edilen B lenfositleri <b>fare myeloma hücreleri</b> ile <b>polietilen glikol (PEG)</b> varlığında füzyona sokulur.</li>
+<li>Oluşan <b>ölümsüz ve antikor üreten hibridoma</b> hücreleri, <b>HAT medyası</b> adı verilen spesifik seleksiyon ortamında kültüre edilerek uygun hücreler seçilir.</li>
+<li>Her bir hibridoma, <b>limit dilüsyon</b> ve uygun çoğaltma yöntemleriyle ayrılarak <b>tek bir klon</b> oluşturacak şekilde izole edilir.</li>
+<li>Uygun klonlar seçildikten sonra biyoteknolojik yöntemlerle <b>büyük ölçekli üretime</b> alınır.</li>
+</ol></div></div></div>
+    <div class="klasik-card"><div class="klasik-header"><span class="klasik-num">6.</span><span class="klasik-q">Hibridoma kültürünün iki yöntemini (ascites ve doğrudan hücre kültürü) karşılaştırınız.</span><button class="klasik-toggle">Cevabı Gör</button></div><div class="klasik-answer"><div class="klasik-answer-inner"><p><b>1. Ascites yöntemi:</b> Hibridomalar farenin <b>peritoneal boşluğuna</b> enjekte edilir; fare bir biyoreaktör gibi davranır. Hücreler burada büyür ve yüksek konsantrasyonda antikor içeren <b>asitik sıvı</b> oluşur; bu sıvı toplanarak antikor elde edilir.<br>
+<b>Dezavantajları:</b> pahalıdır; ürün <b>fare proteinleriyle kontamine</b> olur, dolayısıyla downstream (arıtım) süreci daha karmaşıktır. OKT-3 gibi bazı erken dönem antikorlar bu yöntemle üretilmiştir.</p>
+<p><b>2. Doğrudan hayvan hücre kültürü:</b> Örnek ölçek 1000 L → 100 g hücre kitlesi. Basamaklar: hücrelerin <b>santrifügasyonu → ultrafiltrasyon → saflaştırma → 2–4 kolonluk kromatografi</b> (iyon değiştirici, hidrofobik, protein A/G, jel filtrasyonu).<br>
+Bu yöntem günümüzde endüstriyel üretim için <b>standart ve en güvenli</b> yöntemdir.</p></div></div></div>
+    <div class="klasik-card"><div class="klasik-header"><span class="klasik-num">7.</span><span class="klasik-q">Monoklonal antikor üretimini etkileyen parametreleri yazınız.</span><button class="klasik-toggle">Cevabı Gör</button></div><div class="klasik-answer"><div class="klasik-answer-inner"><ul>
+<li><b>Hücre hattı tipi:</b> CHO, NS0, HEK293 vb.</li>
+<li>Hücre boyutu ve hücre döngüsü; ürün özellikleri</li>
+<li><b>Transfeksiyon vektörü ve promoter</b> seçimi</li>
+<li>Transfeksiyon sonrası <b>klon seçimi</b> yöntemleri</li>
+<li><b>Transkripsiyon sonrası düzenlemeler (PTM):</b> glikozilasyon, disülfit bağ oluşumu, proteolitik stabilite</li>
+<li>Üretim sırasında kullanılan <b>büyüme ortamı:</b> batch, fed-batch, perfusion</li>
+</ul>
+<p>Memeli hücrelerinde yüksek ekspresyon için <b>güçlü promoter/enhancer kombinasyonları</b> kullanılır; stabil klonlama ve yüksek üretim verimliliği için yaygın olarak tercih edilirler.</p></div></div></div>
+    <div class="klasik-card"><div class="klasik-header"><span class="klasik-num">8.</span><span class="klasik-q">Faj (phage) display tekniğini ve avantajlarını açıklayınız.</span><button class="klasik-toggle">Cevabı Gör</button></div><div class="klasik-answer"><div class="klasik-answer-inner"><p><b>Teknik:</b> Belirli bir antikoru kodlayan gen dizisi, <b>filamentli bakteriyofajın DNA'sına</b> entegre edilir; böylece antikor parçaları <b>faj kapsidinin yüzeyinde</b> eksprese edilir. Faj, <b>E. coli</b> hücresini <b>öldürmeden</b> enfekte eder ve kendi replikasyon sistemini kullanarak çoğalır. Böylece <b>10¹⁰'a kadar</b> faj kitaplığı oluşturulur; tarama (screening) yöntemleriyle antijene en iyi bağlanan fajlar seçilir ve bunlardan rekombinant antikor elde edilir.</p>
+<p><b>Avantajları:</b></p>
+<ul><li>Hibridomaya göre çok daha hızlı, çok sayıda antikor üretir</li>
+<li>Yüksek özgüllükte mAb'lerin <b>in vitro</b> seçimine imkân verir</li>
+<li>Araştırma, tanı ve tedavi amaçlı rekombinant mAb üretimini kolaylaştırır</li>
+<li>Hızlı ve verimli bir üretim yöntemidir</li></ul>
+<p><b>Bu yöntemle geliştirilen mAb'ler:</b> adalimumab, raksibakumab, belimumab.</p>
+<p><b>Antikor kütüphaneleri:</b> 3 ana format (Fab, scFv, VHH/nanobody) ve 4 tür kütüphane (naive, immune, semi-synthetic, fully synthetic).</p></div></div></div>
+    <div class="klasik-card"><div class="klasik-header"><span class="klasik-num">9.</span><span class="klasik-q">Tek B hücre antikor teknolojisinin basamaklarını yazınız.</span><button class="klasik-toggle">Cevabı Gör</button></div><div class="klasik-answer"><div class="klasik-answer-inner"><p>Yöntem, <b>tek bir B hücresinden VH ve VL genlerinin doğrudan amplifiye edilerek</b> antikor elde edilmesine dayanır; hızlıdır ve yüksek özgüllükte antikor üretmeye imkân verir.</p>
+<ol>
+<li>Spesifik B hücrelerinin periferik kandan veya lenfoid dokudan <b>FACS</b> ile izolasyonu</li>
+<li>Ig genleri için uygun primerlerle <b>RT-PCR</b> yapılması</li>
+<li>Ağır (<b>VH</b>) ve hafif (<b>VL</b>) zincir genlerinin amplifikasyonu ve dizilenmesi</li>
+<li>Ig genlerinin <b>ekspresyon vektörlerine</b> klonlanması</li>
+<li>Genlerin bakteriyel (E. coli) veya memeli sistemlerinde (CHO, HEK293) eksprese edilmesi</li>
+<li>Üretilen antikorların saflaştırılması ve <b>ELISA</b> gibi testlerle doğrulanması</li>
+</ol></div></div></div>
+    <div class="klasik-card"><div class="klasik-header"><span class="klasik-num">10.</span><span class="klasik-q">Murine, kimerik, humanize ve tam insan monoklonal antikorları karşılaştırınız.</span><button class="klasik-toggle">Cevabı Gör</button></div><div class="klasik-answer"><div class="klasik-answer-inner"><div class="tw"><table><thead><tr><th>Tip</th><th>Yapı</th><th>Özellik</th></tr></thead><tbody>
+<tr><td>Murine (fare)</td><td>%100 fare proteini</td><td>Terapide sınırlı kullanılır; t½ kısa, insan immün sistemi tarafından hızla temizlenir; yüksek oranda <b>HAMA</b> yanıtı → hipersensitivite, anafilaksi</td></tr>
+<tr><td>Kimerik</td><td>Fv bölgesi fare, Fc bölgesi insan</td><td>Yüksek spesifite; ancak <b>HACA</b> yanıtı görülebilir. Örnek: infliksimab</td></tr>
+<tr><td>Humanize</td><td>Fare antikorunun yalnızca değişken bölgesindeki küçük kısımlar korunur; ≈%90 insan dizisi</td><td>Minimal veya hiç immünojenik cevap oluşturmaz</td></tr>
+<tr><td>Tam insan (transgenik)</td><td>Fare immün sistemi genetik olarak modifiye edilerek %100 insan antikor proteini üretilir</td><td>Çok düşük doz yeterlidir; <b>yan etkisi en az</b> olan mAb tipidir</td></tr>
+</tbody></table></div></div></div></div>
+    <div class="klasik-card"><div class="klasik-header"><span class="klasik-num">11.</span><span class="klasik-q">Trastuzumabın (Herceptin) yapısını, etki mekanizmasını ve farmasötik özelliklerini yazınız.</span><button class="klasik-toggle">Cevabı Gör</button></div><div class="klasik-answer"><div class="klasik-answer-inner"><ul>
+<li>Rekombinant <b>insan mAb</b>'dir; <b>HER2'nin ekstrasellüler domainine</b> bağlanır.</li>
+<li><b>148 kDa</b> glikoproteindir ve <b>CHO hücrelerinde</b> üretilir.</li>
+<li>HER2 ekspresyonu <b>meme kanserinde</b> yüksektir.</li>
+<li><b>Etkileri:</b> <b>ADCC</b> ile sitotoksisite ve HER2 blokajı ile <b>sitostatik</b> etki.</li>
+<li><b>Farmakokinetik:</b> 10 mg için t½ 1–7 gün; 500 mg için t½ 12 gün.</li>
+<li><b>Form:</b> steril, <b>liyofilize toz</b>; <b>i.v.</b> uygulanır, <b>2–8 °C</b>'de saklanır, doz <b>4 mg/kg</b>.</li>
+</ul></div></div></div>
+    <div class="klasik-card"><div class="klasik-header"><span class="klasik-num">12.</span><span class="klasik-q">Transplantasyonda kullanılan monoklonal antikorları (OKT3, basiliksimab, daklizumab) hedef ve mekanizma yönünden karşılaştırınız.</span><button class="klasik-toggle">Cevabı Gör</button></div><div class="klasik-answer"><div class="klasik-answer-inner"><div class="tw"><table><thead><tr><th>İlaç</th><th>Tip</th><th>Hedef</th><th>Mekanizma / kullanım</th></tr></thead><tbody>
+<tr><td>Muromonab-CD3 (OKT3)</td><td>Murine</td><td>CD3</td><td>T-hücre aktivasyonunu bloke eder, T-hücrelerini hızla azaltır; akut allograft rejeksiyonu ve steroid-rezistan rejeksiyon</td></tr>
+<tr><td>Basiliksimab (Simulect)</td><td>Kimerik</td><td>CD25 (IL-2Rα)</td><td>IL-2 bağlanmasını engeller → T-hücre proliferasyonu durur; rejeksiyon profilaksisi; yarı ömrü 7,5 gün</td></tr>
+<tr><td>Daklizumab (Zenapax)</td><td>Humanize IgG1</td><td>CD25 (IL-2Rα)</td><td>Aynı mekanizma, daha düşük immünojenisite; 144 kDa; rejeksiyon profilaksisi</td></tr>
+</tbody></table></div></div></div></div>
+    <div class="klasik-card"><div class="klasik-header"><span class="klasik-num">13.</span><span class="klasik-q">Bifonksiyonel (bispesifik) antikorları tanımlayınız ve etki özelliklerini yazınız.</span><button class="klasik-toggle">Cevabı Gör</button></div><div class="klasik-answer"><div class="klasik-answer-inner"><p><b>Tanım:</b> Aynı antikor molekülünde <b>iki farklı antijen bağlanma bölgesi</b> bulunan antikorlardır. Bu yapı, antikorun <b>iki farklı hücreyi veya iki farklı hedefi aynı anda</b> bağlamasına izin verir.</p>
+<p><b>Genel özellikleri:</b></p>
+<ul><li>T-hücreleri ile tümör hücrelerini <b>fiziksel olarak yakınlaştırarak</b> sitotoksik yanıt oluştururlar</li>
+<li>Sitokin salınımı artar → hedef hücrede <b>lizis</b> meydana gelir</li>
+<li><b>ADCC</b> ve ek immün hücre aktivasyonunu tetikler</li></ul>
+<p><b>Örnekler:</b> emisizumab, blinatumomab, katumaksomab. <b>Katumaksomab</b>, klinik kullanım için onaylanan ilk bispesifik antikordur (2009, kanser hastalarında malign asit tedavisi).</p></div></div></div>
+    <div class="klasik-card"><div class="klasik-header"><span class="klasik-num">14.</span><span class="klasik-q">Antikor-ilaç konjugatlarının (ADC) etki basamaklarını ve örneklerini yazınız. ADEPT yaklaşımını da açıklayınız.</span><button class="klasik-toggle">Cevabı Gör</button></div><div class="klasik-answer"><div class="klasik-answer-inner"><p><b>ADC:</b> Bir antikora güçlü bir toksik ilacın bağlanmasıyla oluşturulan hedefli tedavilerdir.</p>
+<p><b>Basamaklar:</b> Antikor tümöre bağlanır → hücre içine alınır → <b>linker parçalanır</b> → toksin serbestleşir → tümör hücresi ölür. Yapıda <b>mikrotübül inhibitörü (MMAE)</b> veya <b>DNA hasarlayıcı ajan</b> bulunur.<br>
+<b>Örnekler:</b> moksetumomab pasudotoks, polatuzumab vedotin, brentuksimab vedotin, T-DM1 (Kadcyla).</p>
+<p><b>ADEPT (antikor yönlendirmeli enzim–ön ilaç tedavisi):</b> Tümöre özgü antikora kemoterapötik ilaç veya <b>ön-ilacı aktive eden enzim</b> bağlanır. Antikor–enzim kompleksi <b>birden fazla ön-ilacı katalitik olarak</b> aktive eder; aktif sitotoksik ilaç tümör hücresine difüzyon veya taşıyıcılarla alınır. Örnek sistemler: doksorubisin türevleri (penisilin amidaz ile aktive), 5-florositozin (sitozin deaminaz ile aktive), etoposid.</p></div></div></div>
+    <div class="klasik-card"><div class="klasik-header"><span class="klasik-num">15.</span><span class="klasik-q">Fc bölge mühendisliğinin amaçlarını ve modifikasyon türlerini örnekleriyle yazınız.</span><button class="klasik-toggle">Cevabı Gör</button></div><div class="klasik-answer"><div class="klasik-answer-inner"><p><b>Amaçlar:</b> ADCC'yi artırmak, kompleman aktivasyonunu artırmak veya azaltmak, <b>yarı ömrü uzatmak</b>, immün yanıtı modüle etmek. <b>Kullanım alanı:</b> tedavi edici antikor geliştirme (mAb, ADC, immünoterapi).</p>
+<div class="tw"><table><thead><tr><th>Modifikasyon</th><th>Ne yapılır?</th><th>Örnek</th></tr></thead><tbody>
+<tr><td>Amino asit mutasyonları</td><td>Fc üzerinde nokta mutasyonları</td><td>Obinutuzumab, atezolizumab</td></tr>
+<tr><td>Glikozilasyon değişiklikleri</td><td>Fc'nin N-glikan yapısı modifiye edilir</td><td>Afukozile antikorlar</td></tr>
+<tr><td>İzotip değiştirme</td><td>Fc izotipi değiştirilir (IgG1 ↔ IgG4)</td><td>IgG1: okrelizumab / IgG4: pembrolizumab</td></tr>
+<tr><td>Fc'ye füzyon protein ekleme</td><td>Fc'ye reseptör veya ligand füzyonu</td><td>Etanersept</td></tr>
+<tr><td>Fc'nin çıkarılması</td><td>Antikor Fab veya scFv formatına dönüştürülür</td><td>Sertolizumab pegol</td></tr>
+<tr><td>Kimyasal modifikasyon</td><td>PEG veya benzeri polimer eklenir</td><td>PEG-modifiye antikorlar</td></tr>
+</tbody></table></div>
+<p>Ayrıca <b>antijenleştirilmiş antikorlarda</b> mAb'nin Fab bölgesine mikrobiyal antijen parçaları eklenerek antikorun aşı gibi davranması sağlanır (kullanım: aşı geliştirme, immün sistem eğitimi).</p></div></div></div>
+    <div class="klasik-card"><div class="klasik-header"><span class="klasik-num">16.</span><span class="klasik-q">Peptit ve protein ilaçların formülasyonundaki temel zorlukları ve formülasyon tasarımında dikkat edilecek noktaları yazınız.</span><button class="klasik-toggle">Cevabı Gör</button></div><div class="klasik-answer"><div class="klasik-answer-inner"><p><b>Proteinlerin zorlukları:</b></p>
+<ul><li>Yapıları büyük ve komplekstir</li><li>İn vitro/in vivo stabiliteleri düşüktür</li><li>Yarılanma ömürleri kısadır</li><li>Absorpsiyonları zayıftır</li><li>Mikrobiyal üremeye açıktırlar</li><li>Gelişmiş analitik yöntem isterler</li></ul>
+<p><b>Formülasyon tasarımında dikkat edilecekler:</b> tüm maddeler güvenli/onaylı olmalı; global kullanım gözetilmeli; <b>immün yanıt ve saflık</b> kritiktir; <b>impürite yüküne</b> dikkat edilmeli; stabilite <b>üretim + ambalajlama</b> ile belirlenir.</p></div></div></div>
+    <div class="klasik-card"><div class="klasik-header"><span class="klasik-num">17.</span><span class="klasik-q">Ön-formülasyon çalışmalarının amacını, kapsamını ve kullanılan yapısal analiz yöntemlerini açıklayınız.</span><button class="klasik-toggle">Cevabı Gör</button></div><div class="klasik-answer"><div class="klasik-answer-inner"><p><b>Tanım ve amaç:</b> Proteinlerin eksipiyan varlığında veya yokluğunda fiziksel ve kimyasal özelliklerinin değerlendirilmesidir. Proteinin <b>kimyasal bütünlüğü, konformasyonel yapısı ve stabilitesi</b> incelenir; sıcaklık, pH ve iyonik kuvvet gibi çevresel faktörlerin etkisi analiz edilerek protein için bir <b>stabilite haritası</b> oluşturulur.</p>
+<p>Bu veriler; final farmasötik şeklin belirlenmesi, <b>eksipiyan kompozisyonunun seçimi</b>, uygun <b>kap–kapak sisteminin</b> tayini ve <b>stabilite koşullarının</b> oluşturulması için temel oluşturur.</p>
+<p><b>Yapısal analizler:</b></p>
+<ul><li><b>UV spektroskopisi, CD, FT-IR</b> → sekonder yapı analizi</li>
+<li><b>Yakın UV, floresans spektroskopisi</b> → tersiyer yapı analizi</li>
+<li><b>SEC, analitik santrifüj, DLS</b> → oligomerlerin ve potansiyel agregasyonun belirlenmesi</li></ul>
+<p>Değerlendirilen fizikokimyasal özellikler: çözünürlük, stabilite, polimorfizm, partikül boyutu, erime noktası, yoğunluk, aktif madde–eksipiyan uyumu ve akış özellikleri.</p></div></div></div>
+    <div class="klasik-card"><div class="klasik-header"><span class="klasik-num">18.</span><span class="klasik-q">Proteinlerde en sık görülen kimyasal parçalanma tiplerini yazınız ve agregasyonun önemini açıklayınız.</span><button class="klasik-toggle">Cevabı Gör</button></div><div class="klasik-answer"><div class="klasik-answer-inner"><p><b>En sık görülen kimyasal parçalanma tipleri:</b></p>
+<ul><li>Deamidasyon</li><li>Peptit bağının yarılması</li><li>Tiol–disülfit değişimleri</li><li>Metiyonin ve sistein oksidasyonu</li><li>Triptofan, tirozin, sistein fotodegradasyonu</li><li>Amino gruplarından glikasyon</li></ul>
+<p><b>Agregasyon:</b> Formülasyon sırasında, özellikle <b>liyofilizasyonda</b> artabilir. <b>Biyolojik aktiviteyi düşürür ve immünojenisiteyi artırır.</b> Endüstriyel ölçekte fermentasyon ve saflaştırma sırasında proteinin <b>folding durumunu koruması</b> kritiktir; özellikle <b>unfolded / kısmen folded → refolding</b> geçişinde agregasyon ile doğru katlanma arasında ciddi bir yarış vardır.</p></div></div></div>
+    <div class="klasik-card"><div class="klasik-header"><span class="klasik-num">19.</span><span class="klasik-q">Protein formülasyonunda kullanılan yardımcı madde gruplarını işlevleriyle birlikte yazınız.</span><button class="klasik-toggle">Cevabı Gör</button></div><div class="klasik-answer"><div class="klasik-answer-inner"><div class="tw"><table><thead><tr><th>Grup</th><th>Örnek</th><th>İşlev / dikkat</th></tr></thead><tbody>
+<tr><td>Amino asitler</td><td>Histidin, arginin, glisin</td><td>Stabiliteyi artırır, adsorpsiyonu ve sıcaklık-bağımlı denatürasyonu azaltır; histidin ve metiyonin antioksidan ve tamponlayıcı etkilidir</td></tr>
+<tr><td>Osmolitler ve şekerler</td><td>Trehaloz, sorbitol, mannitol, glukoz, laktoz</td><td>Çözünürlük ve stabiliteyi artırır; yüksek konsantrasyonda dikkat gerekir</td></tr>
+<tr><td>Proteinler ve polimerler</td><td>HSA, jelatin, PVP, PEG</td><td>Adsorpsiyonu azaltır</td></tr>
+<tr><td>Tuzlar</td><td>—</td><td>Tonisiteyi ayarlar; konsantrasyona bağlı korozif/destabilizan olabilir, liyofilizasyonda Tg'yi düşürebilir</td></tr>
+<tr><td>Yüzey etken maddeler</td><td>Polisorbat 20/80</td><td>Adsorpsiyonu ve yüzeyde denatürasyonu azaltır; bekleme ve filtrasyonda degradasyon/misel oluşumu olabilir</td></tr>
+<tr><td>Kelat oluşturucular ve antioksidanlar</td><td>EDTA, DTPA, His, Met</td><td>Metal iyonlarını bağlayarak oksidasyonu azaltır; askorbik asit ve glutatyon stabiliteyi olumsuz etkileyebilir</td></tr>
+<tr><td>Koruyucular</td><td>Benzil alkol, m-krezol, fenol</td><td>Mikroorganizma üremesini engeller; agregasyon yapabildiği için liyofilize ürünlerde rekonstitüsyon çözeltisine eklenir</td></tr>
+</tbody></table></div>
+<p>Ambalajda <b>Tip I cam</b> tercih edilmeli, elastomer kapak seçimi önemlidir. Tamponlar olarak asetat, sitrat, histidin, fosfat, Tris ve glisin geniş pH aralığında etkindir; çözücü olarak polihidrik alkoller (gliserol, sorbitol, eritritol) kullanılır.</p></div></div></div>
+    <div class="klasik-card"><div class="klasik-header"><span class="klasik-num">20.</span><span class="klasik-q">Protein ilaçların oral ve pulmoner uygulama yollarını karşılaştırınız; PEGilasyonun sonuçlarını yazınız.</span><button class="klasik-toggle">Cevabı Gör</button></div><div class="klasik-answer"><div class="klasik-answer-inner"><p><b>Oral yol:</b> Proteinler mide asidinde hızla parçalanır; sindirim enzimleri (pepsin, tripsin, kimotripsin) proteini tamamen degradasyona uğratır; bağırsak epitelinden geçişleri zayıftır (büyük molekül, düşük permeabilite) ve biyoyararlanım genellikle <b>%1'in altındadır</b>. Emilimi artırmak için koruyucu kaplama sistemleri, enzim inhibitörleri, permeabilite artırıcılar ve nanopartikül/lipit taşıyıcılar kullanılır.</p>
+<p><b>Pulmoner yol:</b> Geniş emilim yüzeyi (<b>≈100 m²</b>), ince epitel bariyeri nedeniyle hızlı absorpsiyon, <b>ilk geçiş etkisi yok</b>, enjeksiyona alternatif <b>non-invaziv</b> bir yol ve protein/peptit ilaçlar için <b>yüksek biyoyararlanım potansiyeli</b> sağlar.</p>
+<p><b>PEGilasyon:</b> Proteine PEG'in <b>kovalent</b> bağlanmasıdır. Sonuçları: immün yanıt azalır, enzimatik stabilite artar, <b>t½ uzar</b>, emilim ve biyoyararlanım yükselir. Modifikasyonun genel amaçları stabiliteyi artırmak, membran permeabilitesini yükseltmek ve immün yanıtı azaltmaktır.</p></div></div></div>
+  </div>
+  <div class="pane" id="pane-test">
+    <div class="controls">
+      <button class="btn" id="reset">&#8635; Sıfırla</button>
+      <span class="pill ok" id="sOk">Doğru: 0</span>
+      <span class="pill bad" id="sBad">Yanlış: 0</span>
+      <span class="pill" id="sLeft">Kalan: 40</span>
+    </div>
+    <div class="result" id="result">
+      <h3>Test tamamlandı</h3>
+      <div class="score" id="score"></div>
+      <p id="pct"></p>
+    </div>
+    <div id="qs"></div>
+  </div>
+</div>
+<footer>Farmasötik Biyoteknoloji 5 · Monoklonal Antikorlar ve Protein Formülasyonu &middot; Assist. Prof. Dr. Meliha Negin</footer>
+<script>
+var DATA=[{"q": "Antikorun antijen ile etkileşen paratopu hangi bölgede bulunur?", "o": ["Fc bölgesinde", "Hinge bölgesinde", "Ağır zincirin sabit bölgesinde", "Fab bölgesinin değişken kısmında", "FcRn bağlanma bölgesinde"], "a": 3, "e": "Fab (Fragment Antigen Binding) bölgesi antijen bağlanan uçtur; hafif ve ağır zincirden oluşan değişken bölge içerir ve antijenle etkileşen paratop buradadır. Yüksek spesifite sağlayarak terapötik antikorun hedef özgünlüğünü belirler."}, {"q": "Antikorun yarılanma ömrünü belirleyen bölge ve aracı reseptör hangisidir?", "o": ["Fc bölgesi – FcRn", "Fab bölgesi – FcγR", "Hinge bölgesi – kompleman C1q", "Değişken bölge – paratop", "Hafif zincir – BCR"], "a": 0, "e": "Fc (Fragment Crystallizable) bölgesi ağır zincirin sabit bölgesinden oluşur; hücre yüzeyindeki reseptörlere bağlanma (FcγR), komplemanı aktive etme ve FcRn aracılığıyla antikorun yarılanma ömrünü belirleme işlevlerini üstlenir."}, {"q": "Antikorun sabit bölgesi ile ilgili hangisi doğrudur?", "o": ["Antijen tanıma için özelleşmiştir", "Somatik hipermutasyon ile çeşitlilik kazanır", "Antikorun izotipini belirler ve ADCC, CDC, fagositoz gibi efektör fonksiyonları yönetir", "Y kollarının esnekliğini sağlar", "Paratopu içerir"], "a": 2, "e": "Sabit bölge antikorun izotipini (IgG, IgM, IgA, IgE, IgD) belirler ve efektör fonksiyonları (ADCC, CDC, fagositoz) yönetir. Antijen tanıma ve somatik hipermutasyon değişken bölgeye, esneklik ise hinge bölgesine aittir."}, {"q": "Gen terapisi ve CAR-T hücrelerinde kullanılan antikor parçası hangisidir?", "o": ["Fab", "scFv", "F(ab')₂", "Nanobody", "Fc"], "a": 1, "e": "scFv tek zincirde değişken bölgeleri taşıyan bir antikor parçasıdır ve gen terapisi ile CAR-T hücrelerinde kullanılır."}, {"q": "Tek domainli olması nedeniyle çok küçük ve yüksek stabiliteye sahip antikor parçası hangisidir?", "o": ["Nanobody", "Fab", "F(ab')₂", "scFv", "Hinge fragmanı"], "a": 0, "e": "Nanobody tek domainli bir antikordur; çok küçük yapısı ve yüksek stabilitesi ile öne çıkar. VHH formatı olarak da bilinir."}, {"q": "Monoklonal antikorun tanımı için hangisi doğrudur?", "o": ["Bir antijenin tek bir epitopuna karşı tek bir B lenfositinin oluşturduğu, kimyasal olarak aynı yapıdaki homojen antikorlar", "Bir antijenin birden çok epitopuna karşı farklı B lenfositlerinin oluşturduğu heterojen antikorlar", "Yalnızca T lenfositlerinden üretilen antikorlar", "Tüm izotipleri aynı anda içeren antikor karışımı", "Sadece Fc bölgesinden oluşan antikorlar"], "a": 0, "e": "Monoklonal antikorlar, bir antijenin tek bir epitopuna karşı tek bir B lenfositinin oluşturduğu, kimyasal olarak aynı yapıda olan antikorlardır; homojen bir antikor topluluğu oluştururlar."}, {"q": "Hibridoma teknolojisinde immünize edilen fareden hangi organ çıkarılır ve neden?", "o": ["Karaciğer – antikor sentez merkezi olduğu için", "Timus – T lenfositleri açısından zengin olduğu için", "Kemik iliği – myeloma hücreleri içerdiği için", "Lenf nodu – antijen sunan hücreler içerdiği için", "Dalak – B lenfositleri açısından zengin olduğu için"], "a": 4, "e": "İlgili antijenle immünize edilen fare öldürülür ve dalağı çıkarılır; dalak B lenfositleri açısından zengin bir organdır ve bu lenfositlerin büyük kısmı antijenin farklı epitoplarını tanıyan antikor üretme kapasitesine sahiptir."}, {"q": "Hibridoma teknolojisinde B lenfositleri ile myeloma hücrelerinin füzyonunda kullanılan madde hangisidir?", "o": ["Dimetil sülfoksit (DMSO)", "Polietilen glikol (PEG)", "Tripsin", "Polisorbat 80", "Sodyum dodesil sülfat"], "a": 1, "e": "İzole edilen B lenfositleri, fare myeloma hücreleri ile polietilen glikol (PEG) varlığında füzyona sokulur."}, {"q": "Hibridoma hücrelerinin seçildiği spesifik seleksiyon ortamı hangisidir?", "o": ["LB medyası", "MEM medyası", "SOC medyası", "HAT medyası", "Minimal medya"], "a": 3, "e": "Oluşan ölümsüz ve antikor üreten hibridoma hücreleri, HAT medyası adı verilen spesifik seleksiyon ortamında kültüre edilerek uygun hücreler seçilir."}, {"q": "Ascites yönteminin dezavantajları arasında aşağıdakilerden hangisi <b>yer almaz</b>?", "o": ["Pahalı olması", "Ürünün fare proteinleriyle kontamine olması", "Downstream (arıtım) sürecinin daha karmaşık olması", "Farenin biyoreaktör gibi kullanılması", "Günümüzde endüstriyel üretim için standart ve en güvenli yöntem olması"], "a": 4, "e": "Ascites yöntemi pahalıdır, ürün fare proteinleriyle kontamine olur ve arıtım süreci karmaşıktır. Günümüzde endüstriyel üretim için standart ve en güvenli yöntem olan, doğrudan hayvan hücre kültürüdür."}, {"q": "Rekombinant protein ekspresyonunda yaygın kullanılan hücre hatları hangileridir?", "o": ["CHO, NS0, HEK293", "E. coli, S. cerevisiae, P. pastoris", "HeLa, Vero, MDCK", "Sf9, Hi5, Tn5", "BHK, PER.C6, Jurkat"], "a": 0, "e": "Monoklonal antikor üretiminde kullanılan hücre hatları CHO, NS0 ve HEK293'tür. Memeli hücrelerinde yüksek ekspresyon için güçlü promoter/enhancer kombinasyonları kullanılır."}, {"q": "Faj display tekniğinde kullanılan konak bakteri ve fajın bu bakteriye etkisi nedir?", "o": ["E. coli; fajı öldürerek lizise uğratır", "Bacillus subtilis; sporulasyonu tetikler", "E. coli; hücreyi öldürmeden enfekte eder ve kendi replikasyon sistemiyle çoğalır", "S. cerevisiae; hücre duvarını parçalar", "CHO hücresi; genomuna entegre olur"], "a": 2, "e": "Faj display tekniğinde filamentli bakteriyofaj, E. coli hücresini öldürmeden enfekte olur ve kendi replikasyon sistemini kullanarak çoğalır."}, {"q": "Aşağıdaki monoklonal antikorlardan hangisi faj display ile geliştirilmiştir?", "o": ["Trastuzumab", "Muromonab-CD3", "Basiliksimab", "Adalimumab", "Rituksimab"], "a": 3, "e": "İnsan terapötiklerinde kullanılan adalimumab, raksibakumab ve belimumab faj display ile geliştirilmiştir."}, {"q": "Tek B hücre antikor teknolojisinde B hücrelerinin izolasyonunda ve gen amplifikasyonunda kullanılan yöntemler hangileridir?", "o": ["Limit dilüsyon ve PEG füzyonu", "FACS ve RT-PCR", "Protein A kromatografisi ve SDS-PAGE", "Faj display ve biopanning", "HAT seleksiyonu ve ELISA"], "a": 1, "e": "Spesifik B hücreleri periferik kandan veya lenfoid dokudan FACS ile izole edilir; Ig genleri için uygun primerlerle RT-PCR yapılarak VH ve VL zincir genleri amplifiye ve dizilenir."}, {"q": "Murine (fare) monoklonal antikorların en önemli sorunu nedir?", "o": ["Çok uzun yarılanma ömrü", "Hiç immünojenik olmaması", "Çok düşük doz gerektirmesi", "Fc bölgesinin bulunmaması", "HAMA (Human Anti-Mouse Antibody) yanıtı; hipersensitivite ve anafilaksi"], "a": 4, "e": "Murine mAb'ler %100 fare proteininden oluşur; t½ kısadır, insan immün sistemi tarafından hızla temizlenir ve yüksek oranda HAMA yanıtı yaparak hipersensitivite ve anafilaksiye yol açar."}, {"q": "Kimerik monoklonal antikorların yapısı ve dezavantajı için hangisi doğrudur?", "o": ["Fv bölgesi insan, Fc bölgesi fare; HAMA yanıtı", "%100 insan; HAMA yanıtı", "%90 insan dizisi; hiç immünojenik değil", "Yalnızca Fab fragmanından oluşur; HACA yanıtı", "Fv bölgesi fare, Fc bölgesi insan; HACA yanıtı"], "a": 4, "e": "Kimerik mAb'lerde Fv bölgesi fare, Fc bölgesi insandır. Avantajı yüksek spesifite, dezavantajı HACA (Human Anti-Chimeric Antibody) yanıtıdır. Örnek: infliksimab."}, {"q": "Yan etkisi en az olan ve çok düşük dozun yeterli olduğu monoklonal antikor tipi hangisidir?", "o": ["Murine mAb", "Kimerik mAb", "Tam insan (transgenik) mAb", "Humanize mAb", "Konjuge mAb"], "a": 2, "e": "Tam insan mAb'lerde fare immün sistemi genetik olarak modifiye edilir ve %100 insan antikor proteini üretilir; çok düşük doz yeterlidir ve yan etkisi en az olan mAb tipidir."}, {"q": "Trastuzumab (Herceptin) hangi hedefe bağlanır ve hangi hücre hattında üretilir?", "o": ["EGFR'nin intrasellüler domainine; E. coli", "VEGF'ye; NS0 hücreleri", "CD20'ye; HEK293 hücreleri", "HER2'nin ekstrasellüler domainine; CHO hücreleri", "TNF-α'ya; maya hücreleri"], "a": 3, "e": "Trastuzumab rekombinant insan mAb'dir; HER2'nin ekstrasellüler domainine bağlanır. 148 kDa glikoproteindir ve CHO hücrelerinde üretilir."}, {"q": "Trastuzumabın etkileri ve farmasötik özellikleri için hangisi <b>yanlıştır</b>?", "o": ["ADCC ile sitotoksisite oluşturur", "HER2 blokajı ile sitostatik etki gösterir", "10 mg dozunda yarılanma ömrü 12 gündür", "Steril liyofilize toz formundadır ve i.v. verilir", "2-8 °C'de saklanır ve dozu 4 mg/kg'dır"], "a": 2, "e": "Trastuzumabın farmakokinetiğinde 10 mg için t½ 1-7 gün, 500 mg için t½ 12 gündür. Diğer dört ifade doğrudur."}, {"q": "Absiksimab (ReoPro) hangi tip antikordur, hedefi ve kullanım alanı nedir?", "o": ["Humanize IgG1; CD25; rejeksiyon profilaksisi", "Kimerik Fab; GP IIb/IIIa; anjiyoplasti ve stent — çok güçlü antiplatelet", "Murine; CD3; akut allograft rejeksiyonu", "Tam insan; TNF-α; romatoid artrit", "Nanobody; vWF; TTP"], "a": 1, "e": "Absiksimab kimerik bir Fab fragmanıdır; GP IIb/IIIa reseptörünü hedefler, trombosit agregasyonunu engeller ve anjiyoplasti ile stent uygulamalarında çok güçlü bir antiplatelet olarak kullanılır."}, {"q": "Basiliksimab ve daklizumabın ortak hedefi ve mekanizması nedir?", "o": ["CD25 (IL-2Rα); IL-2 bağlanmasını engelleyerek T-hücre proliferasyonunu durdurur", "CD3; T-hücrelerini hızla azaltır", "CD20; B-hücrelerini yok eder", "VEGF; anjiyogenezi inhibe eder", "CD11a; T-hücre adezyonunu azaltır"], "a": 0, "e": "Hem basiliksimab (kimerik) hem daklizumab (humanize IgG1) CD25'i (IL-2Rα) hedefler; IL-2 bağlanmasını engelleyerek T-hücre proliferasyonunu durdururlar ve organ transplantı rejeksiyon profilaksisinde kullanılırlar."}, {"q": "Muromonab-CD3 (OKT3) için hangisi doğrudur?", "o": ["Humanize bir antikordur ve VEGF'yi hedefler", "Kimerik bir Fab'dır ve GP IIb/IIIa'yı bloklar", "Murine bir antikordur; CD3'ü hedefleyerek T-hücre aktivasyonunu bloke eder ve akut allograft rejeksiyonunda kullanılır", "Tam insan bir antikordur ve TNF-α'yı nötralize eder", "Bispesifik bir antikordur ve EpCAM'i hedefler"], "a": 2, "e": "Muromonab-CD3 (OKT3) murine bir antikordur; CD3'ü hedefleyerek T-hücre aktivasyonunu bloke eder ve T-hücrelerini hızla azaltır. Akut allograft rejeksiyonu ve steroid-rezistan rejeksiyonda kullanılmıştır (günümüzde kullanımdan kaldırılmıştır)."}, {"q": "Rituksimab (Rituxan) hangi antijeni hedefler ve hangi mekanizmalarla etki eder?", "o": ["CD3; apoptoz indüksiyonu", "CD25; IL-2 blokajı", "IgE; alerjik yanıtın azaltılması", "CD20; ADCC ve CDC ile B-hücrelerini yok eder", "VEGF-A; neovaskülarizasyonun azaltılması"], "a": 3, "e": "Rituksimab kimerik bir antikordur; CD20'yi hedefler ve ADCC ile CDC üzerinden B-hücrelerini yok eder. Non-Hodgkin lenfoma ve romatoid artritte kullanılır."}, {"q": "Sertolizumab pegolü diğer TNF-α inhibitörlerinden ayıran yapısal özellik nedir?", "o": ["Tam insan IgG1 olması", "Nanobody formatında olması", "Bispesifik olması", "Radyoaktif izotopla konjuge olması", "Fab–PEG yapısında olması, yani Fc bölgesinin bulunmaması"], "a": 4, "e": "Sertolizumab pegol Fab–PEG yapısındadır ve Fc bölgesi yoktur; TNF-α'yı inhibe eder, PEG ile yarı ömrü uzatılmıştır. Crohn hastalığı ve RA'da kullanılır."}, {"q": "Bifonksiyonel (bispesifik) antikorların temel özelliği nedir?", "o": ["Tek bir epitopa karşı iki özdeş bağlanma bölgesi taşımaları", "Aynı molekülde iki farklı antijen bağlanma bölgesi bulunması ve iki farklı hücreyi/hedefi aynı anda bağlayabilmeleri", "Fc bölgelerinin tamamen çıkarılmış olması", "Yalnızca radyoaktif izotopla konjuge edilmeleri", "Antijenleri yalnızca lineer dizilerine göre tanımaları"], "a": 1, "e": "Bispesifik antikorlarda aynı molekülde iki farklı antijen bağlanma bölgesi bulunur; bu yapı iki farklı hücreyi veya iki farklı hedefi aynı anda bağlamaya izin verir. T-hücreleri ile tümör hücrelerini yakınlaştırarak sitotoksik yanıt oluştururlar."}, {"q": "Klinik kullanım için onaylanan ilk bispesifik antikor hangisidir ve hangi endikasyonda onay almıştır?", "o": ["Blinatumomab; akut lenfoblastik lösemi", "Katumaksomab; 2009'da malign asit tedavisi", "Emisizumab; hemofili A", "Pembrolizumab; melanom", "Trastuzumab; HER2+ meme kanseri"], "a": 1, "e": "Katumaksomab, klinik kullanım için onaylanan ilk bispesifik antikordur; 2009'da kanser hastalarında malign asit tedavisi için onaylanmıştır."}, {"q": "Antikor-ilaç konjugatlarının (ADC) etki basamakları hangi sırayla gerçekleşir?", "o": ["Toksin serbestleşir → antikor bağlanır → hücre içine alınır → linker parçalanır", "Linker parçalanır → antikor bağlanır → toksin serbestleşir → hücre içine alınır", "Antikor tümöre bağlanır → toksin hücre dışında salınır → komşu hücreler ölür", "Enzim ön-ilacı aktive eder → antikor bağlanır → hücre ölür", "Antikor tümöre bağlanır → hücre içine alınır → linker parçalanır → toksin serbestleşir → hücre ölür"], "a": 4, "e": "ADC'lerde antikor tümöre bağlanır, hücre içine alınır, linker parçalanır, toksin serbestleşir ve tümör hücresi ölür. Yapıda mikrotübül inhibitörü (MMAE) veya DNA hasarlayıcı ajan bulunur."}, {"q": "Aşağıdakilerden hangisi bir antikor-ilaç konjugatı (ADC) <b>değildir</b>?", "o": ["Moksetumomab pasudotoks", "Polatuzumab vedotin", "Brentuksimab vedotin", "T-DM1 (Kadcyla)", "Basiliksimab (Simulect)"], "a": 4, "e": "Basiliksimab kimerik bir anti-CD25 antikorudur ve rejeksiyon profilaksisinde kullanılır; bir ADC değildir. Diğerleri antikor-ilaç konjugatlarıdır."}, {"q": "ADEPT yaklaşımının temel özelliği nedir?", "o": ["Tümöre özgü antikora ön-ilacı aktive eden enzimin bağlanması ve kompleksin birden fazla ön-ilacı katalitik olarak aktive etmesi", "Antikora radyoaktif izotop bağlanması", "Antikorun Fc bölgesine PEG eklenmesi", "Antikorun aşı gibi davranacak şekilde tasarlanması", "İki farklı antijene aynı anda bağlanma"], "a": 0, "e": "ADEPT'te tümöre özgü antikora kemoterapötik ilaç veya ön-ilacı aktive eden enzim bağlanır; antikor–enzim kompleksi birden fazla ön-ilacı katalitik olarak aktive eder. Örnekler: doksorubisin türevleri (penisilin amidaz), 5-florositozin (sitozin deaminaz)."}, {"q": "Antijenleştirilmiş antikorlarda ne yapılır ve kullanım alanı nedir?", "o": ["Fc bölgesine PEG eklenir; yarı ömür uzatılır", "Fc izotipi IgG1'den IgG4'e çevrilir; immün yanıt modüle edilir", "Fc bölgesi çıkarılarak scFv formatına dönüştürülür; doku penetrasyonu artırılır", "Antikorun Fab bölgesi üzerine mikrobiyal antijen parçaları eklenir; aşı geliştirme ve immün sistem eğitiminde kullanılır", "N-glikan yapısı afukozile edilir; ADCC artırılır"], "a": 3, "e": "Antijenleştirilmiş antikorlarda bir mAb antijen gibi davranacak şekilde tasarlanır (aşı benzeri yaklaşım); antikorun Fab bölgesi üzerine mikrobiyal antijen parçaları eklenir. Kullanım alanı aşı geliştirme ve immün sistem eğitimidir."}, {"q": "Lekanemab (Leqembi) hangi hastalıkta kullanılır ve en önemli yan etkisi nedir?", "o": ["Multipl skleroz; infüzyon reaksiyonu", "HER2+ meme kanseri; kardiyotoksisite", "Romatoid artrit; tüberküloz reaktivasyonu", "Alzheimer hastalığı; amiloid ilişkili görüntüleme anormallikleri (ARIA)", "Psöriazis; ciddi enfeksiyon"], "a": 3, "e": "Lekanemab, Alzheimer hastalığında amiloid-β protofibrillerini hedefleyen humanize bir monoklonal antikordur; intravenöz uygulanır ve en önemli yan etkisi amiloid ilişkili görüntüleme anormallikleri olup hastalar yakın izlem gerektirir."}, {"q": "Protein ilaçların formülasyonundaki zorluklar arasında aşağıdakilerden hangisi <b>yer almaz</b>?", "o": ["Yapılarının büyük ve kompleks olması", "Yarılanma ömürlerinin uzun olması", "İn vitro/in vivo stabilitelerinin düşük olması", "Absorpsiyonlarının zayıf olması", "Mikrobiyal üremeye açık olmaları"], "a": 1, "e": "Proteinlerin yarılanma ömürleri uzun değil, <b>kısadır</b>. Diğer zorluklar: büyük ve kompleks yapı, düşük stabilite, zayıf absorpsiyon, mikrobiyal üremeye açıklık ve gelişmiş analitik yöntem gerektirmeleri."}, {"q": "Ön-formülasyon çalışmalarının temel amacı nedir?", "o": ["Ürünün ticari fiyatını belirlemek", "Klinik faz III çalışmalarını planlamak", "Proteinin eksipiyan varlığında/yokluğunda fiziksel ve kimyasal özelliklerini değerlendirerek stabilite haritası oluşturmak", "Yalnızca ambalaj tasarımını yapmak", "Hücre hattı seçimini yapmak"], "a": 2, "e": "Ön-formülasyon çalışmaları, proteinlerin eksipiyan varlığında veya yokluğunda fiziksel ve kimyasal özelliklerinin değerlendirilmesidir; sıcaklık, pH ve iyonik kuvvet gibi faktörlerin etkisi analiz edilerek protein için bir stabilite haritası oluşturulur."}, {"q": "Proteinlerin sekonder yapı analizinde kullanılan yöntemler hangileridir?", "o": ["UV spektroskopisi, CD, FT-IR", "SEC, analitik santrifüj, DLS", "Yakın UV ve floresans spektroskopisi", "DSC ve ITC", "SDS-PAGE ve Western blot"], "a": 0, "e": "UV spektroskopisi, CD ve FT-IR sekonder yapı analizinde kullanılır. Yakın UV ve floresans spektroskopisi tersiyer yapı analizinde; SEC, analitik santrifüj ve DLS ise oligomerler ile potansiyel agregasyonun belirlenmesinde kullanılır."}, {"q": "Proteinlerde en sık görülen kimyasal parçalanma tipleri arasında aşağıdakilerden hangisi <b>yoktur</b>?", "o": ["Deamidasyon", "Metiyonin ve sistein oksidasyonu", "Fosforilasyon", "Tiol–disülfit değişimleri", "Amino gruplarından glikasyon"], "a": 2, "e": "En sık görülen kimyasal parçalanma tipleri deamidasyon, peptit bağının yarılması, tiol–disülfit değişimleri, metiyonin ve sistein oksidasyonu, triptofan-tirozin-sistein fotodegradasyonu ve amino gruplarından glikasyondur. Fosforilasyon bu listede yer almaz."}, {"q": "Protein agregasyonu ile ilgili hangisi doğrudur?", "o": ["Biyolojik aktiviteyi artırır, immünojenisiteyi azaltır", "Yalnızca sıvı formülasyonlarda görülür", "Refolding sırasında hiç görülmez", "Formülasyon sırasında özellikle liyofilizasyonda artabilir; biyolojik aktiviteyi düşürür ve immünojenisiteyi artırır", "Yalnızca düşük protein konsantrasyonlarında oluşur"], "a": 3, "e": "Agregasyon formülasyon sırasında, özellikle liyofilizasyonda artabilir; biyolojik aktiviteyi düşürür ve immünojenisiteyi artırır. Unfolded/kısmen folded → refolding geçişi sırasında agregasyon ile doğru katlanma arasında ciddi bir yarış vardır."}, {"q": "Protein formülasyonunda adsorpsiyonu ve sıcaklık-bağımlı denatürasyonu azaltan, ayrıca antioksidan ve tamponlayıcı etki gösteren amino asitler hangileridir?", "o": ["Histidin ve metiyonin", "Lizin ve arjinin", "Glutamat ve aspartat", "Prolin ve glisin", "Sistein ve triptofan"], "a": 0, "e": "Histidin, arginin ve glisin gibi amino asitler stabiliteyi artırır, adsorpsiyonu ve sıcaklık-bağımlı denatürasyonu azaltır. Bunlardan histidin ve metiyonin ayrıca antioksidan ve tamponlayıcı etki gösterir."}, {"q": "Polisorbat 20 ve 80'in protein formülasyonundaki işlevi nedir?", "o": ["Tonisiteyi ayarlamak", "Mikroorganizma üremesini engellemek", "Metal iyonlarını bağlamak", "pH'yı stabilize etmek", "Adsorpsiyonu ve yüzeyde denatürasyonu azaltmak"], "a": 4, "e": "Yüzey etken maddeler olan polisorbat 20/80 adsorpsiyonu ve yüzeyde denatürasyonu azaltır. Konsantrasyona bağlı etkiler gösterir; bekleme ve filtrasyon sırasında degradasyon veya misel oluşumu olabilir."}, {"q": "Proteinlerin oral biyoyararlanımı genellikle ne düzeydedir ve bunun nedenleri nelerdir?", "o": ["%50'nin üzerinde; hızlı emilim sayesinde", "%1'in altında; mide asidinde parçalanma, sindirim enzimleriyle degradasyon ve bağırsak epitelinden zayıf geçiş nedeniyle", "%20-30; yalnızca ilk geçiş etkisi nedeniyle", "%10; yalnızca düşük çözünürlük nedeniyle", "%5; yalnızca mikrobiyal degradasyon nedeniyle"], "a": 1, "e": "Proteinler mide asidinde hızla parçalanır, sindirim enzimleri (pepsin, tripsin, kimotripsin) tarafından degrade edilir ve büyük molekül/düşük permeabilite nedeniyle bağırsak epitelinden geçişleri zayıftır; biyoyararlanım genelde %1'in altındadır."}, {"q": "PEGilasyonun sonuçları arasında aşağıdakilerden hangisi <b>yanlıştır</b>?", "o": ["İmmün yanıt azalır", "Enzimatik stabilite artar", "Molekülün membran permeabilitesi tamamen ortadan kalkar", "Yarılanma ömrü uzar", "Emilim ve biyoyararlanım yükselir"], "a": 2, "e": "PEGilasyon proteine PEG'in kovalent bağlanmasıdır; immün yanıt azalır, enzimatik stabilite artar, t½ uzar ve emilim ile biyoyararlanım yükselir. Modifikasyonun amaçlarından biri zaten membran permeabilitesini yükseltmektir."}], L=['A','B','C','D','E'], st=[];
+function esc(s){return s;}
+function render(){
+ var w=document.getElementById('qs'); w.innerHTML=''; st=DATA.map(function(){return null;});
+ DATA.forEach(function(d,i){
+  var c=document.createElement('div'); c.className='mq'; c.id='q'+(i+1);
+  var h='<div class="mq-head"><span class="mq-num">'+(i+1)+'.</span><span class="mq-q">'+d.q+'</span></div><div class="opts">';
+  d.o.forEach(function(o,j){h+='<button class="opt" data-i="'+i+'" data-j="'+j+'"><span class="letter">'+L[j]+'</span><span>'+o+'</span></button>';});
+  h+='</div><div class="mexp"><b>Açıklama:</b> '+d.e+'</div>';
+  c.innerHTML=h; w.appendChild(c);
+ });
+ upd();
+}
+function upd(){
+ var ok=0,bad=0;
+ st.forEach(function(v){if(v===1)ok++;else if(v===0)bad++;});
+ document.getElementById('sOk').textContent='Doğru: '+ok;
+ document.getElementById('sBad').textContent='Yanlış: '+bad;
+ document.getElementById('sLeft').textContent='Kalan: '+(DATA.length-ok-bad);
+ var r=document.getElementById('result');
+ if(ok+bad===DATA.length){
+  r.classList.add('show');
+  document.getElementById('score').textContent=ok+' / '+DATA.length;
+  document.getElementById('pct').textContent='Başarı: %'+Math.round(ok*100/DATA.length);
+ } else { r.classList.remove('show'); }
+}
+document.addEventListener('click',function(e){
+ var b=e.target.closest('.opt'); if(!b)return;
+ var i=+b.dataset.i, j=+b.dataset.j;
+ if(st[i]!==null&&st[i]!==undefined)return;
+ var card=document.getElementById('q'+(i+1)), a=DATA[i].a;
+ card.querySelectorAll('.opt').forEach(function(o){
+  var k=+o.dataset.j; o.disabled=true;
+  if(k===a)o.classList.add('correct');
+  else if(k===j)o.classList.add('wrong');
+  else o.classList.add('dim');
+ });
+ card.classList.add('done');
+ st[i]=(j===a)?1:0; upd();
+});
+document.getElementById('reset').addEventListener('click',function(){
+ render(); window.scrollTo({top:0,behavior:'smooth'});
+});
+document.addEventListener('click',function(e){
+ var t=e.target.closest('.klasik-toggle'); if(!t)return;
+ var c=t.closest('.klasik-card'); c.classList.toggle('open');
+ t.textContent=c.classList.contains('open')?'Gizle':'Cevabı Gör';
+});
+var ka=document.getElementById('kAll');
+if(ka){ka.addEventListener('click',function(){
+ var cards=document.querySelectorAll('.klasik-card');
+ var open=document.querySelectorAll('.klasik-card.open').length<cards.length;
+ cards.forEach(function(c){
+  c.classList.toggle('open',open);
+  c.querySelector('.klasik-toggle').textContent=open?'Gizle':'Cevabı Gör';
+ });
+ ka.textContent=open?'✕ Tümünü Kapat':'▼ Tümünü Aç';
+});}
+document.querySelectorAll('.tab').forEach(function(t){
+ t.addEventListener('click',function(){
+  document.querySelectorAll('.tab').forEach(function(x){x.classList.remove('on');});
+  document.querySelectorAll('.pane').forEach(function(x){x.classList.remove('on');});
+  t.classList.add('on');
+  document.getElementById(t.dataset.p).classList.add('on');
+  window.scrollTo({top:0,behavior:'instant'});
+ });
+});
+render();
+</script>
+</body>
+</html>

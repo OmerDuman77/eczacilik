@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Farmasötik Biyoteknoloji 7 · Hücresel Tedavi, Kan Ürünleri ve Aşılar - Özet ve Test</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+<style>*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#f7f5f0;--card-bg:#fff;--text:#2c2c2c;--text-muted:#6b6b6b;--accent:#1a6b4e;--accent-light:#e8f5ee;--border:#e2ddd5;--answer-bg:#fdf8f0;--answer-border:#e8c87a;--ok:#1f7a4d;--ok-bg:#d3eedd;--ok-bd:#2f9a63;--bad:#b5442d;--bad-bg:#f8d8cf;--bad-bd:#cf5a40}
+body{font-family:'Source Sans 3',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6}
+.hero{width:100%;padding:3rem 1.5rem 2rem;text-align:center;background:linear-gradient(135deg,#1a6b4e 0%,#0d3d2d 100%);color:#fff;position:relative}
+.hero h1{font-family:'Playfair Display',serif;font-size:2rem;font-weight:700}
+.hero p{font-size:1rem;opacity:.85;margin-top:.4rem}
+.back-link{display:inline-flex;align-items:center;gap:.4rem;color:rgba(255,255,255,.75);text-decoration:none;font-size:.9rem;margin-bottom:1rem}
+.back-link:hover{color:#fff}
+.tabbar{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:1px solid var(--border);box-shadow:0 2px 8px rgba(0,0,0,.04)}
+.tabbar-in{max-width:900px;margin:0 auto;display:flex;gap:.5rem;padding:.7rem 1rem}
+.tab{flex:1;padding:.7rem 1rem;border:2px solid var(--accent);border-radius:9px;background:#fff;color:var(--accent);font:600 .95rem 'Source Sans 3',sans-serif;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:.45rem}
+.tab:hover{background:var(--accent-light)}
+.tab.on{background:var(--accent);color:#fff}
+.container{max-width:900px;margin:0 auto;padding:2rem 1.5rem 4rem}
+.pane{display:none}.pane.on{display:block}
+.blk{background:var(--card-bg);border:1px solid var(--border);border-radius:14px;padding:1.5rem 1.6rem;margin-bottom:1.5rem}
+.blk h2{font-family:'Playfair Display',serif;font-size:1.4rem;color:var(--accent);border-bottom:2px solid var(--accent-light);padding-bottom:.5rem;margin-bottom:1rem}
+.blk h3{font-size:1.06rem;color:#14543d;margin:1.3rem 0 .55rem;font-weight:600}
+.blk h4{font-size:.96rem;color:#14543d;margin-bottom:.35rem;font-weight:600}
+.blk p{margin-bottom:.7rem}
+.blk ul,.blk ol{margin:0 0 .8rem 1.25rem}
+.blk li{margin-bottom:.35rem}
+.blk ul.check{list-style:none;margin-left:0}
+.blk ul.check li{padding-left:1.45rem;position:relative}
+.blk ul.check li::before{content:'\2713';position:absolute;left:0;color:var(--accent);font-weight:700}
+ol.cols{columns:2;column-gap:2rem}
+ol.bigol li{margin-bottom:.5rem}
+ul.cols{columns:2;column-gap:2rem;list-style:none;margin-left:0}
+ul.cols li{padding-left:1rem;position:relative;break-inside:avoid}
+ul.cols li::before{content:'\2022';position:absolute;left:0;color:var(--accent)}
+.tw{overflow-x:auto;margin-bottom:1rem;-webkit-overflow-scrolling:touch}
+table{width:100%;min-width:460px;border-collapse:collapse;font-size:.92rem}
+th{background:var(--accent);color:#fff;padding:.55rem .7rem;text-align:left;font-weight:600}
+td{padding:.55rem .7rem;border-bottom:1px solid var(--border);vertical-align:top}
+tbody tr:nth-child(even){background:#faf9f6}
+.key{background:var(--answer-bg);border-left:4px solid var(--answer-border);border-radius:0 8px 8px 0;padding:.85rem 1rem;margin:1rem 0;font-size:.95rem}
+.key h4{margin-bottom:.4rem}
+.warn{background:#fdeeea;border-left:4px solid var(--bad-bd);border-radius:0 8px 8px 0;padding:.85rem 1rem;margin:1rem 0;font-size:.95rem}
+.case{background:var(--accent-light);border:1px solid #bfe0cf;border-radius:10px;padding:1rem 1.1rem;margin:1rem 0}
+.case h4{color:var(--accent)}
+.formula{text-align:center;font-weight:700;font-size:1.05rem;letter-spacing:.02em;background:var(--accent-light);color:#0f4a33;border-radius:10px;padding:.9rem;margin:.9rem 0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin:.8rem 0}
+.mini{background:#faf9f6;border:1px solid var(--border);border-radius:10px;padding:.8rem .9rem;font-size:.93rem}
+.chain{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center;margin:.8rem 0}
+.chain span{background:var(--accent-light);color:#0f4a33;border-radius:20px;padding:.3rem .75rem;font-size:.85rem;font-weight:600}
+.chain span+span::before{content:'\2192 ';margin-right:.25rem;color:var(--accent);font-weight:400}
+.tag{display:inline-block;background:var(--accent);color:#fff;border-radius:5px;padding:.08rem .45rem;font-size:.78rem;font-weight:600;margin-right:.3rem}
+.note{font-size:.9rem;color:var(--text-muted);font-style:italic}
+.toc{background:var(--card-bg);border:1px solid var(--border);border-radius:14px;padding:1.2rem 1.4rem;margin-bottom:1.5rem}
+.toc h3{font-family:'Playfair Display',serif;color:var(--accent);margin-bottom:.6rem}
+.toc ol{columns:2;column-gap:2rem;margin-left:1.1rem;font-size:.93rem}
+.toc a{color:var(--text);text-decoration:none}
+.toc a:hover{color:var(--accent);text-decoration:underline}
+.controls{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin-bottom:1.5rem;position:sticky;top:3.9rem;z-index:20;background:var(--bg);padding:.8rem 0}
+.btn{padding:.55rem 1.1rem;border:2px solid var(--accent);border-radius:8px;font-weight:600;font-size:.88rem;cursor:pointer;font-family:inherit;background:#fff;color:var(--accent)}
+.btn:hover{background:var(--accent-light)}
+.pill{padding:.4rem .8rem;border-radius:20px;font-size:.85rem;font-weight:600;background:#fff;border:1px solid var(--border)}
+.pill.ok{color:var(--ok);border-color:var(--ok-bd)}
+.pill.bad{color:var(--bad);border-color:var(--bad-bd)}
+.mq{background:var(--card-bg);border:1px solid var(--border);border-radius:12px;padding:1.2rem 1.25rem 1.05rem;margin-bottom:1rem}
+.mq-head{display:flex;gap:.7rem;margin-bottom:.85rem}
+.mq-num{color:var(--accent);font-weight:700;min-width:2rem}
+.mq-q{font-weight:500}
+.opts{display:flex;flex-direction:column;gap:.45rem}
+.opt{display:flex;gap:.7rem;align-items:flex-start;text-align:left;width:100%;padding:.6rem .8rem;border:1.5px solid var(--border);border-radius:9px;background:#fff;font:400 .94rem 'Source Sans 3',sans-serif;color:var(--text);cursor:pointer;line-height:1.45}
+.opt:hover:not(:disabled){border-color:var(--accent);background:var(--accent-light)}
+.opt:disabled{cursor:default}
+.letter{flex-shrink:0;width:1.6rem;height:1.6rem;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.8rem;background:var(--accent-light);color:var(--accent)}
+.opt.correct{border-color:var(--ok-bd);background:var(--ok-bg);color:#14472e;font-weight:600}
+.opt.correct .letter{background:var(--ok);color:#fff}
+.opt.wrong{border-color:var(--bad-bd);background:var(--bad-bg);color:#6e2414}
+.opt.wrong .letter{background:var(--bad);color:#fff}
+.opt.dim{opacity:.5}
+.mexp{display:none;margin-top:.85rem;padding:.7rem .9rem;background:var(--answer-bg);border-left:3px solid var(--answer-border);border-radius:0 6px 6px 0;font-size:.91rem;color:#3d2f0a}
+.mq.done .mexp{display:block}
+.klasik-card{background:var(--card-bg);border:1px solid var(--border);border-radius:12px;margin-bottom:.85rem;overflow:hidden}
+.klasik-header{display:flex;align-items:flex-start;gap:.75rem;padding:1.05rem 1.2rem}
+.klasik-num{color:var(--accent);font-weight:700;min-width:2rem;flex-shrink:0}
+.klasik-q{flex:1;font-weight:500;line-height:1.55}
+.klasik-toggle{flex-shrink:0;padding:.35rem .75rem;border:1.5px solid #c8951a;border-radius:7px;background:#fff;color:#a07415;font:600 .78rem 'Source Sans 3',sans-serif;cursor:pointer;white-space:nowrap}
+.klasik-toggle:hover{background:#fdf3dc}
+.klasik-card.open .klasik-toggle{background:#c8951a;color:#fff}
+.klasik-answer{display:none;padding:0 1.2rem 1.1rem}
+.klasik-card.open .klasik-answer{display:block}
+.klasik-answer-inner{background:var(--answer-bg);border-left:3px solid var(--answer-border);border-radius:0 7px 7px 0;padding:.85rem 1rem;font-size:.93rem;color:#3d2f0a;line-height:1.6}
+.klasik-answer-inner ul,.klasik-answer-inner ol{margin:.4rem 0 .4rem 1.15rem}
+.klasik-answer-inner li{margin-bottom:.28rem}
+.klasik-answer-inner p{margin-bottom:.5rem}
+.klasik-answer-inner table{min-width:0}
+.klasik-answer-inner td,.klasik-answer-inner th{overflow-wrap:normal;word-break:normal;hyphens:manual}
+.result{display:none;background:var(--card-bg);border:2px solid var(--accent);border-radius:14px;padding:1.5rem;text-align:center;margin-bottom:1.5rem}
+.result.show{display:block}
+.result h3{font-family:'Playfair Display',serif;color:var(--accent);font-size:1.4rem;margin-bottom:.4rem}
+.score{font-size:2rem;font-weight:700;color:var(--accent)}
+footer{text-align:center;padding:2rem 1.5rem;color:var(--text-muted);font-size:.85rem;border-top:1px solid var(--border)}
+@media(max-width:700px){
+.klasik-header{flex-wrap:wrap;padding:.9rem 1rem}
+.klasik-q{flex:1 1 100%}
+.klasik-toggle{margin-top:.6rem}
+.klasik-toggle{margin-left:2.75rem}
+.klasik-answer{padding:0 1rem 1rem}
+.two{grid-template-columns:1fr}
+ol.cols,ul.cols,.toc ol{columns:1}
+.hero h1{font-size:1.55rem}
+.container{padding:1.25rem 1rem 3rem}
+.blk{padding:1.1rem 1rem}
+.tabbar-in{padding:.6rem .7rem;gap:.4rem}
+.tab{font-size:.88rem;padding:.6rem .5rem}
+.controls{top:3.6rem;gap:.35rem;padding:.6rem 0}
+.btn,.pill{font-size:.8rem;padding:.4rem .7rem}
+.opt{font-size:.9rem;padding:.55rem .65rem}
+table{font-size:.85rem}
+th,td{padding:.45rem .5rem}
+}
+td,th{overflow-wrap:break-word}
+</style>
+</head>
+<body>
+<div class="hero">
+  <a class="back-link" href="./">&larr; Biyoteknoloji</a>
+  <h1>Farmasötik Biyoteknoloji 7 · Hücresel Tedavi, Kan Ürünleri ve Aşılar</h1>
+  <p>Assist. Prof. Dr. Meliha Negin &middot; Detaylı özet · 21 klasik · 40 test sorusu</p>
+</div>
+<div class="tabbar"><div class="tabbar-in">
+  <button class="tab on" data-p="pane-ozet">&#128214; Detaylı Özet</button>
+  <button class="tab" data-p="pane-klasik">&#128221; Klasik (21 soru)</button>
+  <button class="tab" data-p="pane-test">&#9999;&#65039; Test (40 soru)</button>
+</div></div>
+<div class="container">
+  <div class="pane on" id="pane-ozet"><div class="toc"><h3>İçindekiler</h3><ol><li><a href="#b1">Hücresel Tedavi, Doku Mühendisliği ve Rejeneratif Tıp</a></li><li><a href="#b2">Skafoldlar ve Cell Sheet Teknolojisi</a></li><li><a href="#b3">Kök Hücreler</a></li><li><a href="#b4">ATMP ve CAR-T Hücre Tedavisi</a></li><li><a href="#b5">Kan Ürünleri ve Güvenliği</a></li><li><a href="#b6">Pıhtılaşma Faktörleri ve Rekombinant Ürünler</a></li><li><a href="#b7">Aşılar — Temel Kavramlar</a></li><li><a href="#b8">Biyoteknolojik (Rekombinant) Aşılar</a></li><li><a href="#b9">Önemli Rekombinant Aşı Örnekleri</a></li></ol></div>
+<section class="blk" id="b1">
+<h2>1 · Hücresel Tedavi, Doku Mühendisliği ve Rejeneratif Tıp</h2>
+<div class="key"><b>Hücre tedavisi (cell therapy):</b> Hastalıklı veya hasarlı hücrelerin <b>sağlıklı hücrelerle yer değiştirilmesi</b> işlemidir; amaç <b>doku veya organ fonksiyonunun yeniden kazandırılmasıdır</b>.</div>
+<p><b>Önemi:</b> Vücutta bulunan bazı farklılaşmış hücreler (ör. <b>sinir hücreleri</b>) hasar gördüklerinde <b>doğal olarak yenilenemezler</b>; bu nedenle hücre tedavisi bu tür hastalıklar için etkili bir tedavi yaklaşımıdır.</p>
+<p>Hücreler tedavide <b>tek başına</b> veya <b>destekleyici matrikslerle birlikte</b> kullanılabilir. Ayrıca <b>büyüme faktörleri eşliğinde</b> hasarlı doku bölgesine uygulanarak doku onarımını ve rejenerasyonunu destekler.</p>
+<h3>Üç kavramın ayrımı</h3>
+<div class="tw"><table><thead><tr><th>Kavram</th><th>İçerik</th></tr></thead><tbody>
+<tr><td><b>Hücre tedavisi</b><br>(cell therapy)</td><td>Hastalıklı hücrelerin yerine <b>sağlıklı hücrelerin verilmesi</b>; hücresel fonksiyonun geri kazandırılması</td></tr>
+<tr><td><b>Doku mühendisliği</b><br>(tissue engineering)</td><td><b>Doku oluşturma</b>: hücre + <b>biyomateryal iskelet (scaffold)</b>; laboratuvar ortamında <b>fonksiyonel doku üretimi</b></td></tr>
+<tr><td><b>Rejeneratif tıp</b><br>(regenerative medicine)</td><td><b>Doku ve organ yenilenmesi</b>: hücreler + biyomateryaller + <b>büyüme faktörleri</b>; hasarlı dokunun doğal yapısına <b>en yakın şekilde</b> yenilenmesi</td></tr>
+</tbody></table></div>
+<div class="chain"><span>Hücre üretimi</span><span>Doku oluşumu</span><span>Klinik uygulama</span></div>
+<h3>Kök hücre uygulamalarında temel zorluklar</h3>
+<ul>
+<li><b>Hücre üretimi:</b> ölçeklenebilirlik ve standardizasyon</li>
+<li><b>Güvenlik:</b> <b>tümörijenite</b> ve immün yanıt riski</li>
+<li><b>Regülasyon:</b> etik ve yasal onay süreçleri</li>
+<li><b>Klinik geçiş:</b> laboratuvardan hastaya aktarım zorlukları</li>
+<li><b>Düşük maliyetli, büyük ölçekli ve tekrarlanabilir</b> hücre üretimine yönelik uygun biyoproseslerin henüz geliştirilememiş olması</li>
+</ul>
+<p class="note"><b>Hücre kaynağı seçimi</b> kritik öneme sahiptir: hücrenin ve elde edildiği kaynağın geçmişi mutlaka bilinmeli, kapsamlı <b>tarama (screening)</b> yapılmalıdır.</p>
+</section>
+
+<section class="blk" id="b2">
+<h2>2 · Skafoldlar ve Cell Sheet Teknolojisi</h2>
+<h3>3D skafoldlar</h3>
+<ul>
+<li>Önceden hazırlanmış <b>gözenekli 3D skafoldlar</b> (sentetik polimerler; örn. <b>kolajen jel, fibrin jel, amniyotik membranlar</b>), <b>hücre dışı matriks (ECM) alternatifi</b> olarak kullanılabilir</li>
+<li>Canlı hücreler bu iskeleler üzerine <b>ekilerek</b> biyomühendislik ürünü dokular oluşturulur; bu dokular orijinal doku fonksiyonlarını geri kazandırmak amacıyla hastalara <b>nakledilebilir</b></li>
+<li>Skafoldlar hücrelerin <b>tutunmasını, çoğalmasını ve fonksiyon kazanmasını</b> sağlayarak doku rejenerasyonunu destekler</li>
+<li><b>ECM temelli / doğal skafoldlar</b> (kolajen, fibrin vb.) <b>biyouyumlu ve biyomimetiktir</b></li>
+<li><b>Deselülerize matrisler</b> doğal yapı sunar; ancak <b>mekanik ve bulunabilirlik sınırlılıkları</b> vardır</li>
+</ul>
+<h3>Cell sheet (hücre tabakası) teknolojisi</h3>
+<div class="key"><b>Skafold gerektirmeyen</b> bir doku mühendisliği yaklaşımıdır. <b>Konfluent</b> hücreler, <b>sıcaklığa duyarlı polimerler</b> kullanılarak bozulmamış hücre tabakası hâlinde toplanır.</div>
+<ul>
+<li><b>PIPAAm</b> — poli(N-izopropilakrilamid) kaplı yüzeylerde, sıcaklığın <b>~32 °C'ye düşürülmesiyle</b> <b>proteaz kullanmadan</b> hücre tutunması/ayrılması sağlanır</li>
+<li>Proteaz kullanılmaması <b>hücre–hücre bağlantılarının</b>, <b>hücre yüzey proteinlerinin</b> ve <b>ECM'nin</b> korunmasını sağlar</li>
+<li>Hücre tabakaları <b>üst üste katmanlanarak</b> fonksiyonel 3B dokular kolayca oluşturulabilir</li>
+</ul>
+<p class="note">Uygulama alanları: kalp enfarktüsü sonrası kalp dokusunun onarımı, doku mühendisliği ile damar grefti (<b>TEVG — Tissue-Engineered Vascular Graft</b>) üretimi ve cell sheet–skafold kombinasyonları.</p>
+<h3>Hücresel ürün hazırlama basamakları</h3>
+<ol>
+<li>Hastadan <b>hücre izolasyonu</b></li>
+<li>İzole edilen hücrelerin <b>in vitro ortamda çoğaltılması</b></li>
+<li>Hücrelerin <b>doku iskelesi (scaffold) üzerine ekilmesi</b></li>
+<li><b>Biyoaktif moleküllerin</b> (büyüme faktörleri vb.) eklenmesi</li>
+<li>Laboratuvar ortamında <b>fonksiyonel doku</b> elde edilmesi</li>
+<li>Oluşturulan dokunun <b>defekt bölgesine nakli</b></li>
+</ol>
+</section>
+
+<section class="blk" id="b3">
+<h2>3 · Kök Hücreler</h2>
+<div class="key"><b>Kök hücreler</b>, insan vücudunun <b>spesifikleşmemiş</b> hücreleridir; bir organizmadaki <b>herhangi bir hücre tipine farklılaşabilme</b> potansiyeline ve <b>kendini yenileme (self-renewal)</b> yeteneğine sahiptirler. Hem <b>embriyolarda</b> hem <b>yetişkin dokularda</b> bulunurlar.</div>
+<p>Kök hücreler <b>birden fazla gelişim (farklılaşma) basamağından</b> geçerek spesifik hücre tiplerine dönüşür; <b>her farklılaşma basamağında hücrenin gelişim ve dönüşüm potansiyeli giderek azalır</b>.</p>
+<h3>Potensine göre kök hücre tipleri</h3>
+<div class="tw"><table><thead><tr><th>Tip</th><th>Özellikleri</th><th>Örnekler</th></tr></thead><tbody>
+<tr><td><b>Totipotent</b></td><td>Her biri <b>yeni bir birey oluşturabilir</b></td><td><b>1–3 günlük</b> embriyo hücreleri</td></tr>
+<tr><td><b>Pluripotent</b></td><td>Her biri herhangi bir hücre tipine dönüşebilir (<b>200'den fazla</b>)</td><td><b>5–14 günlük</b> blastosit hücreleri</td></tr>
+<tr><td><b>Multipotent</b></td><td><b>Belli doku tiplerindeki</b> hücrelere farklılaşabilir</td><td>Fetüs dokusu, <b>kordon kanı</b>, yetişkin kök hücreleri</td></tr>
+<tr><td><b>Unipotent</b></td><td><b>Sadece tek bir</b> hücre tipine dönüşebilir</td><td>Kas kök hücresi, cilt kök hücresi</td></tr>
+</tbody></table></div>
+<h3>Elde edilişlerine göre kök hücreler</h3>
+<ul>
+<li><b>Embriyonik kök hücreler (ES):</b> embriyodan elde edilir, <b>pluripotenttir</b>, birçok hücre tipine farklılaşabilir</li>
+<li><b>Yetişkin (adult) kök hücreler:</b> erişkin dokularda bulunur, genellikle <b>multipotenttir</b>, doku yenilenmesinde rol alır</li>
+<li><b>İndüklenmiş pluripotent kök hücreler (iPS):</b> <b>somatik hücrelerin yeniden programlanmasıyla</b> elde edilir, pluripotenttir, ES hücrelerine benzer özellik gösterir</li>
+</ul>
+<div class="tw"><table><thead><tr><th>Özellik</th><th>Embriyonik (ES)</th><th>Yetişkin (adult)</th><th>iPS</th></tr></thead><tbody>
+<tr><td>Kaynak</td><td>Embriyo</td><td>Erişkin doku</td><td>Somatik hücre</td></tr>
+<tr><td>Potens</td><td><b>Pluripotent</b></td><td><b>Multipotent</b></td><td><b>Pluripotent</b></td></tr>
+<tr><td>Farklılaşma</td><td>Çok geniş</td><td>Sınırlı</td><td>Geniş</td></tr>
+<tr><td>İmmün red</td><td><b>Yüksek</b></td><td>Düşük</td><td>Düşük</td></tr>
+<tr><td>Tümör riski</td><td><b>Yüksek</b></td><td>Düşük</td><td><b>Orta</b></td></tr>
+<tr><td>Etik sorun</td><td><b>Yüksek</b></td><td>Düşük</td><td>Düşük</td></tr>
+</tbody></table></div>
+<div class="key"><b>iPS hücrelerinin avantajları:</b> embriyo kullanımına gerek yoktur → <b>etik açıdan büyük avantaj</b>; <b>doku reddi riski düşüktür</b> (hastaya özgü hücreler); <b>hastalık modelleme ve ilaç testleri</b> için idealdir.</div>
+<p class="note">Somatik hücrelerin yeniden programlanmasında kullanılan faktörler: <b>Oct4, Sox2, Klf4, Myc, Nanog, Lin28</b>.</p>
+</section>
+
+<section class="blk" id="b4">
+<h2>4 · ATMP ve CAR-T Hücre Tedavisi</h2>
+<h3>ATMP (Advanced Therapy Medicinal Products)</h3>
+<p>AB'de (EMA – CAT) hücre temelli ve gen tedavisi ürünleri <b>biyolojik ilaç olarak ATMP</b> başlığı altında sınıflandırılır. Üç alt grubu vardır:</p>
+<ul>
+<li><b>Somatik hücre tedavisi</b> (kök hücreler dahil)</li>
+<li><b>Gen tedavisi</b></li>
+<li><b>Doku mühendisliği</b> ürünleri</li>
+</ul>
+<p class="note"><b>Transplantlar ve transfüzyonlar</b> bu sınıflamanın dışında, ayrı bir kategori olarak değerlendirilir.</p>
+<h3>CAR-T hücre tedavisi</h3>
+<p><b>Chimeric Antigen Receptor T-Cell Therapy</b></p>
+<div class="chain"><span>Hastadan T lenfositler alınır</span><span>Tümör antijenini tanıyacak şekilde genetik modifikasyon</span><span>CAR-T hücreleri in vitro çoğaltılır</span><span>Hastaya geri verilir</span><span>Hedef antijenli kanser hücreleri yok edilir</span></div>
+<ul class="check">
+<li>Hedef antijeni taşıyan kanser hücrelerini <b>spesifik olarak</b> yok eder</li>
+<li><b>Kişiye özel (otolog)</b> tedavidir</li>
+<li>Özellikle <b>hematolojik malignitelerde</b> etkilidir</li>
+<li>AB'de <b>ATMP (gen tedavisi ürünü)</b> olarak sınıflandırılır</li>
+</ul>
+</section>
+
+<section class="blk" id="b5">
+<h2>5 · Kan Ürünleri ve Güvenliği</h2>
+<p>Kan ve kan ürünleri <b>ticari biyolojik ürünlerdir</b>; kan proteinleri <b>plazmadan saflaştırılarak</b> hazırlanır.</p>
+<h3>Temel ticari kan ürünleri</h3>
+<ul>
+<li><b>Tam kan</b></li>
+<li><b>Kan bileşenleri:</b> eritrositler, trombositler</li>
+<li><b>Platelet konsantresi</b></li>
+<li><b>Plazma ve plazma protein fraksiyonları:</b> albümin</li>
+<li><b>Pıhtılaşma faktörleri:</b> özellikle <b>Faktör VIII, IX ve XIII</b></li>
+<li><b>Hemoglobin</b></li>
+</ul>
+<h3>Güvenlik ve üretim</h3>
+<ul>
+<li>Kan ve kan ürünlerinin uygulanması <b>enfeksiyon riski</b> taşıyabilir</li>
+<li><b>GMP</b> uygulanması üretimde patojen taşınma riskini minimize eder</li>
+<li>Tüm kan vericileri (<b>donörler</b>) dikkatle <b>taranmalıdır</b></li>
+<li>Üretim sırasında <b>patojen giderici</b> ve <b>inaktive edici</b> yöntemler uygulanmalı, tüm hazır ürünler dikkatle test edilmelidir</li>
+</ul>
+<h3>Kan ve kan ürünleriyle bulaşabilen enfeksiyonlar</h3>
+<div class="tw"><table><thead><tr><th>Enfeksiyon ajanı</th><th>Medikal durum</th></tr></thead><tbody>
+<tr><td>Hepatit B virüsü</td><td>Hepatit</td></tr>
+<tr><td>Hepatit C virüsü</td><td>Hepatit</td></tr>
+<tr><td><b>İnsan T hücresi lökozotropik virüsü (HTLV-I)</b></td><td><b>Lenfoma</b></td></tr>
+<tr><td><b>Sitomegalovirüs (CMV)</b></td><td>İmmün yetmezliği olanlarda ciddi yan etkiler; çocukta <b>konjenital bozukluklar</b></td></tr>
+<tr><td><b>Treponema pallidum</b></td><td>Sifiliz</td></tr>
+<tr><td><b>Plasmodium</b> protozoası</td><td>Malarya</td></tr>
+<tr><td><b>Trypanosoma cruzi</b></td><td>Chagas hastalığı</td></tr>
+</tbody></table></div>
+<h3>Kontaminasyon ve kontaminantlar</h3>
+<p>Kontaminasyon kanın <b>toplanması, işlenmesi veya depolanması</b> sırasında oluşabilir.</p>
+<div class="tw"><table><thead><tr><th>Tür</th><th>Örnekler</th></tr></thead><tbody>
+<tr><td><b>Viral</b></td><td>HIV, HBV, HCV, HTLV, CMV, <b>West Nile virüsü</b> (sivrisinek kaynaklı), SARS / H5N1</td></tr>
+<tr><td><b>Parazitler</b></td><td>Plasmodium, Trypanosoma cruzi, <b>kene kaynaklı patojenler</b></td></tr>
+<tr><td><b>Prion</b></td><td><b>Creutzfeldt–Jakob hastalığı</b></td></tr>
+</tbody></table></div>
+</section>
+
+<section class="blk" id="b6">
+<h2>6 · Pıhtılaşma Faktörleri ve Rekombinant Ürünler</h2>
+<h3>Hemostazın üç mekanizması</h3>
+<ol>
+<li><b>Lokal vazokonstriksiyon</b> → kan akımı minimize edilir</li>
+<li><b>Primer hemostaz</b> → vasküler hasarda plateletler toplanır ve <b>tıkaç</b> oluşturur</li>
+<li><b>Sekonder hemostaz</b> → <b>koagülasyon kaskadı</b> indüklenir ve <b>fibrin</b> oluşur</li>
+</ol>
+<h3>Pıhtılaşma faktörleri</h3>
+<div class="tw"><table><thead><tr><th>Faktör</th><th>Adı</th></tr></thead><tbody>
+<tr><td><b>I</b></td><td>Fibrinojen</td></tr>
+<tr><td><b>II</b></td><td>Protrombin</td></tr>
+<tr><td><b>III</b></td><td>Doku tromboplastini</td></tr>
+<tr><td><b>IV</b></td><td>Kalsiyum</td></tr>
+<tr><td><b>V</b></td><td>Proakselerin</td></tr>
+<tr><td><b>VII</b></td><td>Prokonvertin</td></tr>
+<tr><td><b>VIII</b></td><td><b>Antihemofilik globulin (AHG)</b></td></tr>
+<tr><td><b>IX</b></td><td><b>Christmas faktörü (PTC)</b></td></tr>
+<tr><td><b>X</b></td><td>Stuart–Prower faktörü</td></tr>
+<tr><td><b>XI</b></td><td>Plazma tromboplastin antesedanı</td></tr>
+<tr><td><b>XII</b></td><td><b>Hageman faktörü</b></td></tr>
+<tr><td><b>XIII</b></td><td><b>Fibrin stabilize edici faktör</b></td></tr>
+</tbody></table></div>
+<h3>Koagülasyon faktörlerinin genel özellikleri</h3>
+<ul>
+<li>Koagülasyon süreci çok sayıda pıhtılaşma faktörüne bağlıdır; <b>en az 12</b> pıhtılaşma faktörü vardır</li>
+<li><b>Tüm faktörler protein yapısındadır</b> ve <b>Romen rakamları</b> ile gösterilir</li>
+<li>Aktif formu belirtmek için <b>"a" harfi</b> eklenir (örn. X → Xa)</li>
+<li><b>Faktör I:</b> fibrinojen · <b>Faktör XIII:</b> hem plazmada hem <b>plateletlerde</b> bulunur</li>
+<li>Koagülasyon sonucunda <b>fibrin ağı</b> oluşur ve <b>trombüs</b> meydana gelir</li>
+</ul>
+<h3>Rekombinant Faktör VIII</h3>
+<ul>
+<li><b>Hemofili A</b> tedavisinde kullanılır</li>
+<li>Hemofili A, <b>Faktör VIII eksikliği</b> ile karakterizedir ve <b>von Willebrand hastalığı (vWF)</b> ile ilişkilidir</li>
+<li>Faktör VIII ve vWF birlikte <b>kompleks</b> oluşturur; <b>vWF, Faktör VIII'e bağlanarak onu aktive eder</b> ve böylece trombositlerin <b>vasküler endotelyuma adezyonu artar</b></li>
+<li>Rekombinant Faktör VIII, <b>CHO, BHK ve fare karsinoma</b> hücre hatlarında üretilir; <b>glikozilasyon profili doğal formdan biraz farklıdır</b></li>
+</ul>
+<h3>İnsan plazmasından elde edilen ürünler</h3>
+<ul>
+<li><b>Protrombin kompleksleri:</b> FIX + FII, FVII, FX</li>
+<li><b>İnsan antitrombin III</b>; <b>insan anti-D immünoglobulini</b></li>
+<li><b>Koagülasyon faktörleri:</b> FVII/FVIIa, FVIII + vWF, <b>FIX (hemofili B)</b>, FXI</li>
+<li><b>İnsan fibrinojeni</b>, <b>insan vWF</b>, <b>fibrin yapıştırıcılar</b></li>
+</ul>
+<p class="note">Plazma kaynaklı FVIII ürün örnekleri: <b>Alphanate®, Hemofil® M, Humate-P®, Koate®-DVI, Monarc-M®, Monoclate-P®</b>.</p>
+<h3>Rekombinant koagülasyon faktörleri</h3>
+<div class="tw"><table><thead><tr><th>Başlık</th><th>İçerik</th></tr></thead><tbody>
+<tr><td>Ürünler</td><td>Rekombinant <b>FIX, FVIIa, FVIII</b></td></tr>
+<tr><td>Üretim sistemi</td><td><b>CHO</b> (Chinese Hamster Ovary) hücreleri</td></tr>
+<tr><td>Avantajları</td><td><b>İnsan plazmasına bağımlı değildir</b>; <b>viral bulaş riski minimaldir</b>; yüksek saflık ve standardizasyon</td></tr>
+<tr><td>Klinik kullanım</td><td><b>Hemofili A ve B</b>; acil kanama kontrolü (<b>FVIIa</b>)</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="blk" id="b7">
+<h2>7 · Aşılar — Temel Kavramlar</h2>
+<div class="key"><b>Aşı:</b> Hastalıklara karşı bağışıklık sağlamak amacıyla insan veya hayvan vücuduna verilen; <b>zayıflatılmış veya inaktive edilmiş mikroorganizmalar</b>, <b>mikroorganizma parçaları</b> veya <b>toksinlerden</b> oluşan ürünlerdir.</div>
+<p><b>Amaç:</b> hastalık oluşmadan önce bağışıklık sistemini uyarmak, <b>antikor ve bağışıklık hafızası</b> oluşturmak. <b>Örnek:</b> BCG aşısı → zayıflatılmış <i>Mycobacterium tuberculosis</i>.</p>
+<h3>Aşıların bağışıklık sistemi üzerine etkisi</h3>
+<ul>
+<li>Aşı olarak verilen maddeler <b>antijenik yapıdadır</b></li>
+<li>Organizmada <b>humoral bağışıklık (antikor üretimi)</b> ve <b>hücresel bağışıklık</b> yanıtı oluştururlar</li>
+<li><b>Hastalık oluşturmazlar</b>; ancak enfeksiyon etkeni tanınır ve <b>bağışıklık hafızası</b> gelişir</li>
+<li>Böylece birey <b>hastalığı geçirmeden, geçirmiş gibi korunmuş</b> olur</li>
+</ul>
+<h3>Aşı tipleri</h3>
+<ul class="cols">
+<li>Canlı, attenüe aşılar</li><li>İnaktive edilmiş (ölü) aşılar</li><li>Toksoid aşılar</li><li>Subünite aşılar</li>
+<li>Konjuge aşılar</li><li>Rekombinant vektör aşıları</li><li>Anti-idiyotip antikor aşıları</li><li>DNA aşıları</li>
+</ul>
+<h3>Aşı tiplerinin avantaj ve dezavantajları</h3>
+<div class="tw"><table><thead><tr><th>Aşı tipi</th><th>Avantaj (+) / Dezavantaj (−)</th></tr></thead><tbody>
+<tr><td colspan="2"><b>Tam hücre aşıları</b></td></tr>
+<tr><td>Canlı, attenüe bakteri veya virüs</td><td>+ <b>Humoral ve hücresel</b> immün yanıt<br>− <b>Virülan suşa geri dönüş riski</b>, tanımlanmamış bileşim</td></tr>
+<tr><td>Öldürülmüş, inaktive bakteri veya virüs</td><td>+ <b>Enfeksiyon riski yok</b> (replikasyon yeteneği olmayan, enfeksiyöz değil)<br>− Canlı aşılardan <b>daha az güçlü</b>, tanımlanmamış bileşim</td></tr>
+<tr><td colspan="2"><b>Subünite aşıları</b></td></tr>
+<tr><td>Patojenden saflaştırılmış bileşenler</td><td>+ <b>İyi tanımlanmış bileşim</b><br>− Patojenin <b>büyük ölçekli kültürünü</b> gerektirir, <b>zayıf immünojen</b>, adjuvan gerekir</td></tr>
+<tr><td>Sentetik peptitler</td><td>+ İyi tanımlanmış bileşim, <b>patojenite riski yok</b><br>− <b>Kısa yarı ömür</b>, adjuvan gerekir</td></tr>
+<tr><td><b>Rekombinant proteinler</b></td><td>+ İyi tanımlanmış bileşim, patojenite riski yok, <b>maliyet-etkin üretim ve saflaştırma</b><br>− <b>Başlıca humoral</b> immün yanıt, adjuvan gerekir</td></tr>
+<tr><td><b>Canlı vektörler (bakteriyel)</b></td><td>+ Humoral ve hücresel immün yanıt, <b>oral aşı geliştirme olanağı</b><br>− Attenüe patojenlerde <b>virülan forma geri dönüş riski</b></td></tr>
+</tbody></table></div>
+<h3>Başarılı bir aşıda bulunması gereken özellikler</h3>
+<ul class="check">
+<li><b>Etkin, stabil, ucuz, güvenli ve erişilebilir</b> olmalıdır</li>
+<li>Hazırlama, ambalajlama ve üretim aşamalarında gerekli kontroller yapılmalıdır</li>
+<li>Bakteri, virüs vb. <b>kontaminasyon içermemeli</b></li>
+<li>İstenmeyen <b>yabancı protein veya kontaminant</b> içermemelidir</li>
+<li><b>Fiziksel ve antijenik olarak stabil</b> olmalıdır</li>
+<li><b>Enfeksiyöz ve onkojenik</b> özellik taşımamalıdır</li>
+</ul>
+<h3>Formülasyon ve stabilite</h3>
+<p>Aşı formülasyonları genellikle <b>antijen</b> (canlı/zayıflatılmış/inaktive), <b>adjuvan</b>, <b>koruyucular ve stabilizatörler</b>, <b>inaktive edici ajanlar</b> ile <b>çözücü ve süspansiyon sıvıları</b> içerir.</p>
+<div class="warn"><b>Sıcaklık</b>, aşı stabilitesini etkileyen <b>en önemli faktördür</b>; <b>ışık</b> gibi çevresel faktörler de dikkate alınmalıdır. Aşı raf ömrünün belirlenmesi için <b>gerçek zamanlı stabilite çalışmaları zorunludur</b>.</div>
+</section>
+
+<section class="blk" id="b8">
+<h2>8 · Biyoteknolojik (Rekombinant) Aşılar</h2>
+<ul class="check">
+<li><b>Enfeksiyon oluşturma riski yoktur</b>; klasik aşılara kıyasla daha güvenlidir</li>
+<li><b>Mikroorganizmanın tamamını içermez</b>; antijenik proteinler genetik yöntemlerle üretilir</li>
+<li><b>Kısa sürede, kolay ve bol miktarda</b> üretilebilir</li>
+<li><b>Stabildir</b>; taşınması ve saklanması kolaydır</li>
+<li><b>Maliyet–risk–yarar</b> profili uygundur</li>
+</ul>
+<p><b>Kullanılan vektörler:</b> plazmidler, bakteriyofajlar, viral vektörler, bakteriyel vektörler — hedef antijen geninin konak hücreye aktarılması ve ekspresyonu için.</p>
+<h3>Ekspresyon sistemleri</h3>
+<div class="tw"><table><thead><tr><th>Konak hücre sistemi</th><th>Özellik</th></tr></thead><tbody>
+<tr><td><b>Bakteriler</b> (E. coli)</td><td>Hızlı, düşük maliyetli</td></tr>
+<tr><td><b>Mayalar</b> (Saccharomyces cerevisiae)</td><td><b>Post-translasyonel modifikasyon</b> yapabilir</td></tr>
+<tr><td><b>Memeli hücreleri</b> (CHO, HEK)</td><td><b>Kompleks proteinler</b></td></tr>
+<tr><td><b>Böcek hücreleri</b></td><td><b>Bakulovirüs</b> sistemi</td></tr>
+</tbody></table></div>
+<p class="note">Modern ekspresyon sistemleri ayrıca transgenik hayvanları, bitkileri, mikroalgleri, <b>cell-free sistemleri</b> ve <b>doğal olmayan amino asit inkorporasyonunu</b> kapsar.</p>
+<h3>Rekombinant protein aşılarının sınıflandırılması</h3>
+<div class="tw"><table><thead><tr><th>Grup</th><th>Alt tipler</th></tr></thead><tbody>
+<tr><td><b>1. Ekspresyon gerektiren aşılar</b><br>(rekombinant DNA aşıları)</td><td>a) Rekombinant <b>bakteri</b> aşıları<br>b) Rekombinant <b>virüs</b> aşıları<br>c) Rekombinant <b>parazit</b> aşıları<br>d) <b>Mutant</b> aşılar</td></tr>
+<tr><td><b>2. Ekspresyon gerektirmeyen aşılar</b></td><td>a) <b>Polipeptit</b> aşılar<br>b) <b>Anti-idiyotip</b> aşılar</td></tr>
+</tbody></table></div>
+<h4>Ekspresyon gerektiren aşıların hazırlanması</h4>
+<ol>
+<li>Hastalığı oluşturan etkenler çoğunlukla <b>yüzey proteinleridir</b>; bu proteinleri kodlayan genler belirlenir ve genomdan <b>restriksiyon enzimleri</b> ile ayrılır</li>
+<li>Seçilen gen <b>uygun bir vektöre klonlanır</b></li>
+<li>Antijen, <b>uygun bir ekspresyon sisteminde</b> üretilerek aşı hazırlanır</li>
+</ol>
+<h4>Rekombinant virüs ve parazit aşıları</h4>
+<ul>
+<li><b>DNA virüsleri:</b> rekombinant viral aşı üretiminde <b>doğrudan vektör</b> olarak kullanılabilir</li>
+<li><b>RNA virüsleri:</b> antijenik bölge önce <b>DNA'ya çevrildikten sonra</b> kullanılır</li>
+<li><b>Parazit aşıları:</b> parazitlerin yaşam döngüsünde <b>farklı evrelerde farklı antijenler</b> bulunur; örneğin <b>malarya 7–8 farklı antijen</b> içerir, tek bir antijenle aşı geliştirmek zordur. Biyoteknolojik yöntemlerle farklı evrelere ait genler birleştirilerek uygun <b>antijen kombinasyonları</b> oluşturulur</li>
+</ul>
+<h4>Polipeptit aşılar (ekspresyon gerektirmeyen)</h4>
+<ul>
+<li>Bağışıklıkta etkili olan proteinin <b>amino asit dizisi</b> belirlenir</li>
+<li>Laboratuvarda <b>10–12 aa</b> uzunluğunda <b>sentetik polipeptitler</b> sentezlenir</li>
+<li>Küçük moleküller oldukları için <b>antijenik uyarımları düşük</b> olabilir; <b>taşıyıcı protein ve adjuvan</b> gerekebilir</li>
+<li><b>Örnekler:</b> <i>Neisseria gonorrhoeae</i> antijenleri, <i>Vibrio cholerae</i> B toksini subünit peptidi, <b>streptokok M proteini</b></li>
+</ul>
+<h4>Canlı rekombinant aşılar</h4>
+<p>Antijen genleri <b>bakteriyel veya viral vektörlerle</b> taşınır; kullanılan vektörler <b><i>Salmonella typhi</i>, BCG, adenovirüs ve vaccinia virüsüdür</b>. <b>CD4⁺ ve CD8⁺ T-hücre yanıtı</b> oluştururlar.</p>
+</section>
+
+<section class="blk" id="b9">
+<h2>9 · Önemli Rekombinant Aşı Örnekleri</h2>
+<h3>Hepatit B aşıları</h3>
+<ul>
+<li><b>Antijen:</b> HBsAg</li>
+<li><b>Üretim sistemi:</b> <i>Saccharomyces cerevisiae</i></li>
+<li>Antijen <b>hücre kültür ortamına sekrete edilir</b>; bu da <b>saflaştırmayı kolaylaştırır</b></li>
+<li><b>Post-translasyonel modifikasyonlar (PTM)</b> gerçekleşir</li>
+<li><b>Ticari ürünler:</b> Engerix-B, Recombivax HB</li>
+</ul>
+<h3>İnsan kullanımı için onaylı rekombinant subünit aşılar</h3>
+<div class="tw"><table><thead><tr><th>Ürün</th><th>Firma</th><th>Endikasyon</th></tr></thead><tbody>
+<tr><td><b>Recombivax</b> (rHBsAg, S. cerevisiae)</td><td>Merck</td><td>Hepatit B'nin önlenmesi</td></tr>
+<tr><td><b>Comvax</b> (kombinasyon)</td><td>Merck</td><td><i>H. influenzae</i> tip b ve hepatit B'ye karşı bebek aşılaması</td></tr>
+<tr><td><b>Engerix B</b> (rHBsAg, S. cerevisiae)</td><td>SmithKline Beecham</td><td>Hepatit B</td></tr>
+<tr><td><b>Tritanrix-HB</b></td><td>SmithKline Beecham</td><td>Hepatit B, difteri, tetanoz, boğmaca</td></tr>
+<tr><td><b>Lymerix</b> (rOspA, <i>E. coli</i>'de üretilir)</td><td>SmithKline Beecham</td><td><b>Lyme hastalığı</b> (<i>Borrelia burgdorferi</i> yüzey lipoproteini)</td></tr>
+<tr><td><b>Infanrix-Hep B / Hexa / Penta</b></td><td>SmithKline Beecham</td><td>Difteri, tetanoz, boğmaca (+ polio, <i>H. influenzae</i> b, hepatit B kombinasyonları)</td></tr>
+<tr><td><b>Ambirix</b></td><td>GlaxoSmithKline</td><td><b>Hepatit A ve B</b></td></tr>
+</tbody></table></div>
+<h3>HPV rekombinant aşıları</h3>
+<ul>
+<li>Son yıllarda geliştirilen önemli rekombinant <b>viral aşı</b> örneklerinden biridir; HPV genital enfeksiyonlara ve çeşitli kanserlere yol açabilir</li>
+<li><b>HPV-6, 11, 16 ve 18</b> tiplerine karşı <b>L1 kapsid proteininden türetilmiş VLP'ler</b> (virüs benzeri partiküller) içerir</li>
+<li><b>Maya ve böcek hücre</b> ekspresyon sistemleriyle üretilir</li>
+<li><b>3 dozluk</b> aşılama rejimi uygulanır</li>
+<li>Adjuvan olarak <b>alüminyum potasyum sülfat</b> kullanılır</li>
+<li><b>Yüksek titrede virüs-nötralize edici antikor</b> yanıtı oluşturur; <b>maliyetleri yüksektir</b></li>
+</ul>
+<p class="note"><b>Cervarix®</b> → HPV 16, 18 · <b>Gardasil® / Gardasil 9®</b> → HPV 6, 11, 16, 18 (+ ek tipler)</p>
+<h3>Rekombinant influenza aşıları — FluBlok®</h3>
+<ul>
+<li>Geleneksel influenza aşıları <b>yumurta bazlıdır</b> → uzun üretim süresi</li>
+<li>Rekombinant üretimde <b>yumurta gerekmez</b>; <b>hızlı ve ölçeklenebilir</b> üretim sağlanır</li>
+<li><b>FluBlok®</b>: ilk rekombinant influenza aşısıdır, <b>FDA onayı 2010</b>'dur ve <b>ek güvenlik/etkinlik çalışması gerektirmemiştir</b></li>
+</ul>
+<h3>mRNA aşıları ve COVID-19</h3>
+<ul>
+<li><b>Spike proteinini kodlayan mRNA</b>, <b>lipit nanopartiküllerle</b> hücreye verilir; hücre içinde spike proteini sentezlenir</li>
+<li><b>Güçlü humoral ve hücresel</b> immün yanıt oluşturur</li>
+<li><b>Canlı virüs içermez</b>, <b>genoma entegre olmaz</b></li>
+</ul>
+<p>SARS-CoV-2, yüzeyindeki <b>Spike (S) proteini</b> ile hücreye bağlanır; COVID-19 aşılarının temel hedefi spike proteinine karşı <b>nötralizan antikor ve hücresel bağışıklık</b> oluşturmaktır.</p>
+<div class="tw"><table><thead><tr><th>Aşı türü</th><th>Örnekler</th></tr></thead><tbody>
+<tr><td><b>mRNA aşıları</b></td><td>BNT162b2 (Pfizer-BioNTech), mRNA-1273 (Moderna)</td></tr>
+<tr><td><b>Viral vektör aşıları</b></td><td>ChAdOx1-nCoV-19 (AstraZeneca), Ad26.COV2.S (Johnson &amp; Johnson)</td></tr>
+<tr><td><b>İnaktive virüs aşıları</b></td><td>CoronaVac (Sinovac)</td></tr>
+<tr><td><b>Protein subünit aşıları</b></td><td>Novavax</td></tr>
+</tbody></table></div>
+</section>
+</div>
+  <div class="pane" id="pane-klasik">
+    <div class="controls"><button class="btn" id="kAll">&#9660; Tümünü Aç</button><span class="pill">21 açık uçlu soru</span></div>
+    <div class="klasik-card"><div class="klasik-header"><span class="klasik-num">1.</span><span class="klasik-q">Hücre tedavisini tanımlayınız ve önemini açıklayınız.</span><button class="klasik-toggle">Cevabı Gör</button></div><div class="klasik-answer"><div class="klasik-answer-inner"><p><b>Tanım:</b> Hücre tedavisi, hastalıklı veya hasarlı hücrelerin <b>sağlıklı hücrelerle yer değiştirilmesi</b> işlemidir; amaç <b>doku veya organ fonksiyonunun yeniden kazandırılmasıdır</b>.</p>
+<p><b>Önemi:</b> Vücuttaki bazı farklılaşmış hücreler (ör. <b>sinir hücreleri</b>) hasar gördüklerinde doğal olarak yenilenemezler; bu nedenle hücre tedavisi bu tür hastalıklar için etkili bir yaklaşımdır.</p>
+<p>Hücreler tedavide <b>tek başına</b> veya <b>destekleyici matrikslerle</b> birlikte kullanılabilir; ayrıca <b>büyüme faktörleri eşliğinde</b> hasarlı bölgeye uygulanarak doku onarımı ve rejenerasyonunu destekler.</p></div></div></div>
+    <div class="klasik-card"><div class="klasik-header"><span class="klasik-num">2.</span><span class="klasik-q">Hücre tedavisi, doku mühendisliği ve rejeneratif tıp kavramlarını karşılaştırınız.</span><button class="klasik-toggle">Cevabı Gör</button></div><div class="klasik-answer"><div class="klasik-answer-inner"><div class="tw"><table><thead><tr><th>Kavram</th><th>İçerik</th></tr></thead><tbody>
+<tr><td><b>Hücre tedavisi</b></td><td>Hastalıklı hücrelerin yerine sağlıklı hücrelerin verilmesi; hücresel fonksiyonun geri kazandırılması</td></tr>
+<tr><td><b>Doku mühendisliği</b></td><td>Doku oluşturma: hücre + biyomateryal iskelet (scaffold); laboratuvar ortamında fonksiyonel doku üretimi</td></tr>
+<tr><td><b>Rejeneratif tıp</b></td><td>Doku ve organ yenilenmesi: hücreler + biyomateryaller + büyüme faktörleri; hasarlı dokunun doğal yapısına en yakın şekilde yenilenmesi</td></tr>
+</tbody></table></div>
+<p>Genel akış: <b>hücre üretimi → doku oluşumu → klinik uygulama</b>.</p></div></div></div>
+    <div class="klasik-card"><div class="klasik-header"><span class="klasik-num">3.</span><span class="klasik-q">Kök hücre uygulamalarındaki temel zorlukları yazınız.</span><button class="klasik-toggle">Cevabı Gör</button></div><div class="klasik-answer"><div class="klasik-answer-inner"><ul>
+<li><b>Hücre üretimi:</b> ölçeklenebilirlik ve standardizasyon</li>
+<li><b>Güvenlik:</b> tümörijenite ve immün yanıt riski</li>
+<li><b>Regülasyon:</b> etik ve yasal onay süreçleri</li>
+<li><b>Klinik geçiş:</b> laboratuvardan hastaya aktarım zorlukları</li>
+<li>Düşük maliyetli, büyük ölçekli ve tekrarlanabilir hücre üretimine yönelik uygun <b>biyoproseslerin henüz geliştirilememiş olması</b></li>
+</ul>
+<p>Ayrıca <b>hücre kaynağı seçimi</b> kritiktir: hücrenin ve kaynağının geçmişi bilinmeli, kapsamlı tarama (screening) yapılmalıdır.</p></div></div></div>
+    <div class="klasik-card"><div class="klasik-header"><span class="klasik-num">4.</span><span class="klasik-q">3D skafoldların doku mühendisliğindeki rolünü ve özelliklerini açıklayınız.</span><button class="klasik-toggle">Cevabı Gör</button></div><div class="klasik-answer"><div class="klasik-answer-inner"><ul>
+<li>Önceden hazırlanmış <b>gözenekli 3D skafoldlar</b> (kolajen jel, fibrin jel, amniyotik membranlar vb.) <b>hücre dışı matriks (ECM) alternatifi</b> olarak kullanılır.</li>
+<li>Canlı hücreler bu iskeleler üzerine ekilerek <b>biyomühendislik ürünü dokular</b> oluşturulur; bu dokular orijinal doku fonksiyonlarını geri kazandırmak için hastalara nakledilebilir.</li>
+<li>Skafoldlar hücrelerin <b>tutunmasını, çoğalmasını ve fonksiyon kazanmasını</b> sağlayarak doku rejenerasyonunu destekler.</li>
+<li><b>ECM temelli/doğal skafoldlar</b> (kolajen, fibrin) biyouyumlu ve biyomimetiktir.</li>
+<li><b>Deselülerize matrisler</b> doğal yapı sunar ancak <b>mekanik ve bulunabilirlik sınırlılıkları</b> vardır.</li>
+</ul></div></div></div>
+    <div class="klasik-card"><div class="klasik-header"><span class="klasik-num">5.</span><span class="klasik-q">Cell sheet (hücre tabakası) teknolojisini açıklayınız; proteaz kullanılmamasının avantajı nedir?</span><button class="klasik-toggle">Cevabı Gör</button></div><div class="klasik-answer"><div class="klasik-answer-inner"><p><b>Tanım:</b> Skafold gerektirmeyen bir doku mühendisliği yaklaşımıdır. Konfluent hücreler, <b>sıcaklığa duyarlı polimerler</b> kullanılarak bozulmamış hücre tabakası hâlinde toplanır.</p>
+<p><b>PIPAAm</b> — poli(N-izopropilakrilamid) kaplı yüzeylerde sıcaklığın <b>~32 °C'ye düşürülmesiyle proteaz kullanmadan</b> hücre tutunması/ayrılması sağlanır.</p>
+<p><b>Proteaz kullanılmamasının avantajı:</b></p>
+<ul><li>Hücre–hücre bağlantılarının korunması</li>
+<li>Hücre yüzey proteinlerinin korunması</li>
+<li>ECM'nin korunması</li></ul>
+<p>Hücre tabakaları <b>üst üste katmanlanarak</b> fonksiyonel 3B dokular kolayca oluşturulabilir. Uygulama örnekleri: kalp enfarktüsü sonrası kalp dokusu onarımı ve doku mühendisliği ile damar grefti (TEVG) üretimi.</p></div></div></div>
+    <div class="klasik-card"><div class="klasik-header"><span class="klasik-num">6.</span><span class="klasik-q">Kök hücreleri tanımlayınız ve potenslerine göre sınıflandırınız.</span><button class="klasik-toggle">Cevabı Gör</button></div><div class="klasik-answer"><div class="klasik-answer-inner"><p><b>Tanım:</b> Kök hücreler insan vücudunun <b>spesifikleşmemiş</b> hücreleridir; herhangi bir hücre tipine <b>farklılaşabilme</b> potansiyeline ve <b>kendini yenileme (self-renewal)</b> yeteneğine sahiptirler. Hem embriyolarda hem yetişkin dokularda bulunurlar ve her farklılaşma basamağında gelişim potansiyelleri azalır.</p>
+<div class="tw"><table><thead><tr><th>Tip</th><th>Özellik</th><th>Örnek</th></tr></thead><tbody>
+<tr><td>Totipotent</td><td>Her biri yeni bir birey oluşturabilir</td><td>1–3 günlük embriyo hücreleri</td></tr>
+<tr><td>Pluripotent</td><td>Herhangi bir hücre tipine dönüşebilir (200'den fazla)</td><td>5–14 günlük blastosit hücreleri</td></tr>
+<tr><td>Multipotent</td><td>Belli doku tiplerindeki hücrelere farklılaşabilir</td><td>Fetüs dokusu, kordon kanı, yetişkin kök hücreleri</td></tr>
+<tr><td>Unipotent</td><td>Sadece tek bir hücre tipine dönüşebilir</td><td>Kas kök hücresi, cilt kök hücresi</td></tr>
+</tbody></table></div></div></div></div>
+    <div class="klasik-card"><div class="klasik-header"><span class="klasik-num">7.</span><span class="klasik-q">Embriyonik, yetişkin ve iPS kök hücreleri karşılaştırınız; iPS hücrelerinin avantajlarını yazınız.</span><button class="klasik-toggle">Cevabı Gör</button></div><div class="klasik-answer"><div class="klasik-answer-inner"><div class="tw"><table><thead><tr><th>Özellik</th><th>Embriyonik (ES)</th><th>Yetişkin</th><th>iPS</th></tr></thead><tbody>
+<tr><td>Kaynak</td><td>Embriyo</td><td>Erişkin doku</td><td>Somatik hücre</td></tr>
+<tr><td>Potens</td><td>Pluripotent</td><td>Multipotent</td><td>Pluripotent</td></tr>
+<tr><td>Farklılaşma</td><td>Çok geniş</td><td>Sınırlı</td><td>Geniş</td></tr>
+<tr><td>İmmün red</td><td>Yüksek</td><td>Düşük</td><td>Düşük</td></tr>
+<tr><td>Tümör riski</td><td>Yüksek</td><td>Düşük</td><td>Orta</td></tr>
+<tr><td>Etik sorun</td><td>Yüksek</td><td>Düşük</td><td>Düşük</td></tr>
+</tbody></table></div>
+<p><b>iPS hücrelerinin avantajları:</b> embriyo kullanımına gerek yoktur (etik açıdan büyük avantaj), doku reddi riski düşüktür (hastaya özgü hücreler) ve <b>hastalık modelleme ile ilaç testleri</b> için idealdir. Somatik hücrelerin yeniden programlanmasında Oct4, Sox2, Klf4, Myc, Nanog ve Lin28 faktörleri kullanılır.</p></div></div></div>
+    <div class="klasik-card"><div class="klasik-header"><span class="klasik-num">8.</span><span class="klasik-q">Hücresel ürün hazırlama basamaklarını sırasıyla yazınız.</span><button class="klasik-toggle">Cevabı Gör</button></div><div class="klasik-answer"><div class="klasik-answer-inner"><ol>
+<li>Hastadan <b>hücre izolasyonu</b></li>
+<li>İzole edilen hücrelerin <b>in vitro ortamda çoğaltılması</b></li>
+<li>Hücrelerin <b>doku iskelesi (scaffold) üzerine ekilmesi</b></li>
+<li><b>Biyoaktif moleküllerin</b> (büyüme faktörleri vb.) eklenmesi</li>
+<li>Laboratuvar ortamında <b>fonksiyonel doku</b> elde edilmesi</li>
+<li>Oluşturulan dokunun <b>defekt bölgesine nakli</b></li>
+</ol></div></div></div>
+    <div class="klasik-card"><div class="klasik-header"><span class="klasik-num">9.</span><span class="klasik-q">ATMP nedir? Alt gruplarını yazınız ve CAR-T hücre tedavisini açıklayınız.</span><button class="klasik-toggle">Cevabı Gör</button></div><div class="klasik-answer"><div class="klasik-answer-inner"><p><b>ATMP (Advanced Therapy Medicinal Products):</b> AB'de (EMA – CAT) hücre temelli ve gen tedavisi ürünlerinin <b>biyolojik ilaç</b> olarak sınıflandırıldığı kategoridir. Alt grupları:</p>
+<ul><li><b>Somatik hücre tedavisi</b> (kök hücreler dahil)</li>
+<li><b>Gen tedavisi</b></li>
+<li><b>Doku mühendisliği</b> ürünleri</li></ul>
+<p>Transplantlar ve transfüzyonlar bu sınıflamanın dışında ayrı bir kategoridir.</p>
+<p><b>CAR-T hücre tedavisi (Chimeric Antigen Receptor T-Cell Therapy):</b> Hastadan alınan T lenfositler tümör antijenini tanıyacak şekilde <b>genetik olarak modifiye edilir</b>, CAR-T hücreleri <b>in vitro çoğaltılır</b> ve hastaya geri verilir. Hedef antijeni taşıyan kanser hücrelerini spesifik olarak yok eder. <b>Kişiye özel (otolog)</b> bir tedavidir, özellikle <b>hematolojik malignitelerde</b> etkilidir ve AB'de <b>ATMP (gen tedavisi ürünü)</b> olarak sınıflandırılır.</p></div></div></div>
+    <div class="klasik-card"><div class="klasik-header"><span class="klasik-num">10.</span><span class="klasik-q">Temel ticari kan ürünlerini sıralayınız ve kan ürünlerinin güvenliği için alınan önlemleri yazınız.</span><button class="klasik-toggle">Cevabı Gör</button></div><div class="klasik-answer"><div class="klasik-answer-inner"><p><b>Temel ticari kan ürünleri:</b> tam kan; kan bileşenleri (eritrositler, trombositler); platelet konsantresi; plazma ve plazma protein fraksiyonları (albümin); pıhtılaşma faktörleri (özellikle <b>Faktör VIII, IX ve XIII</b>); hemoglobin. Kan proteinleri <b>plazmadan saflaştırılarak</b> hazırlanır.</p>
+<p><b>Güvenlik önlemleri:</b></p>
+<ul><li>Kan ve kan ürünlerinin uygulanması <b>enfeksiyon riski</b> taşır</li>
+<li><b>GMP</b> uygulanması patojen taşınma riskini minimize eder</li>
+<li>Tüm <b>donörler</b> dikkatle taranmalıdır</li>
+<li>Üretim sırasında <b>patojen giderici ve inaktive edici</b> yöntemler uygulanmalı, tüm hazır ürünler test edilmelidir</li></ul></div></div></div>
+    <div class="klasik-card"><div class="klasik-header"><span class="klasik-num">11.</span><span class="klasik-q">Kan ve kan ürünleriyle bulaşabilen enfeksiyonları ajan–hastalık eşleşmesiyle yazınız.</span><button class="klasik-toggle">Cevabı Gör</button></div><div class="klasik-answer"><div class="klasik-answer-inner"><div class="tw"><table><thead><tr><th>Enfeksiyon ajanı</th><th>Medikal durum</th></tr></thead><tbody>
+<tr><td>Hepatit B virüsü</td><td>Hepatit</td></tr>
+<tr><td>Hepatit C virüsü</td><td>Hepatit</td></tr>
+<tr><td>HTLV-I (insan T hücresi lökozotropik virüsü)</td><td>Lenfoma</td></tr>
+<tr><td>Sitomegalovirüs (CMV)</td><td>İmmün yetmezliklilerde ciddi yan etkiler; çocukta konjenital bozukluklar</td></tr>
+<tr><td>Treponema pallidum</td><td>Sifiliz</td></tr>
+<tr><td>Plasmodium protozoası</td><td>Malarya</td></tr>
+<tr><td>Trypanosoma cruzi</td><td>Chagas hastalığı</td></tr>
+</tbody></table></div>
+<p><b>Kontaminant türleri:</b> viral (HIV, HBV, HCV, HTLV, CMV, West Nile virüsü, SARS/H5N1), parazitler (Plasmodium, T. cruzi, kene kaynaklı patojenler) ve <b>prion</b> (Creutzfeldt–Jakob hastalığı). Kontaminasyon kanın toplanması, işlenmesi veya depolanması sırasında oluşabilir.</p></div></div></div>
+    <div class="klasik-card"><div class="klasik-header"><span class="klasik-num">12.</span><span class="klasik-q">Hemostazın üç mekanizmasını yazınız ve koagülasyon faktörlerinin genel özelliklerini açıklayınız.</span><button class="klasik-toggle">Cevabı Gör</button></div><div class="klasik-answer"><div class="klasik-answer-inner"><p><b>Hemostazın üç mekanizması:</b></p>
+<ol><li><b>Lokal vazokonstriksiyon</b> → kan akımı minimize edilir</li>
+<li><b>Primer hemostaz</b> → vasküler hasarda plateletler toplanır ve tıkaç oluşturur</li>
+<li><b>Sekonder hemostaz</b> → koagülasyon kaskadı indüklenir ve fibrin oluşur</li></ol>
+<p><b>Koagülasyon faktörlerinin genel özellikleri:</b></p>
+<ul><li>En az <b>12</b> pıhtılaşma faktörü vardır ve <b>tümü protein yapısındadır</b></li>
+<li><b>Romen rakamları</b> ile gösterilir; aktif formu belirtmek için <b>"a"</b> harfi eklenir (X → Xa)</li>
+<li>Faktör I fibrinojendir; <b>Faktör XIII hem plazmada hem plateletlerde</b> bulunur</li>
+<li>Koagülasyon sonucunda <b>fibrin ağı</b> oluşur ve trombüs meydana gelir</li></ul></div></div></div>
+    <div class="klasik-card"><div class="klasik-header"><span class="klasik-num">13.</span><span class="klasik-q">Pıhtılaşma faktörlerini numara ve adlarıyla yazınız.</span><button class="klasik-toggle">Cevabı Gör</button></div><div class="klasik-answer"><div class="klasik-answer-inner"><div class="tw"><table><thead><tr><th>Faktör</th><th>Adı</th></tr></thead><tbody>
+<tr><td>I</td><td>Fibrinojen</td></tr>
+<tr><td>II</td><td>Protrombin</td></tr>
+<tr><td>III</td><td>Doku tromboplastini</td></tr>
+<tr><td>IV</td><td>Kalsiyum</td></tr>
+<tr><td>V</td><td>Proakselerin</td></tr>
+<tr><td>VII</td><td>Prokonvertin</td></tr>
+<tr><td>VIII</td><td>Antihemofilik globulin (AHG)</td></tr>
+<tr><td>IX</td><td>Christmas faktörü (PTC)</td></tr>
+<tr><td>X</td><td>Stuart–Prower faktörü</td></tr>
+<tr><td>XI</td><td>Plazma tromboplastin antesedanı</td></tr>
+<tr><td>XII</td><td>Hageman faktörü</td></tr>
+<tr><td>XIII</td><td>Fibrin stabilize edici faktör</td></tr>
+</tbody></table></div></div></div></div>
+    <div class="klasik-card"><div class="klasik-header"><span class="klasik-num">14.</span><span class="klasik-q">Rekombinant Faktör VIII'i ve vWF ile ilişkisini açıklayınız.</span><button class="klasik-toggle">Cevabı Gör</button></div><div class="klasik-answer"><div class="klasik-answer-inner"><ul>
+<li>Rekombinant Faktör VIII <b>hemofili A</b> tedavisinde kullanılır.</li>
+<li>Hemofili A <b>Faktör VIII eksikliği</b> ile karakterizedir ve <b>von Willebrand hastalığı (vWF)</b> ile ilişkilidir.</li>
+<li>Faktör VIII ve vWF birlikte <b>kompleks oluşturur</b>; <b>vWF, Faktör VIII'e bağlanarak onu aktive eder</b>.</li>
+<li>Böylece trombositlerin <b>vasküler endotelyuma adezyonu artar</b>.</li>
+<li>Rekombinant Faktör VIII <b>CHO, BHK ve fare karsinoma</b> hücre hatlarında üretilir; <b>glikozilasyon profili doğal formdan biraz farklıdır</b>.</li>
+</ul></div></div></div>
+    <div class="klasik-card"><div class="klasik-header"><span class="klasik-num">15.</span><span class="klasik-q">Rekombinant koagülasyon faktörlerinin plazma kaynaklı ürünlere göre avantajlarını ve klinik kullanımlarını yazınız.</span><button class="klasik-toggle">Cevabı Gör</button></div><div class="klasik-answer"><div class="klasik-answer-inner"><p><b>Ürünler:</b> rekombinant FIX, FVIIa ve FVIII. <b>Üretim sistemi:</b> CHO (Chinese Hamster Ovary) hücreleri.</p>
+<p><b>Avantajları:</b></p>
+<ul><li><b>İnsan plazmasına bağımlı değildir</b></li>
+<li><b>Viral bulaş riski minimaldir</b></li>
+<li>Yüksek saflık ve standardizasyon sağlar</li></ul>
+<p><b>Klinik kullanım:</b> hemofili A ve B; acil kanama kontrolü (FVIIa).</p>
+<p>Buna karşılık <b>insan plazmasından</b> elde edilen ürünler: protrombin kompleksleri (FIX + FII, FVII, FX), insan antitrombin III, insan anti-D immünoglobulini, koagülasyon faktörleri (FVII/FVIIa, FVIII + vWF, FIX, FXI), insan fibrinojeni, insan vWF ve fibrin yapıştırıcılardır.</p></div></div></div>
+    <div class="klasik-card"><div class="klasik-header"><span class="klasik-num">16.</span><span class="klasik-q">Aşıyı tanımlayınız ve aşıların bağışıklık sistemi üzerine etkilerini açıklayınız.</span><button class="klasik-toggle">Cevabı Gör</button></div><div class="klasik-answer"><div class="klasik-answer-inner"><p><b>Tanım:</b> Aşı, hastalıklara karşı bağışıklık sağlamak amacıyla insan veya hayvan vücuduna verilen; <b>zayıflatılmış veya inaktive edilmiş mikroorganizmalar</b>, mikroorganizma parçaları veya <b>toksinlerden</b> oluşan üründür. Örnek: BCG aşısı → zayıflatılmış <i>Mycobacterium tuberculosis</i>.</p>
+<p><b>Bağışıklık sistemi üzerine etkileri:</b></p>
+<ul><li>Aşı maddeleri <b>antijenik yapıdadır</b></li>
+<li>Organizmada <b>humoral bağışıklık (antikor üretimi)</b> ve <b>hücresel bağışıklık</b> yanıtı oluştururlar</li>
+<li><b>Hastalık oluşturmazlar</b>; enfeksiyon etkeni tanınır ve <b>bağışıklık hafızası</b> gelişir</li>
+<li>Böylece birey hastalığı geçirmeden, geçirmiş gibi korunmuş olur</li></ul>
+<p><b>Aşı tipleri:</b> canlı attenüe, inaktive (ölü), toksoid, subünite, konjuge, rekombinant vektör, anti-idiyotip antikor ve DNA aşıları.</p></div></div></div>
+    <div class="klasik-card"><div class="klasik-header"><span class="klasik-num">17.</span><span class="klasik-q">Başarılı bir aşıda bulunması gereken özellikleri ve aşı formülasyonunun bileşenlerini yazınız.</span><button class="klasik-toggle">Cevabı Gör</button></div><div class="klasik-answer"><div class="klasik-answer-inner"><p><b>Başarılı bir aşıda bulunması gerekenler:</b></p>
+<ul><li>Etkin, stabil, ucuz, güvenli ve erişilebilir olmalıdır</li>
+<li>Hazırlama, ambalajlama ve üretim aşamalarında gerekli kontroller yapılmalıdır</li>
+<li>Bakteri, virüs vb. kontaminasyon içermemelidir</li>
+<li>İstenmeyen yabancı protein veya kontaminant içermemelidir</li>
+<li>Fiziksel ve antijenik olarak stabil olmalıdır</li>
+<li><b>Enfeksiyöz ve onkojenik</b> özellik taşımamalıdır</li></ul>
+<p><b>Formülasyon bileşenleri:</b> antijen (canlı/zayıflatılmış/inaktive), <b>adjuvan</b>, koruyucular ve stabilizatörler, inaktive edici ajanlar, çözücü ve süspansiyon sıvıları.</p>
+<p><b>Stabilite:</b> <b>Sıcaklık</b> en önemli faktördür; ışık gibi çevresel faktörler de dikkate alınmalıdır. Raf ömrünün belirlenmesi için <b>gerçek zamanlı stabilite çalışmaları zorunludur</b>.</p></div></div></div>
+    <div class="klasik-card"><div class="klasik-header"><span class="klasik-num">18.</span><span class="klasik-q">Biyoteknolojik (rekombinant) aşıların avantajlarını, kullanılan vektörleri ve ekspresyon sistemlerini yazınız.</span><button class="klasik-toggle">Cevabı Gör</button></div><div class="klasik-answer"><div class="klasik-answer-inner"><p><b>Avantajları:</b></p>
+<ul><li>Enfeksiyon oluşturma riski yoktur, klasik aşılara göre daha güvenlidir</li>
+<li>Mikroorganizmanın tamamını içermez; antijenik proteinler genetik yöntemlerle üretilir</li>
+<li>Kısa sürede, kolay ve bol miktarda üretilebilir</li>
+<li>Stabildir; taşınması ve saklanması kolaydır</li>
+<li>Maliyet–risk–yarar profili uygundur</li></ul>
+<p><b>Vektörler:</b> plazmidler, bakteriyofajlar, viral vektörler, bakteriyel vektörler.</p>
+<div class="tw"><table><thead><tr><th>Ekspresyon sistemi</th><th>Özellik</th></tr></thead><tbody>
+<tr><td>Bakteriler (E. coli)</td><td>Hızlı, düşük maliyetli</td></tr>
+<tr><td>Mayalar (S. cerevisiae)</td><td>Post-translasyonel modifikasyon</td></tr>
+<tr><td>Memeli hücreleri (CHO, HEK)</td><td>Kompleks proteinler</td></tr>
+<tr><td>Böcek hücreleri</td><td>Bakulovirüs sistemi</td></tr>
+</tbody></table></div></div></div></div>
+    <div class="klasik-card"><div class="klasik-header"><span class="klasik-num">19.</span><span class="klasik-q">Rekombinant protein aşılarını sınıflandırınız; ekspresyon gerektiren aşıların hazırlanma basamaklarını yazınız.</span><button class="klasik-toggle">Cevabı Gör</button></div><div class="klasik-answer"><div class="klasik-answer-inner"><p><b>Sınıflandırma:</b></p>
+<ol><li><b>Ekspresyon gerektiren aşılar</b> (rekombinant DNA aşıları): a) rekombinant bakteri aşıları, b) rekombinant virüs aşıları, c) rekombinant parazit aşıları, d) mutant aşılar</li>
+<li><b>Ekspresyon gerektirmeyen aşılar</b>: a) polipeptit aşılar, b) anti-idiyotip aşılar</li></ol>
+<p><b>Hazırlanma basamakları:</b> Hastalığı oluşturan etkenler çoğunlukla <b>yüzey proteinleridir</b>; bu proteinleri kodlayan genler belirlenir ve genomdan <b>restriksiyon enzimleri</b> ile ayrılır → seçilen gen uygun bir <b>vektöre klonlanır</b> → antijen uygun bir <b>ekspresyon sisteminde</b> üretilerek aşı hazırlanır.</p>
+<p><b>Polipeptit aşılar:</b> Bağışıklıkta etkili proteinin amino asit dizisi belirlenir, laboratuvarda <b>10–12 aa</b> uzunluğunda sentetik polipeptitler sentezlenir. Küçük oldukları için antijenik uyarımları düşük olabilir; <b>taşıyıcı protein ve adjuvan</b> gerekebilir. Örnekler: <i>Neisseria gonorrhoeae</i> antijenleri, <i>Vibrio cholerae</i> B toksini subünit peptidi, streptokok M proteini.</p></div></div></div>
+    <div class="klasik-card"><div class="klasik-header"><span class="klasik-num">20.</span><span class="klasik-q">Hepatit B ve HPV rekombinant aşılarının özelliklerini karşılaştırmalı olarak yazınız.</span><button class="klasik-toggle">Cevabı Gör</button></div><div class="klasik-answer"><div class="klasik-answer-inner"><p><b>Hepatit B aşıları:</b></p>
+<ul><li>Antijen: <b>HBsAg</b></li>
+<li>Üretim sistemi: <b>Saccharomyces cerevisiae</b></li>
+<li>Antijen hücre kültür ortamına <b>sekrete edilir</b>, bu da saflaştırmayı kolaylaştırır</li>
+<li><b>Post-translasyonel modifikasyonlar</b> gerçekleşir</li>
+<li>Ticari ürünler: <b>Engerix-B, Recombivax HB</b></li></ul>
+<p><b>HPV aşıları:</b></p>
+<ul><li>HPV-<b>6, 11, 16 ve 18</b> tiplerine karşı <b>L1 kapsid proteininden türetilmiş VLP'ler</b> içerir</li>
+<li><b>Maya ve böcek hücre</b> ekspresyon sistemleriyle üretilir</li>
+<li><b>3 dozluk</b> aşılama rejimi uygulanır</li>
+<li>Adjuvan: <b>alüminyum potasyum sülfat</b></li>
+<li>Yüksek titrede virüs-nötralize edici antikor yanıtı oluşturur; <b>maliyetleri yüksektir</b></li>
+<li><b>Cervarix®</b> → HPV 16, 18 · <b>Gardasil® / Gardasil 9®</b> → HPV 6, 11, 16, 18 (+ ek tipler)</li></ul></div></div></div>
+    <div class="klasik-card"><div class="klasik-header"><span class="klasik-num">21.</span><span class="klasik-q">mRNA aşılarının çalışma prensibini ve COVID-19 aşı türlerini örnekleriyle yazınız.</span><button class="klasik-toggle">Cevabı Gör</button></div><div class="klasik-answer"><div class="klasik-answer-inner"><p><b>mRNA aşıları:</b> Spike proteinini kodlayan mRNA, <b>lipit nanopartiküllerle</b> hücreye verilir; hücre içinde spike proteini sentezlenir. <b>Güçlü humoral ve hücresel</b> immün yanıt oluşturur. <b>Canlı virüs içermez</b> ve <b>genoma entegre olmaz</b>.</p>
+<p>SARS-CoV-2, yüzeyindeki <b>Spike (S) proteini</b> ile hücreye bağlanır; COVID-19 aşılarının temel hedefi spike proteinine karşı <b>nötralizan antikor ve hücresel bağışıklık</b> oluşturmaktır.</p>
+<div class="tw"><table><thead><tr><th>Aşı türü</th><th>Örnekler</th></tr></thead><tbody>
+<tr><td>mRNA aşıları</td><td>BNT162b2 (Pfizer-BioNTech), mRNA-1273 (Moderna)</td></tr>
+<tr><td>Viral vektör aşıları</td><td>ChAdOx1-nCoV-19 (AstraZeneca), Ad26.COV2.S (Johnson &amp; Johnson)</td></tr>
+<tr><td>İnaktive virüs aşıları</td><td>CoronaVac (Sinovac)</td></tr>
+<tr><td>Protein subünit aşıları</td><td>Novavax</td></tr>
+</tbody></table></div>
+<p>Ayrıca <b>FluBlok®</b>, ilk rekombinant influenza aşısıdır (FDA onayı 2010); yumurta gerektirmez, hızlı ve ölçeklenebilir üretim sağlar.</p></div></div></div>
+  </div>
+  <div class="pane" id="pane-test">
+    <div class="controls">
+      <button class="btn" id="reset">&#8635; Sıfırla</button>
+      <span class="pill ok" id="sOk">Doğru: 0</span>
+      <span class="pill bad" id="sBad">Yanlış: 0</span>
+      <span class="pill" id="sLeft">Kalan: 40</span>
+    </div>
+    <div class="result" id="result">
+      <h3>Test tamamlandı</h3>
+      <div class="score" id="score"></div>
+      <p id="pct"></p>
+    </div>
+    <div id="qs"></div>
+  </div>
+</div>
+<footer>Farmasötik Biyoteknoloji 7 · Hücresel Tedavi, Kan Ürünleri ve Aşılar &middot; Assist. Prof. Dr. Meliha Negin</footer>
+<script>
+var DATA=[{"q": "Hücre tedavisinin tanımı aşağıdakilerden hangisidir?", "o": ["Hastalıklı veya hasarlı hücrelerin sağlıklı hücrelerle yer değiştirilmesi ve doku/organ fonksiyonunun yeniden kazandırılması", "Hücrelere genetik materyal aktarılması", "Antikorların intravenöz uygulanması", "Biyobenzer ilaçların geliştirilmesi", "Plazmadan protein saflaştırılması"], "a": 0, "e": "Hücre tedavisi, hastalıklı veya hasarlı hücrelerin sağlıklı hücrelerle yer değiştirilmesi işlemidir; amaç doku veya organ fonksiyonunun yeniden kazandırılmasıdır."}, {"q": "Hücre tedavisinin özellikle önem kazandığı durum nedir?", "o": ["Tüm hücrelerin hızla yenilenebilmesi", "İlaçların oral kullanılabilmesi", "Sinir hücreleri gibi bazı farklılaşmış hücrelerin hasar gördüklerinde doğal olarak yenilenememesi", "Protein stabilitesinin yüksek olması", "Antikor üretiminin kolay olması"], "a": 2, "e": "Vücutta bulunan bazı farklılaşmış hücreler (ör. sinir hücreleri) hasar gördüklerinde doğal olarak yenilenemezler; bu nedenle hücre tedavisi bu tür hastalıklar için etkili bir tedavi yaklaşımıdır."}, {"q": "Kök hücre uygulamalarındaki temel zorluklar arasında aşağıdakilerden hangisi <b>yer almaz</b>?", "o": ["Hücre üretiminde ölçeklenebilirlik ve standardizasyon", "Tümörijenite ve immün yanıt riski", "Hücre kaynağının geçmişinin bilinmesine gerek olmaması", "Etik ve yasal onay süreçleri", "Laboratuvardan hastaya aktarım zorlukları"], "a": 2, "e": "Hücre kaynağı seçimi kritik öneme sahiptir; hücrenin ve elde edildiği kaynağın geçmişi mutlaka bilinmeli ve kapsamlı tarama (screening) yapılmalıdır. Diğer dört madde temel zorluklardır."}, {"q": "3D skafoldlarla ilgili aşağıdakilerden hangisi <b>yanlıştır</b>?", "o": ["Hücre dışı matriks (ECM) alternatifi olarak kullanılabilirler", "Kolajen jel, fibrin jel ve amniyotik membranlar örnek olarak verilebilir", "Hücrelerin tutunmasını, çoğalmasını ve fonksiyon kazanmasını sağlarlar", "Deselülerize matrislerin mekanik ve bulunabilirlik açısından hiçbir sınırlılığı yoktur", "ECM temelli doğal skafoldlar biyouyumlu ve biyomimetiktir"], "a": 3, "e": "Deselülerize matrisler doğal yapı sunar ancak mekanik ve bulunabilirlik sınırlılıkları vardır. Diğer dört ifade doğrudur."}, {"q": "Cell sheet (hücre tabakası) teknolojisinde kullanılan polimer ve kritik sıcaklık hangisidir?", "o": ["PEG; ~4 °C", "PVP; ~37 °C", "PLGA; ~20 °C", "Kolajen; ~42 °C", "PIPAAm (poli-N-izopropilakrilamid); ~32 °C"], "a": 4, "e": "Cell sheet teknolojisinde PIPAAm — poli(N-izopropilakrilamid) kaplı yüzeylerde sıcaklığın ~32 °C'ye düşürülmesiyle proteaz kullanmadan hücre tutunması/ayrılması sağlanır."}, {"q": "Cell sheet teknolojisinde proteaz kullanılmamasının sağladığı avantaj nedir?", "o": ["Hücrelerin daha hızlı çoğalması", "Hücre–hücre bağlantılarının, hücre yüzey proteinlerinin ve ECM'nin korunması", "Skafold maliyetinin düşmesi", "Tümör riskinin ortadan kalkması", "İmmün yanıtın tamamen baskılanması"], "a": 1, "e": "Proteaz kullanılmaması hücre–hücre bağlantılarının, hücre yüzey proteinlerinin ve ECM'nin korunmasını sağlar. Hücre tabakaları üst üste katmanlanarak fonksiyonel 3B dokular oluşturulabilir."}, {"q": "Kök hücrelerin iki temel özelliği hangisidir?", "o": ["Spesifikleşmiş olmaları ve bölünememeleri", "Yalnızca embriyoda bulunmaları ve tümör yapmaları", "Yalnızca kan hücrelerine dönüşebilmeleri", "Spesifikleşmemiş olmaları, farklılaşabilme potansiyeli ve kendini yenileme (self-renewal) yeteneği", "İmmün yanıt oluşturmamaları ve ölümsüz olmaları"], "a": 3, "e": "Kök hücreler insan vücudunun spesifikleşmemiş hücreleridir; herhangi bir hücre tipine farklılaşabilme potansiyeline ve kendini yenileme (self-renewal) yeteneğine sahiptirler. Hem embriyolarda hem yetişkin dokularda bulunurlar."}, {"q": "Her biri yeni bir birey oluşturabilen ve 1-3 günlük embriyo hücrelerinden oluşan kök hücre tipi hangisidir?", "o": ["Pluripotent", "Multipotent", "Unipotent", "Totipotent", "Oligopotent"], "a": 3, "e": "Totipotent hücrelerin her biri yeni bir birey oluşturabilir ve 1-3 günlük embriyo hücreleridir. Pluripotent hücreler 5-14 günlük blastosit hücreleridir ve 200'den fazla hücre tipine dönüşebilirler."}, {"q": "Kordon kanı ve yetişkin kök hücreleri hangi potens grubuna girer?", "o": ["Multipotent", "Totipotent", "Pluripotent", "Unipotent", "Hiçbiri"], "a": 0, "e": "Multipotent kök hücreler belli doku tiplerindeki hücrelere farklılaşabilir; örnekleri fetüs dokusu, kordon kanı ve yetişkin kök hücreleridir."}, {"q": "iPS hücreleri nasıl elde edilir ve hangi potense sahiptir?", "o": ["Embriyodan elde edilir; totipotenttir", "Kordon kanından elde edilir; multipotenttir", "Somatik hücrelerin yeniden programlanmasıyla elde edilir; pluripotenttir", "Kemik iliğinden elde edilir; unipotenttir", "Plazmadan elde edilir; pluripotenttir"], "a": 2, "e": "İndüklenmiş pluripotent kök hücreler (iPS), somatik hücrelerin yeniden programlanmasıyla elde edilir; pluripotenttirler ve ES hücrelerine benzer özellik gösterirler."}, {"q": "Embriyonik, yetişkin ve iPS kök hücreleri karşılaştırıldığında hangisi doğrudur?", "o": ["Embriyonikte tümör riski ve etik sorun düşüktür", "Yetişkin kök hücrelerin farklılaşma kapasitesi en geniştir", "iPS hücrelerinde etik sorun en yüksektir", "Üçünün de potensi aynıdır", "Embriyonikte immün red, tümör riski ve etik sorun yüksek; iPS'te tümör riski orta, etik sorun ve immün red düşüktür"], "a": 4, "e": "Embriyonik kök hücrelerde immün red, tümör riski ve etik sorun yüksektir. iPS hücrelerinde immün red ve etik sorun düşük, tümör riski ortadır. Yetişkin kök hücrelerin farklılaşma kapasitesi ise sınırlıdır."}, {"q": "Hücresel ürün hazırlama basamaklarının doğru sıralaması hangisidir?", "o": ["Skafolda ekme → hücre izolasyonu → çoğaltma → nakil", "Büyüme faktörü ekleme → hücre izolasyonu → nakil → çoğaltma", "Fonksiyonel doku eldesi → hücre izolasyonu → skafolda ekme → nakil", "Hücre izolasyonu → in vitro çoğaltma → skafolda ekme → biyoaktif molekül ekleme → fonksiyonel doku eldesi → defekt bölgesine nakil", "Hücre izolasyonu → nakil → çoğaltma → skafolda ekme"], "a": 3, "e": "Hücresel ürün hazırlama basamakları: hastadan hücre izolasyonu → in vitro çoğaltma → doku iskelesi (scaffold) üzerine ekme → biyoaktif moleküllerin (büyüme faktörleri) eklenmesi → fonksiyonel doku eldesi → defekt bölgesine nakil."}, {"q": "ATMP (Advanced Therapy Medicinal Products) kapsamında yer alan alt gruplar hangileridir?", "o": ["Transplantlar, transfüzyonlar ve kan ürünleri", "Somatik hücre tedavisi (kök hücreler dahil), gen tedavisi ve doku mühendisliği ürünleri", "Monoklonal antikorlar, aşılar ve biyobenzerler", "Plazma ürünleri, rekombinant faktörler ve albümin", "siRNA, miRNA ve antisens oligonükleotitler"], "a": 1, "e": "AB'de (EMA – CAT) ATMP başlığı altında somatik hücre tedavisi (kök hücreler dahil), gen tedavisi ve doku mühendisliği ürünleri yer alır. Transplantlar ve transfüzyonlar bu sınıflamanın dışındadır."}, {"q": "CAR-T hücre tedavisinin basamakları hangi sırayla gerçekleşir?", "o": ["Donörden T hücresi alınır → hastaya doğrudan verilir", "Hastadan T lenfositler alınır → tümör antijenini tanıyacak şekilde genetik modifiye edilir → in vitro çoğaltılır → hastaya geri verilir", "Hastaya viral vektör enjekte edilir → T hücreleri in vivo modifiye olur", "Kök hücreler skafolda ekilir → doku oluşur → nakledilir", "Plazmadan T hücresi saflaştırılır → hastaya verilir"], "a": 1, "e": "CAR-T tedavisinde hastadan alınan T lenfositler tümör antijenini tanıyacak şekilde genetik olarak modifiye edilir, in vitro çoğaltılır ve hastaya geri verilir. Hedef antijeni taşıyan kanser hücrelerini spesifik olarak yok eder."}, {"q": "CAR-T hücre tedavisi için hangisi doğrudur?", "o": ["Allojenik (donör kaynaklı) bir tedavidir ve solid tümörlerde en etkilidir", "Bir monoklonal antikor tedavisidir", "Yalnızca tanı amacıyla kullanılır", "Genetik modifikasyon içermez", "Kişiye özel (otolog) bir tedavidir, özellikle hematolojik malignitelerde etkilidir ve AB'de ATMP olarak sınıflandırılır"], "a": 4, "e": "CAR-T hücre tedavisi kişiye özel (otolog) bir tedavidir, özellikle hematolojik malignitelerde etkilidir ve AB'de ATMP (gen tedavisi ürünü) olarak sınıflandırılır."}, {"q": "HTLV-I ve Trypanosoma cruzi ile bulaşan hastalıklar sırasıyla hangileridir?", "o": ["Hepatit ve sifiliz", "Malarya ve hepatit", "Lenfoma ve Chagas hastalığı", "Sifiliz ve malarya", "Chagas hastalığı ve lenfoma"], "a": 2, "e": "Kan ürünleriyle bulaşabilen enfeksiyonlarda HTLV-I (insan T hücresi lökozotropik virüsü) lenfomaya, Trypanosoma cruzi ise Chagas hastalığına yol açar."}, {"q": "Sitomegalovirüs (CMV) kan yoluyla bulaştığında hangi tabloya neden olur?", "o": ["Sifiliz", "Malarya", "Lenfoma", "Chagas hastalığı", "İmmün yetmezliği olanlarda ciddi yan etkiler ve çocukta konjenital bozukluklar"], "a": 4, "e": "CMV, immün yetmezliği olanlarda ciddi yan etkilere ve çocukta konjenital bozukluklara neden olur."}, {"q": "Kan ürünlerinde prion kaynaklı kontaminasyon hangi hastalıkla ilişkilidir?", "o": ["Creutzfeldt–Jakob hastalığı", "West Nile ateşi", "Chagas hastalığı", "Sifiliz", "Malarya"], "a": 0, "e": "Kontaminant türlerinden prion, Creutzfeldt–Jakob hastalığı ile ilişkilidir. Viral kontaminantlar HIV, HBV, HCV, HTLV, CMV, West Nile virüsü ve SARS/H5N1; parazitler ise Plasmodium, T. cruzi ve kene kaynaklı patojenlerdir."}, {"q": "Hemostazın üç mekanizması hangileridir?", "o": ["Vazodilatasyon, fibrinoliz, tromboz", "Adezyon, agregasyon, apoptoz", "Primer hemostaz, fibrinoliz, tromboliz", "Koagülasyon, tromboliz, vazodilatasyon", "Lokal vazokonstriksiyon, primer hemostaz (platelet tıkacı), sekonder hemostaz (koagülasyon kaskadı ve fibrin)"], "a": 4, "e": "Kan akışının engellenmesi ve kanamanın durdurulması üç mekanizma ile gerçekleşir: lokal vazokonstriksiyon (kan akımı minimize edilir), primer hemostaz (plateletler toplanıp tıkaç oluşturur) ve sekonder hemostaz (koagülasyon kaskadı indüklenir, fibrin oluşur)."}, {"q": "Faktör VIII, IX ve XIII'ün adları sırasıyla hangileridir?", "o": ["Fibrinojen, protrombin, kalsiyum", "Prokonvertin, Stuart–Prower faktörü, Hageman faktörü", "Proakselerin, doku tromboplastini, fibrinojen", "Christmas faktörü, antihemofilik globulin, prokonvertin", "Antihemofilik globulin, Christmas faktörü, fibrin stabilize edici faktör"], "a": 4, "e": "Faktör VIII antihemofilik globulin (AHG), Faktör IX Christmas faktörü (PTC), Faktör XIII ise fibrin stabilize edici faktördür."}, {"q": "Hemofili A ile ilgili hangisi doğrudur?", "o": ["Faktör VIII eksikliğine bağlıdır ve von Willebrand hastalığı (vWF) ile ilişkilidir", "Faktör IX eksikliğine bağlıdır", "Faktör XIII eksikliğine bağlıdır", "Trombosit sayısının azalmasına bağlıdır", "Fibrinojen eksikliğine bağlıdır"], "a": 0, "e": "Hemofili A, Faktör VIII eksikliği ile karakterizedir ve von Willebrand hastalığı (vWF) ile ilişkilidir. Hemofili B ise Faktör IX (Christmas faktörü) eksikliğine bağlıdır."}, {"q": "Faktör VIII ve vWF ilişkisi için hangisi doğrudur?", "o": ["vWF, Faktör VIII'i inhibe eder", "Faktör VIII ve vWF kompleks oluşturur; vWF Faktör VIII'e bağlanarak onu aktive eder ve trombositlerin vasküler endotelyuma adezyonu artar", "İkisi arasında hiçbir etkileşim yoktur", "vWF yalnızca fibrinolizde rol oynar", "Faktör VIII vWF'yi parçalar"], "a": 1, "e": "Faktör VIII ve vWF birlikte kompleks oluşturur; vWF Faktör VIII'e bağlanarak onu aktive eder ve böylece trombositlerin vasküler endotelyuma adezyonu artar."}, {"q": "Rekombinant Faktör VIII hangi hücre hatlarında üretilir?", "o": ["Yalnızca E. coli", "Saccharomyces cerevisiae", "Böcek hücreleri (bakulovirüs)", "CHO, BHK ve fare karsinoma hücre hatları", "İnsan plazması"], "a": 3, "e": "Rekombinant Faktör VIII, CHO, BHK ve fare karsinoma hücre hatlarında üretilir; glikozilasyon profili doğal formdan biraz farklıdır."}, {"q": "Rekombinant koagülasyon faktörlerinin plazma kaynaklı ürünlere göre avantajları arasında aşağıdakilerden hangisi <b>yer almaz</b>?", "o": ["Üretim maliyetlerinin plazma ürünlerinden çok daha düşük olması", "İnsan plazmasına bağımlı olmamaları", "Viral bulaş riskinin minimal olması", "Yüksek saflık ve standardizasyon", "Hemofili A ve B'de kullanılabilmeleri"], "a": 0, "e": "Rekombinant koagülasyon faktörlerinin avantajları insan plazmasına bağımlı olmamaları, viral bulaş riskinin minimal olması ile yüksek saflık ve standardizasyondur. Klinik kullanımları hemofili A ve B ile acil kanama kontrolüdür (FVIIa)."}, {"q": "Aşının tanımı için hangisi doğrudur?", "o": ["Hastalık oluştuktan sonra verilen antikor preparatıdır", "Yalnızca canlı virüs içeren preparatlardır", "Yalnızca antibiyotik içeren koruyucu preparatlardır", "Zayıflatılmış/inaktive mikroorganizmalar, mikroorganizma parçaları veya toksinlerden oluşan, bağışıklık sağlamak amacıyla verilen üründür", "Hastalığı tedavi eden kemoterapötiklerdir"], "a": 3, "e": "Aşı, hastalıklara karşı bağışıklık sağlamak amacıyla verilen; zayıflatılmış veya inaktive edilmiş mikroorganizmalar, mikroorganizma parçaları veya toksinlerden oluşan üründür. Amaç hastalık oluşmadan önce bağışıklık sistemini uyarmak ve bağışıklık hafızası oluşturmaktır."}, {"q": "BCG aşısı hangi tip aşıya örnektir?", "o": ["İnaktive (ölü) aşı", "Zayıflatılmış (attenüe) canlı aşı", "Toksoid aşı", "Subünite aşı", "DNA aşısı"], "a": 1, "e": "BCG aşısı zayıflatılmış Mycobacterium tuberculosis içerir; yani canlı attenüe bir aşıdır."}, {"q": "Canlı attenüe aşıların avantaj ve dezavantajı için hangisi doğrudur?", "o": ["Yalnızca humoral yanıt oluşturur; bileşimi iyi tanımlanmıştır", "Humoral ve hücresel immün yanıt oluşturur; virülan suşa geri dönüş riski ve tanımlanmamış bileşim dezavantajlarıdır", "Enfeksiyon riski yoktur; canlı aşılardan daha güçlüdür", "Adjuvan gerektirmez ve kısa yarı ömürlüdür", "Yalnızca oral olarak uygulanabilir"], "a": 1, "e": "Canlı attenüe bakteri veya virüs aşıları humoral ve hücresel immün yanıt oluşturur; dezavantajları virülan suşa geri dönüş riski ve tanımlanmamış bileşimdir."}, {"q": "Rekombinant protein aşılarının avantaj ve dezavantajı hangisidir?", "o": ["Tanımlanmamış bileşim; virülan suşa dönüş riski", "Hücresel yanıt baskındır; adjuvan gerekmez", "Patojenin büyük ölçekli kültürünü gerektirir", "Kısa yarı ömürlüdür ve taşıyıcı protein gerektirir", "İyi tanımlanmış bileşim, patojenite riski yok, maliyet-etkin üretim; ancak başlıca humoral yanıt oluşturur ve adjuvan gerekir"], "a": 4, "e": "Rekombinant protein aşıları iyi tanımlanmış bileşime sahiptir, patojenite riski taşımaz ve maliyet-etkin üretim/saflaştırma imkânı sunar; dezavantajları başlıca humoral immün yanıt oluşturmaları ve adjuvan gerektirmeleridir."}, {"q": "Başarılı bir aşıda bulunması gereken özellikler arasında aşağıdakilerden hangisi <b>yer almaz</b>?", "o": ["Etkin, stabil, ucuz, güvenli ve erişilebilir olması", "Bakteri, virüs vb. kontaminasyon içermemesi", "Fiziksel ve antijenik olarak stabil olması", "Mutlaka canlı mikroorganizma içermesi", "Enfeksiyöz ve onkojenik özellik taşımaması"], "a": 3, "e": "Başarılı bir aşının etkin, stabil, ucuz, güvenli ve erişilebilir olması; kontaminasyon ve istenmeyen yabancı protein içermemesi; fiziksel ve antijenik olarak stabil olması ve enfeksiyöz/onkojenik özellik taşımaması gerekir. Canlı mikroorganizma içermesi zorunlu değildir."}, {"q": "Aşı stabilitesini etkileyen en önemli faktör nedir?", "o": ["Nem", "Basınç", "Sıcaklık", "pH", "Ambalaj rengi"], "a": 2, "e": "Sıcaklık, aşı stabilitesini etkileyen en önemli faktördür; ışık gibi çevresel faktörler de dikkate alınmalıdır. Raf ömrünün belirlenmesi için gerçek zamanlı stabilite çalışmaları zorunludur."}, {"q": "Rekombinant protein aşılarının sınıflandırılmasında 'ekspresyon gerektirmeyen aşılar' hangileridir?", "o": ["Polipeptit aşılar ve anti-idiyotip aşılar", "Rekombinant bakteri ve virüs aşıları", "Rekombinant parazit aşıları ve mutant aşılar", "DNA aşıları ve mRNA aşıları", "Konjuge ve toksoid aşılar"], "a": 0, "e": "Ekspresyon gerektirmeyen aşılar polipeptit aşılar ve anti-idiyotip aşılardır. Ekspresyon gerektiren (rekombinant DNA) aşılar ise rekombinant bakteri, virüs, parazit aşıları ile mutant aşılardır."}, {"q": "Polipeptit aşılarla ilgili hangisi doğrudur?", "o": ["Mikroorganizmanın tamamını içerirler", "Canlı vektörlerle taşınırlar", "Laboratuvarda 10-12 amino asit uzunluğunda sentetik polipeptitler sentezlenir; küçük oldukları için antijenik uyarımları düşük olabilir ve taşıyıcı protein ile adjuvan gerekebilir", "Yalnızca maya hücrelerinde üretilirler", "Hiçbir adjuvan gerektirmezler"], "a": 2, "e": "Polipeptit aşılarda bağışıklıkta etkili proteinin amino asit dizisi belirlenir ve laboratuvarda 10-12 aa uzunluğunda sentetik polipeptitler sentezlenir. Küçük moleküller oldukları için antijenik uyarımları düşük olabilir, taşıyıcı protein ve adjuvan gerekebilir. Örnekler: N. gonorrhoeae antijenleri, V. cholerae B toksini subünit peptidi, streptokok M proteini."}, {"q": "Rekombinant virüs aşılarında DNA ve RNA virüsleri arasındaki fark nedir?", "o": ["DNA virüsleri kullanılamaz, yalnızca RNA virüsleri vektör olur", "Her ikisi de doğrudan vektör olarak kullanılır", "DNA virüsleri doğrudan vektör olarak kullanılabilir; RNA virüslerinde antijenik bölge önce DNA'ya çevrildikten sonra kullanılır", "RNA virüsleri yalnızca parazit aşılarında kullanılır", "DNA virüsleri yalnızca bakteriyel vektörlerle birlikte kullanılır"], "a": 2, "e": "Rekombinant virüs aşılarında DNA virüsleri doğrudan vektör olarak kullanılabilirken, RNA virüslerinde antijenik bölge DNA'ya çevrildikten sonra kullanılır."}, {"q": "Malarya aşısı geliştirmenin zor olmasının nedeni nedir?", "o": ["Parazitin hiç antijeni olmaması", "Parazitin yalnızca tek bir antijeni olması", "Rekombinant üretimin mümkün olmaması", "Parazitin yaşam döngüsünde farklı evrelerde farklı antijenler bulunması; malaryanın 7-8 farklı antijen içermesi", "Adjuvan kullanılamaması"], "a": 3, "e": "Parazitlerin yaşam döngüsünde farklı evrelerde farklı antijenler bulunur; örneğin malarya 7-8 farklı antijen içerir ve tek bir antijenle aşı geliştirmek zordur. Biyoteknolojik yöntemlerle farklı evrelere ait genler birleştirilerek uygun antijen kombinasyonları oluşturulur."}, {"q": "Canlı rekombinant aşılarda kullanılan vektörler ve oluşturdukları yanıt hangisidir?", "o": ["Yalnızca plazmidler; sadece humoral yanıt", "Yalnızca maya hücreleri; sadece hücresel yanıt", "Yalnızca E. coli; sadece IgE yanıtı", "Lipit nanopartiküller; yalnızca mukozal yanıt", "Salmonella typhi, BCG, adenovirüs ve vaccinia virüsü; CD4⁺ ve CD8⁺ T-hücre yanıtı"], "a": 4, "e": "Canlı rekombinant aşılarda antijen genleri bakteriyel veya viral vektörlerle taşınır; kullanılan vektörler Salmonella typhi, BCG, adenovirüs ve vaccinia virüsüdür. CD4⁺ ve CD8⁺ T-hücre yanıtı oluştururlar."}, {"q": "Lymerix aşısı hangi hastalığa karşı geliştirilmiştir ve hangi sistemde üretilir?", "o": ["Hepatit B; S. cerevisiae", "Difteri-tetanoz; böcek hücresi", "Lyme hastalığı; E. coli", "HPV; maya hücresi", "İnfluenza; yumurta"], "a": 2, "e": "Lymerix, Borrelia burgdorferi'nin yüzeyinde bulunan bir lipoprotein olan rOspA içerir, E. coli'de üretilir ve Lyme hastalığına karşı kullanılır."}, {"q": "HPV rekombinant aşıları için hangisi <b>yanlıştır</b>?", "o": ["Maliyetleri çok düşüktür", "HPV-6, 11, 16 ve 18 tiplerine karşı L1 kapsid proteininden türetilmiş VLP'ler içerir", "Maya ve böcek hücre ekspresyon sistemleri ile üretilir", "3 dozluk aşılama rejimi uygulanır", "Adjuvan olarak alüminyum potasyum sülfat kullanılır"], "a": 0, "e": "HPV rekombinant aşılarının maliyetleri yüksektir. Diğer dört ifade doğrudur; Cervarix® HPV 16 ve 18'e, Gardasil®/Gardasil 9® ise HPV 6, 11, 16, 18 (+ ek tipler) karşı kullanılır."}, {"q": "FluBlok® ile ilgili hangisi doğrudur?", "o": ["Yumurta bazlı geleneksel bir influenza aşısıdır", "İlk rekombinant influenza aşısıdır, yumurta gerektirmez, hızlı ve ölçeklenebilir üretim sağlar; FDA onayı 2010'dur", "Bir mRNA aşısıdır", "Canlı attenüe bir aşıdır", "Yalnızca çocuklarda kullanılır"], "a": 1, "e": "FluBlok®, ilk rekombinant influenza aşısıdır; FDA onayını 2010'da almıştır ve ek güvenlik/etkinlik çalışması gerektirmemiştir. Yumurta gerektirmediği için hızlı ve ölçeklenebilir üretim sağlar."}, {"q": "mRNA aşılarının özellikleri için hangisi <b>yanlıştır</b>?", "o": ["Konak genomuna entegre olur", "Spike proteinini kodlayan mRNA lipit nanopartiküllerle hücreye verilir", "Hücre içinde spike proteini sentezlenir", "Güçlü humoral ve hücresel immün yanıt oluşturur", "Canlı virüs içermez"], "a": 0, "e": "mRNA aşıları canlı virüs içermez ve <b>genoma entegre olmaz</b>. Spike proteinini kodlayan mRNA lipit nanopartiküllerle hücreye verilir, hücre içinde spike proteini sentezlenir ve güçlü humoral ile hücresel immün yanıt oluşur."}, {"q": "COVID-19 aşı türleri ve örnekleri eşleştirmesinde hangisi <b>yanlıştır</b>?", "o": ["mRNA aşısı – BNT162b2 (Pfizer-BioNTech)", "İnaktive virüs aşısı – Novavax", "mRNA aşısı – mRNA-1273 (Moderna)", "Viral vektör aşısı – ChAdOx1-nCoV-19 (AstraZeneca)", "Viral vektör aşısı – Ad26.COV2.S (Johnson & Johnson)"], "a": 1, "e": "Novavax bir <b>protein subünit</b> aşısıdır. İnaktive virüs aşısına örnek CoronaVac (Sinovac)'tır."}], L=['A','B','C','D','E'], st=[];
+function esc(s){return s;}
+function render(){
+ var w=document.getElementById('qs'); w.innerHTML=''; st=DATA.map(function(){return null;});
+ DATA.forEach(function(d,i){
+  var c=document.createElement('div'); c.className='mq'; c.id='q'+(i+1);
+  var h='<div class="mq-head"><span class="mq-num">'+(i+1)+'.</span><span class="mq-q">'+d.q+'</span></div><div class="opts">';
+  d.o.forEach(function(o,j){h+='<button class="opt" data-i="'+i+'" data-j="'+j+'"><span class="letter">'+L[j]+'</span><span>'+o+'</span></button>';});
+  h+='</div><div class="mexp"><b>Açıklama:</b> '+d.e+'</div>';
+  c.innerHTML=h; w.appendChild(c);
+ });
+ upd();
+}
+function upd(){
+ var ok=0,bad=0;
+ st.forEach(function(v){if(v===1)ok++;else if(v===0)bad++;});
+ document.getElementById('sOk').textContent='Doğru: '+ok;
+ document.getElementById('sBad').textContent='Yanlış: '+bad;
+ document.getElementById('sLeft').textContent='Kalan: '+(DATA.length-ok-bad);
+ var r=document.getElementById('result');
+ if(ok+bad===DATA.length){
+  r.classList.add('show');
+  document.getElementById('score').textContent=ok+' / '+DATA.length;
+  document.getElementById('pct').textContent='Başarı: %'+Math.round(ok*100/DATA.length);
+ } else { r.classList.remove('show'); }
+}
+document.addEventListener('click',function(e){
+ var b=e.target.closest('.opt'); if(!b)return;
+ var i=+b.dataset.i, j=+b.dataset.j;
+ if(st[i]!==null&&st[i]!==undefined)return;
+ var card=document.getElementById('q'+(i+1)), a=DATA[i].a;
+ card.querySelectorAll('.opt').forEach(function(o){
+  var k=+o.dataset.j; o.disabled=true;
+  if(k===a)o.classList.add('correct');
+  else if(k===j)o.classList.add('wrong');
+  else o.classList.add('dim');
+ });
+ card.classList.add('done');
+ st[i]=(j===a)?1:0; upd();
+});
+document.getElementById('reset').addEventListener('click',function(){
+ render(); window.scrollTo({top:0,behavior:'smooth'});
+});
+document.addEventListener('click',function(e){
+ var t=e.target.closest('.klasik-toggle'); if(!t)return;
+ var c=t.closest('.klasik-card'); c.classList.toggle('open');
+ t.textContent=c.classList.contains('open')?'Gizle':'Cevabı Gör';
+});
+var ka=document.getElementById('kAll');
+if(ka){ka.addEventListener('click',function(){
+ var cards=document.querySelectorAll('.klasik-card');
+ var open=document.querySelectorAll('.klasik-card.open').length<cards.length;
+ cards.forEach(function(c){
+  c.classList.toggle('open',open);
+  c.querySelector('.klasik-toggle').textContent=open?'Gizle':'Cevabı Gör';
+ });
+ ka.textContent=open?'✕ Tümünü Kapat':'▼ Tümünü Aç';
+});}
+document.querySelectorAll('.tab').forEach(function(t){
+ t.addEventListener('click',function(){
+  document.querySelectorAll('.tab').forEach(function(x){x.classList.remove('on');});
+  document.querySelectorAll('.pane').forEach(function(x){x.classList.remove('on');});
+  t.classList.add('on');
+  document.getElementById(t.dataset.p).classList.add('on');
+  window.scrollTo({top:0,behavior:'instant'});
+ });
+});
+render();
+</script>
+</body>
+</html>
